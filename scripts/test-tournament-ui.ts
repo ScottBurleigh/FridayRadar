@@ -170,8 +170,8 @@ function checkAges() {
     return row!;
   };
   assert.equal(
-    ageLine(byName("Black Friday Blitz 2026 Flag Football Tournament")),
-    "7U–17U",
+    ageLine(byName("Southwest Regional")),
+    "8U, 10U, 12U, 14U, 15U, 18U",
   );
   assert.equal(
     ageLine(byName("Santa Bowl 2026")),

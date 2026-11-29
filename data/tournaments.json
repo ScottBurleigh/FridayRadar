@@ -1,88 +1,11 @@
 {
-  "generated": "2026-11-28T07:03:03",
+  "generated": "2026-11-29T07:07:51",
   "window": [
-    "2026-11-28",
-    "2027-06-28"
+    "2026-11-29",
+    "2027-06-29"
   ],
-  "count": 129,
+  "count": 128,
   "tournaments": [
-    {
-      "id": "flag50-25421",
-      "category": "flag",
-      "state": "TX",
-      "name": "Black Friday Blitz 2026 Flag Football Tournament",
-      "start_date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "city": "Spring",
-      "venue": "19717 Stuebner Airline Road, 19717 STUEBNER AIRLINE RD, SPRING, TX, 77379, Spring, TX",
-      "sport": "Girl's, Coed Football (5v5)",
-      "age_groups": "7u to 17u",
-      "divisions": "",
-      "entry_fee": "",
-      "registration_ends": "",
-      "organizer": "Lone Star Football Tournaments",
-      "contact_email": "",
-      "contact_phone": "",
-      "event_url": "https://flag50.com/tournaments/black-friday-blitz-2026-flag-football-tournament-spring-tx-25421",
-      "clubhouse_url": "https://www.zortssports.com/join/league/25421",
-      "source": "flag50+zorts",
-      "sources": [
-        "flag50",
-        "zorts"
-      ],
-      "verified": true,
-      "zorts_url": "https://www.zortssports.com/join/tournament/25421",
-      "flag50_url": "https://flag50.com/tournaments/black-friday-blitz-2026-flag-football-tournament-spring-tx-25421",
-      "also_listed_as": [],
-      "conflicts": "linked Zorts event 25421 is not in the Zorts feed; its page says: Football (5v5 Flag) Tournament - November 28, 2026",
-      "has_girls_divisions": true,
-      "girls_divisions": [],
-      "open_divisions": []
-    },
-    {
-      "id": "zorts-26621",
-      "category": "flag",
-      "state": "TX",
-      "name": "SLCT FLAG TURKEY BOWL CHAMPIONSHIPS brought to you by FLAGFOOTBALLX",
-      "start_date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "city": "Fort Worth",
-      "venue": "Central High School, Ray White Road, Fort Worth, TX, USA",
-      "sport": "Football (5v5 Flag)",
-      "age_groups": "6u to 14u",
-      "divisions": "Boy's 6U; Boy's 6U/7U (Full); Boy's 8U; Boy's 8U/9U (Full); Boy's 10U (Full); Boy's 11U (Full); Boy's 12U (Full); Boy's 13/14U; Girl's 10UG (Full); Girl's 12UG (Full)",
-      "entry_fee": "$350.00 USD per team",
-      "registration_ends": "Nov 29, 2026 @ 12:00 AM",
-      "organizer": "FlagFootballX",
-      "contact_email": "Text us at 817.482.3800",
-      "contact_phone": "817.482.3800",
-      "event_url": "https://www.zortssports.com/join/tournament/26621",
-      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/26621",
-      "source": "zorts",
-      "sources": [
-        "zorts"
-      ],
-      "verified": false,
-      "zorts_url": "https://www.zortssports.com/join/tournament/26621",
-      "flag50_url": "",
-      "also_listed_as": [],
-      "conflicts": "",
-      "has_girls_divisions": true,
-      "girls_divisions": [
-        "Girl's 10UG (Full)",
-        "Girl's 12UG (Full)"
-      ],
-      "open_divisions": [
-        "Boy's 6U",
-        "Boy's 6U/7U (Full)",
-        "Boy's 8U",
-        "Boy's 8U/9U (Full)",
-        "Boy's 10U (Full)",
-        "Boy's 11U (Full)",
-        "Boy's 12U (Full)",
-        "Boy's 13/14U"
-      ]
-    },
     {
       "id": "zorts-24260",
       "category": "flag",
@@ -2037,6 +1960,45 @@
         "Boy's Football (5v5 Lineman) MS/14u 5on5 Lineman",
         "Boy's Football (5v5 Lineman) 12u 5on5 Lineman",
         "Boy's Football (5v5 Lineman) 10u 5on5 Lineman"
+      ]
+    },
+    {
+      "id": "zorts-28876",
+      "category": "7v7",
+      "state": "TX",
+      "name": "Southwest Regional",
+      "start_date": "2027-02-06",
+      "end_date": "2027-02-07",
+      "city": "Fort Worth",
+      "venue": "4101 Thompson Road, Fort Worth, TX, USA",
+      "sport": "Boy's Football (7v7)",
+      "age_groups": "8u to 18u",
+      "divisions": "8u; 10u; 12u; 14u; 15u; 18u",
+      "entry_fee": "$700.00 USD per team",
+      "registration_ends": "Feb 3, 2027 @ 1:00 PM",
+      "organizer": "Championship 7v7",
+      "contact_email": "besgtx@gmail.com",
+      "contact_phone": "979-224-0035",
+      "event_url": "https://www.zortssports.com/join/tournament/28876",
+      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/28876",
+      "source": "zorts",
+      "sources": [
+        "zorts"
+      ],
+      "verified": false,
+      "zorts_url": "https://www.zortssports.com/join/tournament/28876",
+      "flag50_url": "",
+      "also_listed_as": [],
+      "conflicts": "",
+      "has_girls_divisions": false,
+      "girls_divisions": [],
+      "open_divisions": [
+        "8u",
+        "10u",
+        "12u",
+        "14u",
+        "15u",
+        "18u"
       ]
     },
     {
