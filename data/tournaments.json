@@ -1,10 +1,10 @@
 {
-  "generated": "2026-11-29T07:07:51",
+  "generated": "2026-11-30T07:06:20",
   "window": [
-    "2026-11-29",
-    "2027-06-29"
+    "2026-11-30",
+    "2027-06-30"
   ],
-  "count": 128,
+  "count": 129,
   "tournaments": [
     {
       "id": "zorts-24260",
@@ -158,8 +158,8 @@
       "name": "7V7 PRESEASON SERIES T-30",
       "start_date": "2026-12-06",
       "end_date": "2026-12-06",
-      "city": "Fort Worth",
-      "venue": "Fort Worth, TX, USA",
+      "city": "Denton",
+      "venue": "Denton High School, Bronco Way, Denton, TX, USA",
       "sport": "Boy's Football (7v7)",
       "age_groups": "6u to 18u",
       "divisions": "8U; 9U; 10U; 11U; 12U; 13U; 14U; 15U; 16U; 18U",
@@ -1238,6 +1238,47 @@
         "15U",
         "16U",
         "18U"
+      ]
+    },
+    {
+      "id": "zorts-28907",
+      "category": "7v7",
+      "state": "TX",
+      "name": "Lubbock Premier Winter Kickoff 7v7 Tournament",
+      "start_date": "2027-01-23",
+      "end_date": "2027-01-23",
+      "city": "Lubbock",
+      "venue": "Lubbock, TX, USA",
+      "sport": "Coed Football (7v7)",
+      "age_groups": "8u to 15u",
+      "divisions": "8u; 9u; 10u; 11u; 12u; 13u; 14u; 15u",
+      "entry_fee": "$0.00 USD per team",
+      "registration_ends": "Jan 23, 2027 @ 12:00 AM",
+      "organizer": "Lubbock Premier 7v7 League",
+      "contact_email": "jordansix.fj@gmail.com",
+      "contact_phone": "8065591656",
+      "event_url": "https://www.zortssports.com/join/tournament/28907",
+      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/28907",
+      "source": "zorts",
+      "sources": [
+        "zorts"
+      ],
+      "verified": false,
+      "zorts_url": "https://www.zortssports.com/join/tournament/28907",
+      "flag50_url": "",
+      "also_listed_as": [],
+      "conflicts": "",
+      "has_girls_divisions": false,
+      "girls_divisions": [],
+      "open_divisions": [
+        "8u",
+        "9u",
+        "10u",
+        "11u",
+        "12u",
+        "13u",
+        "14u",
+        "15u"
       ]
     },
     {
@@ -2539,9 +2580,9 @@
       "end_date": "2027-02-21",
       "city": "Houston",
       "venue": "C.E. King High School, East Sam Houston Parkway North, Houston, TX, USA",
-      "sport": "Boy's Football (7v7), Football (5v5 Lineman)",
+      "sport": "Football (7v7), Football (5v5 Lineman)",
       "age_groups": "8u to 18u",
-      "divisions": "Football (7v7) 10u; Football (7v7) 12U; Football (7v7) 14U; Football (7v7) 15U; Football (7v7) High School; Football (5v5 Lineman) 15u to 18u",
+      "divisions": "Boy's Football (7v7) 10u; Boy's Football (7v7) 12U; Boy's Football (7v7) 14U; Boy's Football (7v7) 15U; Boy's Football (7v7) High School; Boy's Football (5v5 Lineman) 15u to 18u; Girl's Football (7v7) High School",
       "entry_fee": "$900.00 USD per team",
       "registration_ends": "Feb 15, 2027 @ 11:00 PM",
       "organizer": "Battle Sports",
@@ -2558,15 +2599,17 @@
       "flag50_url": "",
       "also_listed_as": [],
       "conflicts": "",
-      "has_girls_divisions": false,
-      "girls_divisions": [],
+      "has_girls_divisions": true,
+      "girls_divisions": [
+        "Girl's Football (7v7) High School"
+      ],
       "open_divisions": [
-        "Football (7v7) 10u",
-        "Football (7v7) 12U",
-        "Football (7v7) 14U",
-        "Football (7v7) 15U",
-        "Football (7v7) High School",
-        "Football (5v5 Lineman) 15u to 18u"
+        "Boy's Football (7v7) 10u",
+        "Boy's Football (7v7) 12U",
+        "Boy's Football (7v7) 14U",
+        "Boy's Football (7v7) 15U",
+        "Boy's Football (7v7) High School",
+        "Boy's Football (5v5 Lineman) 15u to 18u"
       ]
     },
     {
