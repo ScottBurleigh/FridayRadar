@@ -43,6 +43,10 @@ DCTF_RANKINGS_URLS = (
 # Newest published week article first. Live /rankings is the board; week
 # number comes from the article title, never from the Last Week column.
 DCTF_WEEK_ARTICLE_FALLBACKS = (
+    "https://www.davecampbells.com/articles/2026/11/30/"
+    "official-txhsfb-ap-week-15-rankings-powered-by-dctx",
+    "https://www.texasfootball.com/article/2026/11/30/"
+    "official-txhsfb-ap-week-15-rankings-powered-by-dctx",
     "https://www.davecampbells.com/articles/2026/11/23/"
     "official-txhsfb-ap-week-14-rankings-powered-by-dctx",
     "https://www.texasfootball.com/article/2026/11/23/"
@@ -920,7 +924,7 @@ def dctf_article_url_candidates() -> list[str]:
     """Known week articles first, then recent Monday slugs. Never invents ranks."""
     urls: list[str] = list(DCTF_WEEK_ARTICLE_FALLBACKS)
     today = datetime.now(timezone.utc).date()
-    slug_weeks = (14, 13, 12, 11, 10, 9, 8, 7, 6)
+    slug_weeks = (16, 15, 14, 13, 12, 11, 10, 9, 8, 7, 6)
     for delta in range(0, 22):
         d = today - timedelta(days=delta)
         if d.weekday() != 0:
