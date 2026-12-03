@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-02T07:10:26",
+  "generated": "2026-12-03T07:11:06",
   "window": [
-    "2026-12-02",
-    "2027-07-02"
+    "2026-12-03",
+    "2027-07-03"
   ],
-  "count": 129,
+  "count": 131,
   "tournaments": [
     {
       "id": "zorts-24260",
@@ -545,7 +545,7 @@
       "sport": "Boy's Football (7v7)",
       "age_groups": "8u to 18u",
       "divisions": "",
-      "entry_fee": "$500.00 USD per team",
+      "entry_fee": "$350.00 USD per team",
       "registration_ends": "Dec 20, 2026 @ 12:00 AM",
       "organizer": "Up The Score",
       "contact_email": "Upthescorebusiness@gmail.com",
@@ -644,24 +644,24 @@
       ]
     },
     {
-      "id": "flag50-zs27750",
-      "category": "both",
+      "id": "zorts-27750",
+      "category": "7v7",
       "state": "TX",
       "name": "THE 5TH ANNUAL NATIONAL BOYS 7v7 & GIRLS FLAG 5V5 TOURNAMENT",
       "start_date": "2027-01-02",
       "end_date": "2027-01-03",
-      "city": "Converse",
-      "venue": "D. W. Rutledge Stadium, South Seguin Road, Converse, TX",
-      "sport": "Boy's Football (5v5, 7v7)",
+      "city": "San Antonio",
+      "venue": "UTSA, UTSA Circle, San Antonio, TX, USA",
+      "sport": "Football (7v7), Football (5v5 Flag)",
       "age_groups": "8u to 18u",
-      "divisions": "",
+      "divisions": "Boy's Football (7v7) 8U; Boy's Football (7v7) 9U; Boy's Football (7v7) 10U; Boy's Football (7v7) 11U; Boy's Football (7v7) 12U; Boy's Football (7v7) 14u; Boy's Football (7v7) 15u; Boy's Football (7v7) 16U; Boy's Football (7v7) 18U; Girl's Football (5v5 Flag) 8U; Girl's Football (5v5 Flag) 10U; Girl's Football (5v5 Flag) 12U; Girl's Football (5v5 Flag) HIGH SCHOOL; Girl's Football (5v5 Flag) 14u; Boy's Football (7v7) 13u",
       "entry_fee": "$475.75 USD per team",
-      "registration_ends": "",
+      "registration_ends": "Jan 14, 2027 @ 12:00 AM",
       "organizer": "The San Antonio Tone Baby\u2019s",
-      "contact_email": "",
-      "contact_phone": "",
-      "event_url": "https://flag50.com/tournaments/the-5th-annual-national-boys-7v7-girls-flag-5v5-tournament-converse-tx-zs27750",
-      "clubhouse_url": "https://www.zortssports.com/post/clubHouse?tid=27750",
+      "contact_email": "thesanantoniotonebabys@gmail.com",
+      "contact_phone": "2109067359",
+      "event_url": "https://www.zortssports.com/join/tournament/27750",
+      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/27750",
       "source": "flag50+zorts",
       "sources": [
         "flag50",
@@ -671,10 +671,27 @@
       "zorts_url": "https://www.zortssports.com/join/tournament/27750",
       "flag50_url": "https://flag50.com/tournaments/the-5th-annual-national-boys-7v7-girls-flag-5v5-tournament-converse-tx-zs27750",
       "also_listed_as": [],
-      "conflicts": "linked Zorts event 27750 is not in the Zorts feed; its page says: Football (7v7), Football (5v5 Flag) Tournament - January 2 to January 3, 2027",
-      "has_girls_divisions": false,
-      "girls_divisions": [],
-      "open_divisions": []
+      "conflicts": "city differs: zorts 27750=San Antonio; flag50 flag50-zs27750=Converse",
+      "has_girls_divisions": true,
+      "girls_divisions": [
+        "Girl's Football (5v5 Flag) 8U",
+        "Girl's Football (5v5 Flag) 10U",
+        "Girl's Football (5v5 Flag) 12U",
+        "Girl's Football (5v5 Flag) HIGH SCHOOL",
+        "Girl's Football (5v5 Flag) 14u"
+      ],
+      "open_divisions": [
+        "Boy's Football (7v7) 8U",
+        "Boy's Football (7v7) 9U",
+        "Boy's Football (7v7) 10U",
+        "Boy's Football (7v7) 11U",
+        "Boy's Football (7v7) 12U",
+        "Boy's Football (7v7) 14u",
+        "Boy's Football (7v7) 15u",
+        "Boy's Football (7v7) 16U",
+        "Boy's Football (7v7) 18U",
+        "Boy's Football (7v7) 13u"
+      ]
     },
     {
       "id": "zorts-27506",
@@ -1427,49 +1444,6 @@
       ]
     },
     {
-      "id": "zorts-27230",
-      "category": "flag",
-      "state": "TX",
-      "name": "The Built Different Legacy Classic",
-      "start_date": "2027-01-23",
-      "end_date": "2027-01-23",
-      "city": "Montgomery",
-      "venue": "Montgomery, TX 77316, USA",
-      "sport": "Football (5v5 Flag)",
-      "age_groups": "7u to 14u",
-      "divisions": "Boy's 7u; Boy's 8u; Boy's 9u; Boy's 10u; Boy's 12u; Boy's 14u; Girl's 10u; Girl's 12u; Girl's 14u",
-      "entry_fee": "$375.00 USD per team",
-      "registration_ends": "Jan 22, 2027 @ 6:00 PM",
-      "organizer": "The Mob Flag Football",
-      "contact_email": "themobflagfootball@gmail.com",
-      "contact_phone": "2253647614",
-      "event_url": "https://www.zortssports.com/join/tournament/27230",
-      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/27230",
-      "source": "zorts",
-      "sources": [
-        "zorts"
-      ],
-      "verified": false,
-      "zorts_url": "https://www.zortssports.com/join/tournament/27230",
-      "flag50_url": "",
-      "also_listed_as": [],
-      "conflicts": "",
-      "has_girls_divisions": true,
-      "girls_divisions": [
-        "Girl's 10u",
-        "Girl's 12u",
-        "Girl's 14u"
-      ],
-      "open_divisions": [
-        "Boy's 7u",
-        "Boy's 8u",
-        "Boy's 9u",
-        "Boy's 10u",
-        "Boy's 12u",
-        "Boy's 14u"
-      ]
-    },
-    {
       "id": "zorts-28365",
       "category": "flag",
       "state": "TX",
@@ -1550,6 +1524,49 @@
         "Coed 8u Coed",
         "Coed 10u Coed",
         "Coed 12u Coed"
+      ]
+    },
+    {
+      "id": "zorts-27230",
+      "category": "flag",
+      "state": "TX",
+      "name": "The Built Different Legacy Classic",
+      "start_date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "city": "Montgomery",
+      "venue": "240 Deerbourne Ridge Drive, Montgomery, TX 77316, USA",
+      "sport": "Football (5v5 Flag)",
+      "age_groups": "7u to 14u",
+      "divisions": "Boy's 7u; Boy's 8u; Boy's 9u; Boy's 10u; Boy's 12u; Boy's 14u; Girl's 10u; Girl's 12u; Girl's 14u",
+      "entry_fee": "$325.00 USD per team",
+      "registration_ends": "Jan 22, 2027 @ 6:00 PM",
+      "organizer": "The Mob Flag Football",
+      "contact_email": "themobflagfootball@gmail.com",
+      "contact_phone": "2253647614",
+      "event_url": "https://www.zortssports.com/join/tournament/27230",
+      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/27230",
+      "source": "zorts",
+      "sources": [
+        "zorts"
+      ],
+      "verified": false,
+      "zorts_url": "https://www.zortssports.com/join/tournament/27230",
+      "flag50_url": "",
+      "also_listed_as": [],
+      "conflicts": "",
+      "has_girls_divisions": true,
+      "girls_divisions": [
+        "Girl's 10u",
+        "Girl's 12u",
+        "Girl's 14u"
+      ],
+      "open_divisions": [
+        "Boy's 7u",
+        "Boy's 8u",
+        "Boy's 9u",
+        "Boy's 10u",
+        "Boy's 12u",
+        "Boy's 14u"
       ]
     },
     {
@@ -1916,6 +1933,54 @@
         "15U / 9th Grade",
         "16U / JV",
         "18U / Varsity"
+      ]
+    },
+    {
+      "id": "zorts-28069",
+      "category": "7v7",
+      "state": "TX",
+      "name": "BATTLE IN THE TONE 5",
+      "start_date": "2027-02-06",
+      "end_date": "2027-02-09",
+      "city": "Converse",
+      "venue": "D. W. Rutledge Stadium, South Seguin Road, Converse, TX, USA",
+      "sport": "Football (7v7), Football (5v5 Flag)",
+      "age_groups": "8u to 18u",
+      "divisions": "Boy's Football (7v7) 8u; Boy's Football (7v7) 10u; Boy's Football (7v7) 12u; Boy's Football (7v7) 14u; Boy's Football (7v7) 15u; Boy's Football (7v7) 18u; Girl's Football (5v5 Flag) 8u; Girl's Football (5v5 Flag) 10u; Girl's Football (5v5 Flag) 12u; Girl's Football (5v5 Flag) 14u; Girl's Football (5v5 Flag) High School; Boy's Football (7v7) 9u; Boy's Football (7v7) 11u; Boy's Football (7v7) 16u",
+      "entry_fee": "$475.99 USD per team",
+      "registration_ends": "Feb 9, 2027 @ 12:00 AM",
+      "organizer": "The San Antonio Tone Baby\u2019s",
+      "contact_email": "thesanantoniotonebabys@gmail.com",
+      "contact_phone": "2109067359",
+      "event_url": "https://www.zortssports.com/join/tournament/28069",
+      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/28069",
+      "source": "zorts",
+      "sources": [
+        "zorts"
+      ],
+      "verified": false,
+      "zorts_url": "https://www.zortssports.com/join/tournament/28069",
+      "flag50_url": "",
+      "also_listed_as": [],
+      "conflicts": "",
+      "has_girls_divisions": true,
+      "girls_divisions": [
+        "Girl's Football (5v5 Flag) 8u",
+        "Girl's Football (5v5 Flag) 10u",
+        "Girl's Football (5v5 Flag) 12u",
+        "Girl's Football (5v5 Flag) 14u",
+        "Girl's Football (5v5 Flag) High School"
+      ],
+      "open_divisions": [
+        "Boy's Football (7v7) 8u",
+        "Boy's Football (7v7) 10u",
+        "Boy's Football (7v7) 12u",
+        "Boy's Football (7v7) 14u",
+        "Boy's Football (7v7) 15u",
+        "Boy's Football (7v7) 18u",
+        "Boy's Football (7v7) 9u",
+        "Boy's Football (7v7) 11u",
+        "Boy's Football (7v7) 16u"
       ]
     },
     {
@@ -2746,6 +2811,55 @@
         "13u to 14u",
         "15u to 16u",
         "17u to 18u"
+      ]
+    },
+    {
+      "id": "zorts-28070",
+      "category": "7v7",
+      "state": "TX",
+      "name": "THE I-35 SHOOTOUT",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-21",
+      "city": "New Braunfels",
+      "venue": "Canyon High School, Interstate 35, New Braunfels, TX, USA",
+      "sport": "Football (7v7), Football (5v5 Flag)",
+      "age_groups": "8u to 18u",
+      "divisions": "Boy's Football (7v7) 8u; Boy's Football (7v7) 9u; Boy's Football (7v7) 10u; Boy's Football (7v7) 11u; Boy's Football (7v7) 12u; Boy's Football (7v7) 13u; Boy's Football (7v7) 14u; Boy's Football (7v7) 15u; Boy's Football (7v7) 16u; Boy's Football (7v7) 18u; Girl's Football (5v5 Flag) 8u; Girl's Football (5v5 Flag) 10u; Girl's Football (5v5 Flag) 12u; Girl's Football (5v5 Flag) 14u; Girl's Football (5v5 Flag) High School",
+      "entry_fee": "$475.00 USD per team",
+      "registration_ends": "Feb 26, 2027 @ 12:00 AM",
+      "organizer": "The San Antonio Tone Baby\u2019s",
+      "contact_email": "thesanantoniotonebabys@gmail.com",
+      "contact_phone": "2109067359",
+      "event_url": "https://www.zortssports.com/join/tournament/28070",
+      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/28070",
+      "source": "zorts",
+      "sources": [
+        "zorts"
+      ],
+      "verified": false,
+      "zorts_url": "https://www.zortssports.com/join/tournament/28070",
+      "flag50_url": "",
+      "also_listed_as": [],
+      "conflicts": "",
+      "has_girls_divisions": true,
+      "girls_divisions": [
+        "Girl's Football (5v5 Flag) 8u",
+        "Girl's Football (5v5 Flag) 10u",
+        "Girl's Football (5v5 Flag) 12u",
+        "Girl's Football (5v5 Flag) 14u",
+        "Girl's Football (5v5 Flag) High School"
+      ],
+      "open_divisions": [
+        "Boy's Football (7v7) 8u",
+        "Boy's Football (7v7) 9u",
+        "Boy's Football (7v7) 10u",
+        "Boy's Football (7v7) 11u",
+        "Boy's Football (7v7) 12u",
+        "Boy's Football (7v7) 13u",
+        "Boy's Football (7v7) 14u",
+        "Boy's Football (7v7) 15u",
+        "Boy's Football (7v7) 16u",
+        "Boy's Football (7v7) 18u"
       ]
     },
     {
