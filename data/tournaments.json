@@ -1,54 +1,11 @@
 {
-  "generated": "2026-12-03T07:11:06",
+  "generated": "2026-12-04T07:06:13",
   "window": [
-    "2026-12-03",
-    "2027-07-03"
+    "2026-12-04",
+    "2027-07-04"
   ],
   "count": 131,
   "tournaments": [
-    {
-      "id": "zorts-24260",
-      "category": "flag",
-      "state": "TX",
-      "name": "2026 Pinnacle Football National Championships \u2013 Corpus Christi",
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-07",
-      "city": "Corpus Christi",
-      "venue": "3202 Cabaniss Pkwy, Corpus Christi, TX 78415, USA",
-      "sport": "Boy's Football (5v5 Flag), Football (Tackle)",
-      "age_groups": "4u to 13u",
-      "divisions": "Football (5v5 Flag) 6U - 11 Man Flag REC; Football (Tackle) 6U REC; Football (Tackle) 7u REC; Football (Tackle) 8U REC; Football (Tackle) 9U REC; Football (Tackle) 10U REC; Football (Tackle) 11U REC; Football (Tackle) 12U REC; Football (Tackle) 13U REC",
-      "entry_fee": "$500.00 USD per team",
-      "registration_ends": "Dec 2, 2026 @ 11:00 PM",
-      "organizer": "Pinnacle",
-      "contact_email": "tourneys@psgllc.org",
-      "contact_phone": "4702138405",
-      "event_url": "https://www.zortssports.com/join/tournament/24260",
-      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/24260",
-      "source": "flag50+zorts",
-      "sources": [
-        "flag50",
-        "zorts"
-      ],
-      "verified": true,
-      "zorts_url": "https://www.zortssports.com/join/tournament/24260",
-      "flag50_url": "https://flag50.com/tournaments/2026-pinnacle-football-national-championships-corpus-christi-corpus-christi-tx-24260",
-      "also_listed_as": [],
-      "conflicts": "Flag50 eventType='review'",
-      "has_girls_divisions": false,
-      "girls_divisions": [],
-      "open_divisions": [
-        "Football (5v5 Flag) 6U - 11 Man Flag REC",
-        "Football (Tackle) 6U REC",
-        "Football (Tackle) 7u REC",
-        "Football (Tackle) 8U REC",
-        "Football (Tackle) 9U REC",
-        "Football (Tackle) 10U REC",
-        "Football (Tackle) 11U REC",
-        "Football (Tackle) 12U REC",
-        "Football (Tackle) 13U REC"
-      ]
-    },
     {
       "id": "zorts-27334",
       "category": "flag",
@@ -62,7 +19,7 @@
       "age_groups": "7u to 18u",
       "divisions": "",
       "entry_fee": "$297.00 USD per team",
-      "registration_ends": "Dec 3, 2026 @ 12:00 AM",
+      "registration_ends": "Dec 4, 2026 @ 12:00 AM",
       "organizer": "G-Series Tournaments",
       "contact_email": "ssmith@gridironfb.com",
       "contact_phone": "817-690-8458",
@@ -164,7 +121,7 @@
       "age_groups": "6u to 18u",
       "divisions": "8U; 9U; 10U; 11U; 12U; 13U; 14U; 15U; 16U; 18U",
       "entry_fee": "$250.00 USD per team",
-      "registration_ends": "Dec 3, 2026 @ 10:00 PM",
+      "registration_ends": "Dec 3, 2026 @ 12:00 PM",
       "organizer": "TEXAS CHAMPIONS",
       "contact_email": "7on7txcl@gmail.com",
       "contact_phone": "9792016869",
@@ -239,7 +196,7 @@
       "venue": "Dallas, TX, USA",
       "sport": "Football (5v5 Flag)",
       "age_groups": "7u to 18u",
-      "divisions": "Boy's 8U 5v5; Girl's 8U 5v5; Boy's 10U 5v5 (Full); Girl's 10U 5v5; Boy's 12U 5v5; Girl's 12U 5v5; Boy's 14U 5v5; Girl's 14U 5v5; Boy's 16U 5v5; Girl's 16U 5v5; Boy's 18U 5v5; Girl's 18U 5v5",
+      "divisions": "Boy's 8U 5v5; Girl's 8U 5v5; Boy's 10U 5v5; Girl's 10U 5v5; Boy's 12U 5v5; Girl's 12U 5v5; Boy's 14U 5v5 (Full); Girl's 14U 5v5; Boy's 16U 5v5; Girl's 16U 5v5; Boy's 18U 5v5; Girl's 18U 5v5",
       "entry_fee": "$550.00 USD per team",
       "registration_ends": "Dec 7, 2026 @ 11:55 PM",
       "organizer": "5v5 Sports",
@@ -268,9 +225,9 @@
       ],
       "open_divisions": [
         "Boy's 8U 5v5",
-        "Boy's 10U 5v5 (Full)",
+        "Boy's 10U 5v5",
         "Boy's 12U 5v5",
-        "Boy's 14U 5v5",
+        "Boy's 14U 5v5 (Full)",
         "Boy's 16U 5v5",
         "Boy's 18U 5v5"
       ]
@@ -909,7 +866,7 @@
       "venue": "AT&T Stadium Tours, AT&T Way, Arlington, TX, USA",
       "sport": "Football (5v5 Flag)",
       "age_groups": "5u to 18u",
-      "divisions": "Boy's 5U; Boy's 6U; Boy's 7U; Boy's 8U; Boy's 9U; Boy's 10U; Boy's 11U; Boy's 12U; Boy's 13U; Boy's 14U; Girl's 8UG; Girl's 10UG; Girl's 12UG; Girl's 14UG; Girl's HSG",
+      "divisions": "Boy's 5U; Boy's 6U; Boy's 7U; Boy's 8U; Boy's 9U; Boy's 10U; Boy's 11U; Boy's 12U; Boy's 13U; Boy's 14U (Full); Girl's 8UG; Girl's 10UG; Girl's 12UG; Girl's 14UG; Girl's HSG",
       "entry_fee": "$495.00 USD per team",
       "registration_ends": "Jan 10, 2027 @ 12:00 AM",
       "organizer": "FlagFootballX",
@@ -945,7 +902,7 @@
         "Boy's 11U",
         "Boy's 12U",
         "Boy's 13U",
-        "Boy's 14U"
+        "Boy's 14U (Full)"
       ]
     },
     {
@@ -1316,16 +1273,16 @@
     },
     {
       "id": "zorts-28907",
-      "category": "7v7",
+      "category": "both",
       "state": "TX",
       "name": "Lubbock Premier Winter Kickoff 7v7 Tournament",
       "start_date": "2027-01-23",
       "end_date": "2027-01-23",
       "city": "Lubbock",
       "venue": "Lubbock, TX, USA",
-      "sport": "Coed Football (7v7)",
-      "age_groups": "8u to 15u",
-      "divisions": "8u; 9u; 10u; 11u; 12u; 13u; 14u; 15u",
+      "sport": "Coed Football (7v7), Football (5v5 Flag)",
+      "age_groups": "4u to 15u",
+      "divisions": "Football (7v7) 8u; Football (7v7) 9u; Football (7v7) 10u; Football (7v7) 11u; Football (7v7) 12u; Football (7v7) 13u; Football (7v7) 14u; Football (7v7) 15u; Football (5v5 Flag) 4u to 5u; Football (5v5 Flag) 6u to 7u; Football (7v7) 8u to 9u; Football (5v5 Flag) 10u to 11u; Football (5v5 Flag) 12u to 13u; Football (5v5 Flag) 14u to 15u",
       "entry_fee": "$0.00 USD per team",
       "registration_ends": "Jan 17, 2027 @ 12:00 AM",
       "organizer": "Lubbock Premier 7v7 League",
@@ -1345,14 +1302,20 @@
       "has_girls_divisions": false,
       "girls_divisions": [],
       "open_divisions": [
-        "8u",
-        "9u",
-        "10u",
-        "11u",
-        "12u",
-        "13u",
-        "14u",
-        "15u"
+        "Football (7v7) 8u",
+        "Football (7v7) 9u",
+        "Football (7v7) 10u",
+        "Football (7v7) 11u",
+        "Football (7v7) 12u",
+        "Football (7v7) 13u",
+        "Football (7v7) 14u",
+        "Football (7v7) 15u",
+        "Football (5v5 Flag) 4u to 5u",
+        "Football (5v5 Flag) 6u to 7u",
+        "Football (7v7) 8u to 9u",
+        "Football (5v5 Flag) 10u to 11u",
+        "Football (5v5 Flag) 12u to 13u",
+        "Football (5v5 Flag) 14u to 15u"
       ]
     },
     {
@@ -1362,8 +1325,8 @@
       "name": "RATED FIVE STAR 7v7 2027 DALLAS TX 1.23-1.24",
       "start_date": "2027-01-23",
       "end_date": "2027-01-24",
-      "city": "Dallas",
-      "venue": "Dallas, TX, USA",
+      "city": "Denton",
+      "venue": "Denton High School, Bronco Way, Denton, TX, USA",
       "sport": "Football (7v7), Football (5v5 Flag)",
       "age_groups": "6u to 18u",
       "divisions": "Coed Football (7v7) 8U; Coed Football (7v7) 10U; Coed Football (7v7) 12U; Coed Football (7v7) 13U; Coed Football (7v7) 14U; Coed Football (7v7) 15U; Coed Football (7v7) 18U; Girl's Football (5v5 Flag) 10U; Girl's Football (5v5 Flag) 12U; Girl's Football (5v5 Flag) 14U; Girl's Football (5v5 Flag) High School",
@@ -1383,7 +1346,7 @@
       "zorts_url": "https://www.zortssports.com/join/tournament/27030",
       "flag50_url": "https://flag50.com/tournaments/rated-five-star-7v7-2027-dallas-tx-1-23-1-24-dallas-tx-zs27030",
       "also_listed_as": [],
-      "conflicts": "",
+      "conflicts": "city differs: zorts 27030=Denton; flag50 flag50-zs27030=Dallas",
       "has_girls_divisions": true,
       "girls_divisions": [
         "Girl's Football (5v5 Flag) 10U",
@@ -2904,6 +2867,46 @@
         "Boy's Boy's 12U",
         "Boy's Boy's 14U",
         "Boy's Boy's HS"
+      ]
+    },
+    {
+      "id": "zorts-28515",
+      "category": "7v7",
+      "state": "TX",
+      "name": "HERO DALLAS",
+      "start_date": "2027-02-27",
+      "end_date": "2027-02-28",
+      "city": "Dallas",
+      "venue": "Dallas, TX, USA",
+      "sport": "Football (7v7)",
+      "age_groups": "10u to 18u",
+      "divisions": "Boy's 10u; Boy's 12u; Boy's 14u; Boy's 15u; Boy's 18u; Girl's 18u Girls",
+      "entry_fee": "",
+      "registration_ends": "",
+      "organizer": "HERO 7V7",
+      "contact_email": "hero7v7@herosportz.com",
+      "contact_phone": "2149494489",
+      "event_url": "https://www.zortssports.com/join/tournament/28515",
+      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/28515",
+      "source": "zorts",
+      "sources": [
+        "zorts"
+      ],
+      "verified": false,
+      "zorts_url": "https://www.zortssports.com/join/tournament/28515",
+      "flag50_url": "",
+      "also_listed_as": [],
+      "conflicts": "",
+      "has_girls_divisions": true,
+      "girls_divisions": [
+        "Girl's 18u Girls"
+      ],
+      "open_divisions": [
+        "Boy's 10u",
+        "Boy's 12u",
+        "Boy's 14u",
+        "Boy's 15u",
+        "Boy's 18u"
       ]
     },
     {
