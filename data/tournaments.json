@@ -1,44 +1,11 @@
 {
-  "generated": "2026-12-04T07:06:13",
+  "generated": "2026-12-05T07:07:26",
   "window": [
-    "2026-12-04",
-    "2027-07-04"
+    "2026-12-05",
+    "2027-07-05"
   ],
-  "count": 131,
+  "count": 130,
   "tournaments": [
-    {
-      "id": "zorts-27334",
-      "category": "flag",
-      "state": "TX",
-      "name": "Gridiron's G5 National Qualifier",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "city": "Fort Worth",
-      "venue": "Boswell High School In Fort Worth Texas, West Bailey Boswell Road, Fort Worth, TX, USA",
-      "sport": "Football (5v5 Flag)",
-      "age_groups": "7u to 18u",
-      "divisions": "",
-      "entry_fee": "$297.00 USD per team",
-      "registration_ends": "Dec 4, 2026 @ 12:00 AM",
-      "organizer": "G-Series Tournaments",
-      "contact_email": "ssmith@gridironfb.com",
-      "contact_phone": "817-690-8458",
-      "event_url": "https://www.zortssports.com/join/tournament/27334",
-      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/27334",
-      "source": "flag50+zorts",
-      "sources": [
-        "flag50",
-        "zorts"
-      ],
-      "verified": true,
-      "zorts_url": "https://www.zortssports.com/join/tournament/27334",
-      "flag50_url": "https://flag50.com/tournaments/gridiron-s-g5-national-qualifier-fort-worth-tx-zs27334",
-      "also_listed_as": [],
-      "conflicts": "fee differs: zorts 27334=$297.00 USD per team; flag50 flag50-zs27334=$395.00 USD per team",
-      "has_girls_divisions": false,
-      "girls_divisions": [],
-      "open_divisions": []
-    },
     {
       "id": "flag50-ffd36e74e8",
       "category": "flag",
@@ -866,7 +833,7 @@
       "venue": "AT&T Stadium Tours, AT&T Way, Arlington, TX, USA",
       "sport": "Football (5v5 Flag)",
       "age_groups": "5u to 18u",
-      "divisions": "Boy's 5U; Boy's 6U; Boy's 7U; Boy's 8U; Boy's 9U; Boy's 10U; Boy's 11U; Boy's 12U; Boy's 13U; Boy's 14U (Full); Girl's 8UG; Girl's 10UG; Girl's 12UG; Girl's 14UG; Girl's HSG",
+      "divisions": "Boy's 5U; Boy's 6U; Boy's 7U; Boy's 8U; Boy's 9U; Boy's 10U; Boy's 11U; Boy's 12U; Boy's 13U; Boy's 14U; Girl's 8UG; Girl's 10UG; Girl's 12UG; Girl's 14UG; Girl's HSG",
       "entry_fee": "$495.00 USD per team",
       "registration_ends": "Jan 10, 2027 @ 12:00 AM",
       "organizer": "FlagFootballX",
@@ -902,7 +869,7 @@
         "Boy's 11U",
         "Boy's 12U",
         "Boy's 13U",
-        "Boy's 14U (Full)"
+        "Boy's 14U"
       ]
     },
     {
