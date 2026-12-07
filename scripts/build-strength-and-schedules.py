@@ -854,9 +854,9 @@ def parse_dctf_article_table(html: str) -> list[dict]:
         re.I | re.S,
     )
     if not block_m:
-        # Current DCTX articles use <h1>6A</h1> rather than the CLASS 6A label.
+        # Current DCTX articles use <h1>6A</h1> or <h2>6A</h2> rather than CLASS 6A.
         block_m = re.search(
-            r"<h1[^>]*>\s*6A\s*</h1>(?P<body>.*?)(?:<h1[^>]*>\s*5A)",
+            r"<h[12][^>]*>\s*6A\s*</h[12]>(?P<body>.*?)(?:<h[12][^>]*>\s*5A)",
             html or "",
             re.I | re.S,
         )
@@ -996,7 +996,7 @@ def fetch_newest_dctf_week_article() -> tuple[str, str, int | None]:
             continue
         has_6a = bool(
             re.search(r"CLASS\s*6A", article or "", re.I)
-            or re.search(r"<h1[^>]*>\s*6A\s*</h1>", article or "", re.I)
+            or re.search(r"<h[12][^>]*>\s*6A\s*</h[12]>", article or "", re.I)
         )
         if "Page Not Found" in (article or "") and not has_6a:
             continue

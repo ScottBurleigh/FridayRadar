@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T07:06:14",
+  "generated": "2026-12-07T19:12:52",
   "window": [
     "2026-12-07",
     "2027-07-07"
@@ -17,7 +17,7 @@
       "venue": "Dallas, TX, USA",
       "sport": "Football (5v5 Flag)",
       "age_groups": "7u to 18u",
-      "divisions": "Boy's 8U 5v5; Girl's 8U 5v5; Boy's 10U 5v5; Girl's 10U 5v5 (Full); Boy's 12U 5v5 (Full); Girl's 12U 5v5; Boy's 14U 5v5 (Full); Girl's 14U 5v5; Boy's 16U 5v5; Girl's 16U 5v5; Boy's 18U 5v5; Girl's 18U 5v5",
+      "divisions": "Boy's 8U 5v5; Girl's 8U 5v5; Girl's 12U 5v5; Girl's 14U 5v5; Boy's 16U 5v5; Girl's 16U 5v5; Boy's 18U 5v5; Girl's 18U 5v5",
       "entry_fee": "$550.00 USD per team",
       "registration_ends": "Dec 7, 2026 @ 11:55 PM",
       "organizer": "5v5 Sports",
@@ -38,7 +38,6 @@
       "has_girls_divisions": true,
       "girls_divisions": [
         "Girl's 8U 5v5",
-        "Girl's 10U 5v5 (Full)",
         "Girl's 12U 5v5",
         "Girl's 14U 5v5",
         "Girl's 16U 5v5",
@@ -46,9 +45,6 @@
       ],
       "open_divisions": [
         "Boy's 8U 5v5",
-        "Boy's 10U 5v5",
-        "Boy's 12U 5v5 (Full)",
-        "Boy's 14U 5v5 (Full)",
         "Boy's 16U 5v5",
         "Boy's 18U 5v5"
       ]
@@ -687,7 +683,7 @@
       "venue": "AT&T Stadium Tours, AT&T Way, Arlington, TX, USA",
       "sport": "Football (5v5 Flag)",
       "age_groups": "5u to 18u",
-      "divisions": "Boy's 5U; Boy's 6U; Boy's 7U; Boy's 8U; Boy's 9U; Boy's 10U; Boy's 11U; Boy's 12U; Boy's 13U (Full); Boy's 14U (Full); Girl's 8UG; Girl's 10UG; Girl's 12UG; Girl's 14UG; Girl's HSG",
+      "divisions": "Boy's 5U; Boy's 6U; Boy's 7U; Boy's 8U; Boy's 9U; Boy's 10U; Boy's 11U; Boy's 12U; Boy's 14U; Girl's 8UG; Girl's 10UG; Girl's 12UG; Girl's 14UG; Girl's HSG",
       "entry_fee": "$495.00 USD per team",
       "registration_ends": "Jan 10, 2027 @ 12:00 AM",
       "organizer": "FlagFootballX",
@@ -722,8 +718,7 @@
         "Boy's 10U",
         "Boy's 11U",
         "Boy's 12U",
-        "Boy's 13U (Full)",
-        "Boy's 14U (Full)"
+        "Boy's 14U"
       ]
     },
     {
