@@ -1,45 +1,11 @@
 {
-  "generated": "2026-12-06T07:05:25",
+  "generated": "2026-12-07T07:06:14",
   "window": [
-    "2026-12-06",
-    "2027-07-06"
+    "2026-12-07",
+    "2027-07-07"
   ],
-  "count": 127,
+  "count": 128,
   "tournaments": [
-    {
-      "id": "zorts-28975",
-      "category": "7v7",
-      "state": "TX",
-      "name": "7v7 Cowboy Stadium Showcase",
-      "start_date": "2026-12-08",
-      "end_date": "2026-12-08",
-      "city": "Arlington",
-      "venue": "AT&T Stadium, AT&T Way, Arlington, TX, USA",
-      "sport": "Boy's Football (7v7)",
-      "age_groups": "11u to 12u",
-      "divisions": "12U",
-      "entry_fee": "$299.00 USD per team",
-      "registration_ends": "Dec 6, 2026 @ 12:00 AM",
-      "organizer": "Gridiron Texas Elite Tournaments",
-      "contact_email": "ssmith@gridironfb.com",
-      "contact_phone": "(817) 690-8458",
-      "event_url": "https://www.zortssports.com/join/tournament/28975",
-      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/28975",
-      "source": "zorts",
-      "sources": [
-        "zorts"
-      ],
-      "verified": false,
-      "zorts_url": "https://www.zortssports.com/join/tournament/28975",
-      "flag50_url": "",
-      "also_listed_as": [],
-      "conflicts": "",
-      "has_girls_divisions": false,
-      "girls_divisions": [],
-      "open_divisions": [
-        "12U"
-      ]
-    },
     {
       "id": "zorts-26812",
       "category": "flag",
@@ -51,7 +17,7 @@
       "venue": "Dallas, TX, USA",
       "sport": "Football (5v5 Flag)",
       "age_groups": "7u to 18u",
-      "divisions": "Boy's 8U 5v5 (Full); Girl's 8U 5v5; Boy's 10U 5v5; Girl's 10U 5v5; Boy's 12U 5v5; Girl's 12U 5v5; Boy's 14U 5v5 (Full); Girl's 14U 5v5; Boy's 16U 5v5; Girl's 16U 5v5; Boy's 18U 5v5; Girl's 18U 5v5",
+      "divisions": "Boy's 8U 5v5; Girl's 8U 5v5; Boy's 10U 5v5; Girl's 10U 5v5 (Full); Boy's 12U 5v5 (Full); Girl's 12U 5v5; Boy's 14U 5v5 (Full); Girl's 14U 5v5; Boy's 16U 5v5; Girl's 16U 5v5; Boy's 18U 5v5; Girl's 18U 5v5",
       "entry_fee": "$550.00 USD per team",
       "registration_ends": "Dec 7, 2026 @ 11:55 PM",
       "organizer": "5v5 Sports",
@@ -72,16 +38,16 @@
       "has_girls_divisions": true,
       "girls_divisions": [
         "Girl's 8U 5v5",
-        "Girl's 10U 5v5",
+        "Girl's 10U 5v5 (Full)",
         "Girl's 12U 5v5",
         "Girl's 14U 5v5",
         "Girl's 16U 5v5",
         "Girl's 18U 5v5"
       ],
       "open_divisions": [
-        "Boy's 8U 5v5 (Full)",
+        "Boy's 8U 5v5",
         "Boy's 10U 5v5",
-        "Boy's 12U 5v5",
+        "Boy's 12U 5v5 (Full)",
         "Boy's 14U 5v5 (Full)",
         "Boy's 16U 5v5",
         "Boy's 18U 5v5"
@@ -225,7 +191,7 @@
       "age_groups": "6u to 18u",
       "divisions": "Boy's Football (5v5 Flag) 6U; Boy's Football (5v5 Flag) 7U; Boy's Football (5v5 Flag) 8U; Boy's Football (5v5 Flag) 9U; Boy's Football (5v5 Flag) 10U; Boy's Football (5v5 Flag) 11U; Boy's Football (5v5 Flag) 12U; Boy's Football (5v5 Flag) 13U; Boy's Football (5v5 Flag) 14U; Boy's Football (5v5 Flag) HS; Boy's Football (5v5 Flag) 8U Air it Out; Boy's Football (5v5 Flag) 10U Air it Out; Boy's Football (5v5 Flag) 12U Air it Out; Boy's Football (5v5 Flag) 14U Air it Out; Girl's Football (5v5 Flag) 8U; Girl's Football (5v5 Flag) 10U; Girl's Football (5v5 Flag) 12U; Girl's Football (5v5 Flag) 14U; Girl's Football (5v5 Flag) 16U; Girl's Football (5v5 Flag) 18U; Girl's Football (5v5 Flag) 8U Air it Out; Girl's Football (5v5 Flag) 10U Air it Out; Girl's Football (5v5 Flag) 12U Air it Out; Girl's Football (5v5 Flag) 14U Air it Out; Girl's Football (5v5 Flag) HS Air it Out; Girl's Football (7v7) HS",
       "entry_fee": "$425.00 USD per team",
-      "registration_ends": "Dec 8, 2026 @ 11:55 PM",
+      "registration_ends": "Dec 9, 2026 @ 11:55 PM",
       "organizer": "Rise Up Flag Football",
       "contact_email": "cassie@riseupflagfootball.com",
       "contact_phone": "8177132129",
@@ -721,7 +687,7 @@
       "venue": "AT&T Stadium Tours, AT&T Way, Arlington, TX, USA",
       "sport": "Football (5v5 Flag)",
       "age_groups": "5u to 18u",
-      "divisions": "Boy's 5U; Boy's 6U; Boy's 7U; Boy's 8U; Boy's 9U; Boy's 10U; Boy's 11U; Boy's 12U; Boy's 13U; Boy's 14U; Girl's 8UG; Girl's 10UG; Girl's 12UG; Girl's 14UG; Girl's HSG",
+      "divisions": "Boy's 5U; Boy's 6U; Boy's 7U; Boy's 8U; Boy's 9U; Boy's 10U; Boy's 11U; Boy's 12U; Boy's 13U (Full); Boy's 14U (Full); Girl's 8UG; Girl's 10UG; Girl's 12UG; Girl's 14UG; Girl's HSG",
       "entry_fee": "$495.00 USD per team",
       "registration_ends": "Jan 10, 2027 @ 12:00 AM",
       "organizer": "FlagFootballX",
@@ -756,8 +722,8 @@
         "Boy's 10U",
         "Boy's 11U",
         "Boy's 12U",
-        "Boy's 13U",
-        "Boy's 14U"
+        "Boy's 13U (Full)",
+        "Boy's 14U (Full)"
       ]
     },
     {
@@ -5166,6 +5132,88 @@
         "15U",
         "18U",
         "8u"
+      ]
+    },
+    {
+      "id": "zorts-29097",
+      "category": "7v7",
+      "state": "TX",
+      "name": "LONESTAR TX7v7 SCHOOL-BASED Powered by The LIST",
+      "start_date": "2027-05-22",
+      "end_date": "2027-05-22",
+      "city": "College Station",
+      "venue": "Veterans Park and Athletic Complex, Harvey Road, College Station, TX, USA",
+      "sport": "Boy's Football (7v7)",
+      "age_groups": "10u to 18u",
+      "divisions": "5th Grade; 6th Grade; 7th Grade; 8th Grade; JV; Varsity",
+      "entry_fee": "$575.00 USD per team",
+      "registration_ends": "May 19, 2027 @ 12:00 AM",
+      "organizer": "Texas Youth 7v7 State Championship",
+      "contact_email": "charliedcortez44@gmail.com",
+      "contact_phone": "7135988470",
+      "event_url": "https://www.zortssports.com/join/tournament/29097",
+      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/29097",
+      "source": "zorts",
+      "sources": [
+        "zorts"
+      ],
+      "verified": false,
+      "zorts_url": "https://www.zortssports.com/join/tournament/29097",
+      "flag50_url": "",
+      "also_listed_as": [],
+      "conflicts": "",
+      "has_girls_divisions": false,
+      "girls_divisions": [],
+      "open_divisions": [
+        "5th Grade",
+        "6th Grade",
+        "7th Grade",
+        "8th Grade",
+        "JV",
+        "Varsity"
+      ]
+    },
+    {
+      "id": "zorts-29096",
+      "category": "7v7",
+      "state": "TX",
+      "name": "OPEN-SELECT TX7V7 STATE CHAMPIONSHIPS Powered by THE LIST",
+      "start_date": "2027-05-22",
+      "end_date": "2027-05-23",
+      "city": "College Station",
+      "venue": "Veterans Park and Athletic Complex, Harvey Road, College Station, TX, USA",
+      "sport": "Boy's Football (7v7)",
+      "age_groups": "8u to 18u",
+      "divisions": "8U; 9U; 10U; 11u; 12U; 13U; 14U; 15U; 16U; 18U",
+      "entry_fee": "$675.00 USD per team",
+      "registration_ends": "May 19, 2027 @ 12:00 AM",
+      "organizer": "Texas Youth 7v7 State Championship",
+      "contact_email": "charliedcortez44@gmail.com",
+      "contact_phone": "7135988470",
+      "event_url": "https://www.zortssports.com/join/tournament/29096",
+      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/29096",
+      "source": "zorts",
+      "sources": [
+        "zorts"
+      ],
+      "verified": false,
+      "zorts_url": "https://www.zortssports.com/join/tournament/29096",
+      "flag50_url": "",
+      "also_listed_as": [],
+      "conflicts": "",
+      "has_girls_divisions": false,
+      "girls_divisions": [],
+      "open_divisions": [
+        "8U",
+        "9U",
+        "10U",
+        "11u",
+        "12U",
+        "13U",
+        "14U",
+        "15U",
+        "16U",
+        "18U"
       ]
     },
     {
