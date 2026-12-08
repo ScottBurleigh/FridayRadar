@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-07T19:12:52",
+  "generated": "2026-12-08T07:24:55",
   "window": [
-    "2026-12-07",
-    "2027-07-07"
+    "2026-12-08",
+    "2027-07-08"
   ],
-  "count": 128,
+  "count": 129,
   "tournaments": [
     {
       "id": "zorts-26812",
@@ -17,7 +17,7 @@
       "venue": "Dallas, TX, USA",
       "sport": "Football (5v5 Flag)",
       "age_groups": "7u to 18u",
-      "divisions": "Boy's 8U 5v5; Girl's 8U 5v5; Girl's 12U 5v5; Girl's 14U 5v5; Boy's 16U 5v5; Girl's 16U 5v5; Boy's 18U 5v5; Girl's 18U 5v5",
+      "divisions": "Boy's 8U 5v5; Girl's 8U 5v5; Boy's 10U 5v5 (Full); Girl's 10U 5v5 (Full); Boy's 12U 5v5 (Full); Girl's 12U 5v5; Boy's 14U 5v5 (Full); Girl's 14U 5v5; Boy's 16U 5v5; Girl's 16U 5v5; Boy's 18U 5v5; Girl's 18U 5v5",
       "entry_fee": "$550.00 USD per team",
       "registration_ends": "Dec 7, 2026 @ 11:55 PM",
       "organizer": "5v5 Sports",
@@ -38,6 +38,7 @@
       "has_girls_divisions": true,
       "girls_divisions": [
         "Girl's 8U 5v5",
+        "Girl's 10U 5v5 (Full)",
         "Girl's 12U 5v5",
         "Girl's 14U 5v5",
         "Girl's 16U 5v5",
@@ -45,6 +46,9 @@
       ],
       "open_divisions": [
         "Boy's 8U 5v5",
+        "Boy's 10U 5v5 (Full)",
+        "Boy's 12U 5v5 (Full)",
+        "Boy's 14U 5v5 (Full)",
         "Boy's 16U 5v5",
         "Boy's 18U 5v5"
       ]
@@ -683,7 +687,7 @@
       "venue": "AT&T Stadium Tours, AT&T Way, Arlington, TX, USA",
       "sport": "Football (5v5 Flag)",
       "age_groups": "5u to 18u",
-      "divisions": "Boy's 5U; Boy's 6U; Boy's 7U; Boy's 8U; Boy's 9U; Boy's 10U; Boy's 11U; Boy's 12U; Boy's 14U; Girl's 8UG; Girl's 10UG; Girl's 12UG; Girl's 14UG; Girl's HSG",
+      "divisions": "Boy's 5U; Boy's 6U; Boy's 7U; Boy's 8U; Boy's 9U; Boy's 10U; Boy's 11U; Boy's 12U; Boy's 13U (Full); Boy's 14U; Girl's 8UG; Girl's 10UG; Girl's 12UG; Girl's 14UG; Girl's HSG",
       "entry_fee": "$495.00 USD per team",
       "registration_ends": "Jan 10, 2027 @ 12:00 AM",
       "organizer": "FlagFootballX",
@@ -718,6 +722,7 @@
         "Boy's 10U",
         "Boy's 11U",
         "Boy's 12U",
+        "Boy's 13U (Full)",
         "Boy's 14U"
       ]
     },
@@ -5088,6 +5093,50 @@
         "Boy's Football (7v7) 14U 7v7",
         "Boy's Football (7v7) 15U 7v7",
         "Boy's Football (7v7) HS 7v7"
+      ]
+    },
+    {
+      "id": "zorts-28797",
+      "category": "flag",
+      "state": "TX",
+      "name": "Summer Warm Up",
+      "start_date": "2027-05-15",
+      "end_date": "2027-05-15",
+      "city": "College Station",
+      "venue": "College Station, TX, USA",
+      "sport": "Football (5v5 Flag)",
+      "age_groups": "6u to 18u",
+      "divisions": "Coed 6u; Coed 8u; Coed 10u; Coed 12u; Coed 14u; Girl's 8u; Girl's 10u; Girl's 12u; Girl's 14u; Girl's HIGH SCHOOL GIRLS",
+      "entry_fee": "$375.00 USD per team",
+      "registration_ends": "May 15, 2027 @ 12:00 AM",
+      "organizer": "Mission5 Flag Tournament Series",
+      "contact_email": "Info@nflflagaggieland.com",
+      "contact_phone": "9797778056",
+      "event_url": "https://www.zortssports.com/join/tournament/28797",
+      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/28797",
+      "source": "zorts",
+      "sources": [
+        "zorts"
+      ],
+      "verified": false,
+      "zorts_url": "https://www.zortssports.com/join/tournament/28797",
+      "flag50_url": "",
+      "also_listed_as": [],
+      "conflicts": "",
+      "has_girls_divisions": true,
+      "girls_divisions": [
+        "Girl's 8u",
+        "Girl's 10u",
+        "Girl's 12u",
+        "Girl's 14u",
+        "Girl's HIGH SCHOOL GIRLS"
+      ],
+      "open_divisions": [
+        "Coed 6u",
+        "Coed 8u",
+        "Coed 10u",
+        "Coed 12u",
+        "Coed 14u"
       ]
     },
     {
