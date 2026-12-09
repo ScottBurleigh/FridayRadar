@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-08T07:24:55",
+  "generated": "2026-12-09T07:08:09",
   "window": [
-    "2026-12-08",
-    "2027-07-08"
+    "2026-12-09",
+    "2027-07-09"
   ],
   "count": 129,
   "tournaments": [
@@ -17,9 +17,9 @@
       "venue": "Dallas, TX, USA",
       "sport": "Football (5v5 Flag)",
       "age_groups": "7u to 18u",
-      "divisions": "Boy's 8U 5v5; Girl's 8U 5v5; Boy's 10U 5v5 (Full); Girl's 10U 5v5 (Full); Boy's 12U 5v5 (Full); Girl's 12U 5v5; Boy's 14U 5v5 (Full); Girl's 14U 5v5; Boy's 16U 5v5; Girl's 16U 5v5; Boy's 18U 5v5; Girl's 18U 5v5",
+      "divisions": "Boy's 8U 5v5; Girl's 8U 5v5; Boy's 10U 5v5; Girl's 10U 5v5; Boy's 12U 5v5; Girl's 12U 5v5; Boy's 14U 5v5 (Full); Girl's 14U 5v5; Boy's 16U 5v5; Girl's 16U 5v5; Boy's 18U 5v5 (Full); Girl's 18U 5v5",
       "entry_fee": "$550.00 USD per team",
-      "registration_ends": "Dec 7, 2026 @ 11:55 PM",
+      "registration_ends": "Dec 11, 2026 @ 11:55 PM",
       "organizer": "5v5 Sports",
       "contact_email": "isi@5v5sports.com",
       "contact_phone": "972-701-2162",
@@ -38,7 +38,7 @@
       "has_girls_divisions": true,
       "girls_divisions": [
         "Girl's 8U 5v5",
-        "Girl's 10U 5v5 (Full)",
+        "Girl's 10U 5v5",
         "Girl's 12U 5v5",
         "Girl's 14U 5v5",
         "Girl's 16U 5v5",
@@ -46,11 +46,11 @@
       ],
       "open_divisions": [
         "Boy's 8U 5v5",
-        "Boy's 10U 5v5 (Full)",
-        "Boy's 12U 5v5 (Full)",
+        "Boy's 10U 5v5",
+        "Boy's 12U 5v5",
         "Boy's 14U 5v5 (Full)",
         "Boy's 16U 5v5",
-        "Boy's 18U 5v5"
+        "Boy's 18U 5v5 (Full)"
       ]
     },
     {
@@ -386,8 +386,8 @@
       "name": "2027 Kickoff Classic Tournament",
       "start_date": "2027-01-02",
       "end_date": "2027-01-02",
-      "city": "Dallas-Fort Worth Metropolitan Area",
-      "venue": "Dallas-Fort Worth Metropolitan Area, Texas, USA",
+      "city": "Melissa",
+      "venue": "Beacon Park, Z-Plex Boulevard, Melissa, TX, USA",
       "sport": "Boy's Football (7v7)",
       "age_groups": "7u to 18u",
       "divisions": "8U; 9U; 10U; 11U; 12U; 13U; 14U; 15U; 18U",
@@ -432,7 +432,7 @@
       "venue": "UTSA, UTSA Circle, San Antonio, TX, USA",
       "sport": "Football (7v7), Football (5v5 Flag)",
       "age_groups": "8u to 18u",
-      "divisions": "Boy's Football (7v7) 8U; Boy's Football (7v7) 9U; Boy's Football (7v7) 10U; Boy's Football (7v7) 11U; Boy's Football (7v7) 12U; Boy's Football (7v7) 14u; Boy's Football (7v7) 15u; Boy's Football (7v7) 16U; Boy's Football (7v7) 18U; Girl's Football (5v5 Flag) 8U; Girl's Football (5v5 Flag) 10U; Girl's Football (5v5 Flag) 12U; Girl's Football (5v5 Flag) HIGH SCHOOL; Girl's Football (5v5 Flag) 14u; Boy's Football (7v7) 13u",
+      "divisions": "Boy's Football (7v7) 8U; Boy's Football (7v7) 10U; Boy's Football (7v7) 11U; Boy's Football (7v7) 12U; Boy's Football (7v7) 14u; Boy's Football (7v7) 15u; Boy's Football (7v7) 16U; Boy's Football (7v7) 18U; Girl's Football (5v5 Flag) 8U; Girl's Football (5v5 Flag) 10U; Girl's Football (5v5 Flag) 12U; Girl's Football (5v5 Flag) HIGH SCHOOL; Girl's Football (5v5 Flag) 14u; Boy's Football (7v7) 13u",
       "entry_fee": "$475.75 USD per team",
       "registration_ends": "Jan 14, 2027 @ 12:00 AM",
       "organizer": "The San Antonio Tone Baby\u2019s",
@@ -460,7 +460,6 @@
       ],
       "open_divisions": [
         "Boy's Football (7v7) 8U",
-        "Boy's Football (7v7) 9U",
         "Boy's Football (7v7) 10U",
         "Boy's Football (7v7) 11U",
         "Boy's Football (7v7) 12U",
@@ -687,7 +686,7 @@
       "venue": "AT&T Stadium Tours, AT&T Way, Arlington, TX, USA",
       "sport": "Football (5v5 Flag)",
       "age_groups": "5u to 18u",
-      "divisions": "Boy's 5U; Boy's 6U; Boy's 7U; Boy's 8U; Boy's 9U; Boy's 10U; Boy's 11U; Boy's 12U; Boy's 13U (Full); Boy's 14U; Girl's 8UG; Girl's 10UG; Girl's 12UG; Girl's 14UG; Girl's HSG",
+      "divisions": "Boy's 5U; Boy's 6U (Full); Boy's 7U (Full); Boy's 8U; Boy's 9U; Boy's 10U; Boy's 11U (Full); Boy's 12U; Boy's 13U (Full); Boy's 14U; Girl's 8UG (Full); Girl's 10UG (Full); Girl's 12UG (Full); Girl's 14UG; Girl's HSG",
       "entry_fee": "$495.00 USD per team",
       "registration_ends": "Jan 10, 2027 @ 12:00 AM",
       "organizer": "FlagFootballX",
@@ -707,20 +706,20 @@
       "conflicts": "",
       "has_girls_divisions": true,
       "girls_divisions": [
-        "Girl's 8UG",
-        "Girl's 10UG",
-        "Girl's 12UG",
+        "Girl's 8UG (Full)",
+        "Girl's 10UG (Full)",
+        "Girl's 12UG (Full)",
         "Girl's 14UG",
         "Girl's HSG"
       ],
       "open_divisions": [
         "Boy's 5U",
-        "Boy's 6U",
-        "Boy's 7U",
+        "Boy's 6U (Full)",
+        "Boy's 7U (Full)",
         "Boy's 8U",
         "Boy's 9U",
         "Boy's 10U",
-        "Boy's 11U",
+        "Boy's 11U (Full)",
         "Boy's 12U",
         "Boy's 13U (Full)",
         "Boy's 14U"
