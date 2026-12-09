@@ -3278,5 +3278,573 @@
   "height": 854,
   "thumb_width": 240,
   "thumb_height": 426
+ },
+ {
+  "id": "084",
+  "name": "High Pointing the Ball",
+  "setting": "either",
+  "category": "catching/ball skills",
+  "equipment": [
+   "football",
+   "partner"
+  ],
+  "equipment_raw": [
+   "football",
+   "partner"
+  ],
+  "focus": [
+   "high-point catching",
+   "jumping to catch",
+   "tracking the ball",
+   "hand-eye coordination"
+  ],
+  "description": "On-screen label: \"Best WR/DB drill for high pointing the ball.\" Caption: WR and DBs get a partner and do this drill 4 sets of 10 catches everyday to improve your ball skills. On a grass field, pairs of athletes (youth/teen players, several pairs shown from different camera angles) toss the football high so the receiver jumps and catches it at its highest point above the head, then comes down with it. Scene detection (threshold 0.05) found no wipes or title/outro cards; the same on-screen label stays up for the whole post and the cuts are only camera-angle changes of the same drill, so the post is kept as one clip (all 550 frames, 0–18.966 s). Setting is either because it is a bodyweight partner ball-skill drill that can be done on a field or indoors, matching the other catching drills (041–054).",
+  "coaching_cues": [
+   "Partner tosses the ball high and slightly in front so the receiver has to jump",
+   "Track the ball all the way and time the jump to meet it at its highest point",
+   "Extend both arms fully overhead and catch the ball with the hands above the head",
+   "Look the ball into the hands, then tuck it away",
+   "Land balanced on both feet and be ready for the next rep"
+  ],
+  "duration_s": 19.0,
+  "duration_label": "0:19",
+  "credit": "@jbufordofficial",
+  "handle": "@jbufordofficial",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/p/C8TU_0nNdoI/",
+  "creator_profile_url": "https://www.instagram.com/jbufordofficial/",
+  "credit_url": "https://www.instagram.com/p/C8TU_0nNdoI/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/084.mp4",
+  "thumb": "/workout-drills/thumbs/084.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "085",
+  "name": "DB Dig/Out Route Interception Drill (3 Phases)",
+  "setting": "field",
+  "category": "defensive back",
+  "equipment": [
+   "cones",
+   "football"
+  ],
+  "equipment_raw": [
+   "disc cones (yellow and teal)",
+   "football (added in phase 3)"
+  ],
+  "focus": [
+   "defensive back footwork",
+   "reading and breaking on dig/out routes",
+   "change of direction",
+   "interception"
+  ],
+  "description": "On-screen title: \"INTERCEPT EVERY DIG/ OUT ROUTE WITH THIS ONE DRILL\". Caption: It's 3 Phases To Mastering A Drill | Intercept EVERY Dig / Out Route with this one setup. A defensive back in a pink shirt works through a pattern of yellow disc cones on a grass field, shown in three labeled phases: \"FIRST WALK THROUGH IT.\" (slow walk-through of the footwork), \"THEN SPEED IT UP\", and \"& ADD A BALL\" (the same pattern finished with a ball, running away downfield). The cuts between phases are camera-angle changes within the same drill, so the three phases are kept together as one clip. The opening title card (source frames 0–2) and the empty-field tail after the athlete runs out of frame (source frames 861–873) were removed; the clip is source frames 3–860.",
+  "coaching_cues": [
+   "Start in a low defensive back stance with the hips down and the chest over the toes",
+   "Walk through the cone pattern first to learn the path before adding speed",
+   "Keep the feet quick and under the hips through each cone",
+   "Speed it up while keeping the same footwork and staying low",
+   "Add the ball last: break on the route, find the ball and finish by catching/intercepting it"
+  ],
+  "duration_s": 28.6,
+  "duration_label": "0:29",
+  "credit": "Ephraim | Coach E | DB Specialist",
+  "handle": "@_e_fitness",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/p/DZIi8wmpSKR/",
+  "creator_profile_url": "https://www.instagram.com/_e_fitness/",
+  "credit_url": "https://www.instagram.com/p/DZIi8wmpSKR/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/085.mp4",
+  "thumb": "/workout-drills/thumbs/085.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "086",
+  "name": "Single Leg Lateral Hops",
+  "setting": "either",
+  "category": "plyometrics",
+  "equipment": [
+   "mini hurdles"
+  ],
+  "equipment_raw": [
+   "mini hurdles (yellow)"
+  ],
+  "focus": [
+   "single-leg lateral power",
+   "lateral stability",
+   "ankle stiffness",
+   "reactive footwork"
+  ],
+  "description": "On-screen label: \"Single Leg Lateral Hops\". Caption: These exercises are so underrated, try them and see your performance skyrocket. Intro card \"How to get TWITCHY ASF (in 30 seconds)\" (source frames 0–93) and outro \"Follow for More\" (from source frame 990) were removed. Each drill has an on-screen name label and a countdown number. In a weight room, a young athlete in a black shirt balances on one leg and hops side to side over a small yellow mini hurdle placed on the floor, with quick, low ground contacts. The countdown number under the label counts down 4, 3, 2, 1.",
+  "coaching_cues": [
+   "Balance on one leg and stay light on the ball of the foot",
+   "Hop laterally over the mini hurdle with short, quick contacts",
+   "Keep the hips level and the knee soft on landing",
+   "Use the arms for balance and rhythm"
+  ],
+  "duration_s": 3.7,
+  "duration_label": "0:04",
+  "credit": "Miles Lewis",
+  "handle": "@miles_lewis8",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/reels/DeNKJO6TRW9/",
+  "creator_profile_url": "https://www.instagram.com/miles_lewis8/",
+  "credit_url": "https://www.instagram.com/reels/DeNKJO6TRW9/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/086.mp4",
+  "thumb": "/workout-drills/thumbs/086.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "087",
+  "name": "Alternating Box Jumps",
+  "setting": "either",
+  "category": "plyometrics",
+  "equipment": [
+   "plyo boxes"
+  ],
+  "equipment_raw": [
+   "plyo box (black)"
+  ],
+  "focus": [
+   "explosive leg power",
+   "alternating single-leg drive",
+   "reactivity",
+   "rhythm"
+  ],
+  "description": "On-screen label: \"Alternating Box Jumps\". Caption: These exercises are so underrated, try them and see your performance skyrocket. Intro card \"How to get TWITCHY ASF (in 30 seconds)\" (source frames 0–93) and outro \"Follow for More\" (from source frame 990) were removed. Each drill has an on-screen name label and a countdown number. In a weight room, a young athlete in a black shirt jumps up onto a black plyo box, stepping up with alternating legs on each jump and stepping back down between reps, with a countdown number under the label.",
+  "coaching_cues": [
+   "Dip into an athletic stance and swing the arms up",
+   "Drive one knee up and land on the box with the foot flat",
+   "Step down under control and switch the lead leg on the next jump",
+   "Keep a steady rhythm and soft landings"
+  ],
+  "duration_s": 5.6,
+  "duration_label": "0:06",
+  "credit": "Miles Lewis",
+  "handle": "@miles_lewis8",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/reels/DeNKJO6TRW9/",
+  "creator_profile_url": "https://www.instagram.com/miles_lewis8/",
+  "credit_url": "https://www.instagram.com/reels/DeNKJO6TRW9/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/087.mp4",
+  "thumb": "/workout-drills/thumbs/087.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "088",
+  "name": "Reactive Hops",
+  "setting": "either",
+  "category": "plyometrics",
+  "equipment": [
+   "mini hurdles"
+  ],
+  "equipment_raw": [
+   "mini hurdles (yellow)"
+  ],
+  "focus": [
+   "reactive strength",
+   "quick ground contact",
+   "foot speed",
+   "rhythm"
+  ],
+  "description": "On-screen label: \"Reactive Hops\". Caption: These exercises are so underrated, try them and see your performance skyrocket. Intro card \"How to get TWITCHY ASF (in 30 seconds)\" (source frames 0–93) and outro \"Follow for More\" (from source frame 990) were removed. Each drill has an on-screen name label and a countdown number. In a weight room, a young athlete in a black shirt does fast, low two-foot hops through/over small yellow mini hurdles on the floor, spending as little time as possible on the ground, with a countdown number under the label.",
+  "coaching_cues": [
+   "Stay on the balls of the feet",
+   "Keep the ground contacts short and bouncy",
+   "Keep the knees slightly bent and the ankles stiff",
+   "Pump the arms to keep the rhythm"
+  ],
+  "duration_s": 6.5,
+  "duration_label": "0:06",
+  "credit": "Miles Lewis",
+  "handle": "@miles_lewis8",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/reels/DeNKJO6TRW9/",
+  "creator_profile_url": "https://www.instagram.com/miles_lewis8/",
+  "credit_url": "https://www.instagram.com/reels/DeNKJO6TRW9/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/088.mp4",
+  "thumb": "/workout-drills/thumbs/088.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "089",
+  "name": "Lateral Bound to Plate Hops",
+  "setting": "either",
+  "category": "plyometrics",
+  "equipment": [
+   "weight plates",
+   "dumbbells"
+  ],
+  "equipment_raw": [
+   "weight plate (on the floor)",
+   "dumbbell"
+  ],
+  "focus": [
+   "lateral power",
+   "single-leg landing stability",
+   "change of direction",
+   "reactive strength"
+  ],
+  "description": "On-screen label: \"Lateral Bound to Plate Hops\". Caption: These exercises are so underrated, try them and see your performance skyrocket. Intro card \"How to get TWITCHY ASF (in 30 seconds)\" (source frames 0–93) and outro \"Follow for More\" (from source frame 990) were removed. Each drill has an on-screen name label and a countdown number. In a weight room, a young athlete in a black shirt bounds sideways along an agility ladder strip on the floor toward a weight plate lying flat, then does quick hops on one leg next to/over the plate before bounding back, with a countdown number under the label.",
+  "coaching_cues": [
+   "Push off the outside leg and bound sideways, landing softly on the other leg",
+   "Stick the landing with the knee bent and hips back",
+   "At the plate, hop quickly on one leg with stiff ankles",
+   "Stay low and balanced through the change of direction"
+  ],
+  "duration_s": 6.5,
+  "duration_label": "0:06",
+  "credit": "Miles Lewis",
+  "handle": "@miles_lewis8",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/reels/DeNKJO6TRW9/",
+  "creator_profile_url": "https://www.instagram.com/miles_lewis8/",
+  "credit_url": "https://www.instagram.com/reels/DeNKJO6TRW9/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/089.mp4",
+  "thumb": "/workout-drills/thumbs/089.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "090",
+  "name": "Pogos",
+  "setting": "either",
+  "category": "plyometrics",
+  "equipment": [
+   "none"
+  ],
+  "equipment_raw": [
+   "none"
+  ],
+  "focus": [
+   "ankle stiffness",
+   "elastic reactivity",
+   "quick ground contact"
+  ],
+  "description": "On-screen label: \"Pogos\". Caption: These exercises are so underrated, try them and see your performance skyrocket. Intro card \"How to get TWITCHY ASF (in 30 seconds)\" (source frames 0–93) and outro \"Follow for More\" (from source frame 990) were removed. Each drill has an on-screen name label and a countdown number. In a weight room, a young athlete in a black shirt does small, quick two-foot pogo jumps in place on the balls of the feet, with a countdown number under the label.",
+  "coaching_cues": [
+   "Stay tall with the knees nearly straight",
+   "Bounce off the balls of the feet using the ankles",
+   "Keep ground contact short",
+   "Relax the upper body and keep a steady rhythm"
+  ],
+  "duration_s": 3.7,
+  "duration_label": "0:04",
+  "credit": "Miles Lewis",
+  "handle": "@miles_lewis8",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/reels/DeNKJO6TRW9/",
+  "creator_profile_url": "https://www.instagram.com/miles_lewis8/",
+  "credit_url": "https://www.instagram.com/reels/DeNKJO6TRW9/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/090.mp4",
+  "thumb": "/workout-drills/thumbs/090.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "091",
+  "name": "Single Leg Pogos",
+  "setting": "either",
+  "category": "plyometrics",
+  "equipment": [
+   "none"
+  ],
+  "equipment_raw": [
+   "none"
+  ],
+  "focus": [
+   "single-leg ankle stiffness",
+   "elastic reactivity",
+   "balance"
+  ],
+  "description": "On-screen label: \"Single Leg Pogos\". Caption: These exercises are so underrated, try them and see your performance skyrocket. Intro card \"How to get TWITCHY ASF (in 30 seconds)\" (source frames 0–93) and outro \"Follow for More\" (from source frame 990) were removed. Each drill has an on-screen name label and a countdown number. In a weight room, a young athlete in a black shirt does small, quick pogo jumps on one leg, staying on the ball of the foot, with a countdown number under the label.",
+  "coaching_cues": [
+   "Balance on one leg and stay tall",
+   "Bounce off the ball of the foot using the ankle",
+   "Keep the knee slightly bent and stable",
+   "Keep contacts short and rhythmic; switch legs for the next set"
+  ],
+  "duration_s": 3.8,
+  "duration_label": "0:04",
+  "credit": "Miles Lewis",
+  "handle": "@miles_lewis8",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/reels/DeNKJO6TRW9/",
+  "creator_profile_url": "https://www.instagram.com/miles_lewis8/",
+  "credit_url": "https://www.instagram.com/reels/DeNKJO6TRW9/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/091.mp4",
+  "thumb": "/workout-drills/thumbs/091.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "092",
+  "name": "Resistance Band Pogo Jumps",
+  "setting": "either",
+  "category": "plyometrics",
+  "equipment": [
+   "resistance band",
+   "dumbbells"
+  ],
+  "equipment_raw": [
+   "resistance band (red, looped over the shoulders)",
+   "dumbbells (floor anchor for the band)"
+  ],
+  "focus": [
+   "explosive ankle strength",
+   "quick ground contact",
+   "lower-body springiness",
+   "rhythm and balance"
+  ],
+  "description": "On-screen overlay: \"Build Explosive Ankle Strength + Speed\", with coaching captions \"GOOD EXCELLENT EXCELLENT\", \"COME ON BOUNCE\", \"KEEP YOUR CORE TIGHT\" and \"DRIVE YOUR ARMS\". Caption: Resistance band pogo jumps are all about developing explosive ankle strength, quick ground contact, and lower-body springiness. In an indoor gym, a young athlete in a blue shirt has a red resistance band looped over the shoulders and anchored under dumbbells on the floor, and does repeated quick two-foot pogo jumps on the balls of the feet against the band's downward pull. One drill for the whole post; the only cut was a trailing black frame (source frame 344, \"EXCELLENT\"), which was removed.",
+  "coaching_cues": [
+   "Keep your core tight",
+   "Stay tall and bounce on the balls of the feet",
+   "Keep ground contacts short and quick",
+   "Drive your arms to add rhythm and bounce"
+  ],
+  "duration_s": 11.5,
+  "duration_label": "0:11",
+  "credit": "PROJECT D1",
+  "handle": "@projectd1performance",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/p/DeSqCqhM0mu/",
+  "creator_profile_url": "https://www.instagram.com/projectd1performance/",
+  "credit_url": "https://www.instagram.com/p/DeSqCqhM0mu/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/092.mp4",
+  "thumb": "/workout-drills/thumbs/092.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "093",
+  "name": "Piston Runs",
+  "setting": "field",
+  "category": "sprint/acceleration",
+  "equipment": [
+   "resistance band"
+  ],
+  "equipment_raw": [
+   "resistance band (red, anchored behind)"
+  ],
+  "focus": [
+   "piston leg action",
+   "knee drive",
+   "acceleration mechanics",
+   "band-resisted drive"
+  ],
+  "description": "On-screen label: \"Piston Runs\". Caption: 5 Resistance Band Drills To Build Speed & Agility! On an outdoor turf field an athlete trains against a red resistance band anchored behind him at a goal/net frame; each drill is labeled on screen and separated by short blurred whip-pan transitions, which were removed along with the intro title card (source frames 0–60). The athlete leans forward against the band and drives the knees up and down in a piston/marching action, pushing into the ground.",
+  "coaching_cues": [
+   "Lean forward against the band from the ankles",
+   "Drive the knee up and piston the foot down under the hips",
+   "Keep the arms pumping opposite the legs",
+   "Stay quick and rhythmic"
+  ],
+  "duration_s": 1.8,
+  "duration_label": "0:02",
+  "credit": "Brad Becca",
+  "handle": "@bradjbecca",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/p/DHTUu3XOfCo/",
+  "creator_profile_url": "https://www.instagram.com/bradjbecca/",
+  "credit_url": "https://www.instagram.com/p/DHTUu3XOfCo/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/093.mp4",
+  "thumb": "/workout-drills/thumbs/093.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "094",
+  "name": "Lateral Power Shuffle",
+  "setting": "field",
+  "category": "footwork/agility",
+  "equipment": [
+   "resistance band"
+  ],
+  "equipment_raw": [
+   "resistance band (red, anchored behind)"
+  ],
+  "focus": [
+   "lateral power",
+   "lateral shuffle",
+   "hip strength",
+   "band resistance"
+  ],
+  "description": "On-screen label: \"Lateral Power Shuffle\". Caption: 5 Resistance Band Drills To Build Speed & Agility! On an outdoor turf field an athlete trains against a red resistance band anchored behind him at a goal/net frame; each drill is labeled on screen and separated by short blurred whip-pan transitions, which were removed along with the intro title card (source frames 0–60). Facing the camera in a wide, low athletic stance, the athlete shuffles side to side against the band, pushing off the outside leg without crossing the feet.",
+  "coaching_cues": [
+   "Stay low in a wide athletic stance",
+   "Push off the outside leg to shuffle sideways",
+   "Don't let the feet click together or cross",
+   "Keep the chest up and the band tight"
+  ],
+  "duration_s": 3.1,
+  "duration_label": "0:03",
+  "credit": "Brad Becca",
+  "handle": "@bradjbecca",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/p/DHTUu3XOfCo/",
+  "creator_profile_url": "https://www.instagram.com/bradjbecca/",
+  "credit_url": "https://www.instagram.com/p/DHTUu3XOfCo/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/094.mp4",
+  "thumb": "/workout-drills/thumbs/094.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "095",
+  "name": "Rapid Response In-Out",
+  "setting": "field",
+  "category": "footwork/agility",
+  "equipment": [
+   "resistance band"
+  ],
+  "equipment_raw": [
+   "resistance band (red, anchored behind)"
+  ],
+  "focus": [
+   "quick feet",
+   "in-and-out footwork",
+   "reactive footwork",
+   "band resistance"
+  ],
+  "description": "On-screen label: \"Rapid Response In-Out\". Caption: 5 Resistance Band Drills To Build Speed & Agility! On an outdoor turf field an athlete trains against a red resistance band anchored behind him at a goal/net frame; each drill is labeled on screen and separated by short blurred whip-pan transitions, which were removed along with the intro title card (source frames 0–60). In profile, the athlete makes quick in-and-out steps with the feet (stepping the feet out wide and back in) against the band's pull.",
+  "coaching_cues": [
+   "Stay on the balls of the feet",
+   "Step the feet quickly out and back in",
+   "Keep the hips low and the chest forward",
+   "React quickly and keep the rhythm"
+  ],
+  "duration_s": 2.5,
+  "duration_label": "0:02",
+  "credit": "Brad Becca",
+  "handle": "@bradjbecca",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/p/DHTUu3XOfCo/",
+  "creator_profile_url": "https://www.instagram.com/bradjbecca/",
+  "credit_url": "https://www.instagram.com/p/DHTUu3XOfCo/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/095.mp4",
+  "thumb": "/workout-drills/thumbs/095.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "096",
+  "name": "Kneeling Acceleration Starts",
+  "setting": "field",
+  "category": "sprint/acceleration",
+  "equipment": [
+   "resistance band"
+  ],
+  "equipment_raw": [
+   "resistance band (red, anchored behind)"
+  ],
+  "focus": [
+   "explosive start from kneeling",
+   "first-step acceleration",
+   "drive phase",
+   "band resistance"
+  ],
+  "description": "On-screen label: \"Kneeling Acceleration Starts\". Caption: 5 Resistance Band Drills To Build Speed & Agility! On an outdoor turf field an athlete trains against a red resistance band anchored behind him at a goal/net frame; each drill is labeled on screen and separated by short blurred whip-pan transitions, which were removed along with the intro title card (source frames 0–60). The athlete starts kneeling on the turf, pops up and drives forward at an angle against the band in a short acceleration burst.",
+  "coaching_cues": [
+   "Start kneeling with the chest low and eyes up",
+   "Push off explosively and drive forward",
+   "Keep a forward lean through the first steps",
+   "Pump the arms hard against the band"
+  ],
+  "duration_s": 2.8,
+  "duration_label": "0:03",
+  "credit": "Brad Becca",
+  "handle": "@bradjbecca",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/p/DHTUu3XOfCo/",
+  "creator_profile_url": "https://www.instagram.com/bradjbecca/",
+  "credit_url": "https://www.instagram.com/p/DHTUu3XOfCo/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/096.mp4",
+  "thumb": "/workout-drills/thumbs/096.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "097",
+  "name": "Alternating Decel Steps",
+  "setting": "field",
+  "category": "footwork/agility",
+  "equipment": [
+   "resistance band"
+  ],
+  "equipment_raw": [
+   "resistance band (red, anchored behind)"
+  ],
+  "focus": [
+   "deceleration",
+   "alternating lunge steps",
+   "braking control",
+   "band resistance"
+  ],
+  "description": "On-screen label: \"Alternating Decel Steps\". Caption: 5 Resistance Band Drills To Build Speed & Agility! On an outdoor turf field an athlete trains against a red resistance band anchored behind him at a goal/net frame; each drill is labeled on screen and separated by short blurred whip-pan transitions, which were removed along with the intro title card (source frames 0–60). The athlete takes short forward steps into alternating deceleration/lunge positions against the band, sinking the hips to brake and control each step.",
+  "coaching_cues": [
+   "Chop the steps short as you slow down",
+   "Sink the hips and sit back to brake",
+   "Keep the chest up and the knee tracking over the foot",
+   "Alternate legs and stay balanced"
+  ],
+  "duration_s": 3.1,
+  "duration_label": "0:03",
+  "credit": "Brad Becca",
+  "handle": "@bradjbecca",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/p/DHTUu3XOfCo/",
+  "creator_profile_url": "https://www.instagram.com/bradjbecca/",
+  "credit_url": "https://www.instagram.com/p/DHTUu3XOfCo/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/097.mp4",
+  "thumb": "/workout-drills/thumbs/097.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
  }
 ]
