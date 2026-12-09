@@ -1,0 +1,3282 @@
+[
+ {
+  "id": "001",
+  "name": "Single Leg Hops",
+  "setting": "field",
+  "category": "footwork/agility",
+  "equipment": [
+   "mini hurdles"
+  ],
+  "equipment_raw": [
+   "mini hurdles"
+  ],
+  "focus": [
+   "single-leg explosiveness",
+   "ankle stiffness",
+   "multi-directional stability"
+  ],
+  "description": "Right leg over 1 hurdle; lateral hops then forward/backward hops. Trains single-leg explosiveness, ankle stiffness, multi-directional stability.",
+  "coaching_cues": [
+   "Stay tall with a slight knee bend on the stance leg",
+   "Keep the ankle stiff and spring off the ball of the foot",
+   "Quick, quiet ground contacts; minimize time on the ground",
+   "Stick each landing balanced before the next hop",
+   "Keep hips level and avoid collapsing the knee inward"
+  ],
+  "duration_s": 3.7,
+  "duration_label": "0:04",
+  "credit": "Jermey Harshaw",
+  "handle": "@j.r_harshaw",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/p/Dcl_vB7CtmV/",
+  "creator_profile_url": "https://www.instagram.com/j.r_harshaw/",
+  "credit_url": "https://www.instagram.com/p/Dcl_vB7CtmV/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/001.mp4",
+  "thumb": "/workout-drills/thumbs/001.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "002",
+  "name": "Lateral Single Leg Hops",
+  "setting": "field",
+  "category": "footwork/agility",
+  "equipment": [
+   "mini hurdles"
+  ],
+  "equipment_raw": [
+   "mini hurdles"
+  ],
+  "focus": [
+   "lateral single-leg power",
+   "ankle stiffness",
+   "lateral stability"
+  ],
+  "description": "Left leg, 1 hurdle, side-to-side. Trains lateral single-leg power, ankle stiffness, lateral stability.",
+  "coaching_cues": [
+   "Hop side to side over the hurdle on the left leg only",
+   "Push off the outside edge of the foot",
+   "Keep the ankle stiff and the knee tracking over the toes",
+   "Land softly and hold balance on each side",
+   "Use the arms for rhythm and balance"
+  ],
+  "duration_s": 3.2,
+  "duration_label": "0:03",
+  "credit": "Jermey Harshaw",
+  "handle": "@j.r_harshaw",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/p/Dcl_vB7CtmV/",
+  "creator_profile_url": "https://www.instagram.com/j.r_harshaw/",
+  "credit_url": "https://www.instagram.com/p/Dcl_vB7CtmV/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/002.mp4",
+  "thumb": "/workout-drills/thumbs/002.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "003",
+  "name": "Forward/Backward Step-Overs",
+  "setting": "field",
+  "category": "footwork/agility",
+  "equipment": [
+   "mini hurdles"
+  ],
+  "equipment_raw": [
+   "mini hurdles"
+  ],
+  "focus": [
+   "foot speed",
+   "linear agility",
+   "coordination"
+  ],
+  "description": "Both feet step forward over 1 hurdle then back, rapid. Foot speed, linear agility, coordination.",
+  "coaching_cues": [
+   "Step one foot then the other over the hurdle, then back",
+   "Stay on the balls of the feet",
+   "Keep the feet quick and light",
+   "Keep knees bent and chest up in an athletic stance",
+   "Drive the arms in rhythm with the feet"
+  ],
+  "duration_s": 3.5,
+  "duration_label": "0:04",
+  "credit": "Jermey Harshaw",
+  "handle": "@j.r_harshaw",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/p/Dcl_vB7CtmV/",
+  "creator_profile_url": "https://www.instagram.com/j.r_harshaw/",
+  "credit_url": "https://www.instagram.com/p/Dcl_vB7CtmV/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/003.mp4",
+  "thumb": "/workout-drills/thumbs/003.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "004",
+  "name": "Lateral Step-Overs",
+  "setting": "field",
+  "category": "footwork/agility",
+  "equipment": [
+   "mini hurdles"
+  ],
+  "equipment_raw": [
+   "mini hurdles"
+  ],
+  "focus": [
+   "lateral foot speed",
+   "quickness"
+  ],
+  "description": "2 hurdles, lateral shuffle stepping both feet into each gap, no crossing. Lateral foot speed/quickness.",
+  "coaching_cues": [
+   "Move laterally, stepping both feet into each gap between hurdles",
+   "Do not cross the feet; lead with the outside foot",
+   "Stay low with hips back and chest up",
+   "Keep steps short and quick",
+   "Keep the head and shoulders level"
+  ],
+  "duration_s": 3.6,
+  "duration_label": "0:04",
+  "credit": "Jermey Harshaw",
+  "handle": "@j.r_harshaw",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/p/Dcl_vB7CtmV/",
+  "creator_profile_url": "https://www.instagram.com/j.r_harshaw/",
+  "credit_url": "https://www.instagram.com/p/Dcl_vB7CtmV/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/004.mp4",
+  "thumb": "/workout-drills/thumbs/004.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "005",
+  "name": "Cross Overs",
+  "setting": "field",
+  "category": "footwork/agility",
+  "equipment": [
+   "mini hurdles"
+  ],
+  "equipment_raw": [
+   "mini hurdles"
+  ],
+  "focus": [
+   "crossover change-of-direction mechanics",
+   "lateral power"
+  ],
+  "description": "2 hurdles, outside leg crosses in front to step through laterally. Crossover change-of-direction mechanics, lateral power.",
+  "coaching_cues": [
+   "Cross the outside leg in front of the body to step through laterally",
+   "Rotate the hips as you cross over",
+   "Stay low and push off the outside foot",
+   "Keep the feet moving quickly through each gap",
+   "Use the arms to drive the crossover"
+  ],
+  "duration_s": 2.7,
+  "duration_label": "0:03",
+  "credit": "Jermey Harshaw",
+  "handle": "@j.r_harshaw",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/p/Dcl_vB7CtmV/",
+  "creator_profile_url": "https://www.instagram.com/j.r_harshaw/",
+  "credit_url": "https://www.instagram.com/p/Dcl_vB7CtmV/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/005.mp4",
+  "thumb": "/workout-drills/thumbs/005.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "006",
+  "name": "Split Release",
+  "setting": "field",
+  "category": "route running/release",
+  "equipment": [
+   "cones"
+  ],
+  "equipment_raw": [
+   "disc cones"
+  ],
+  "focus": [
+   "release off the line",
+   "split stance",
+   "acceleration"
+  ],
+  "description": "On-screen label: SPLIT RELEASE. Wide receiver starts in a staggered split stance among disc cones and releases off the line, driving out of the stance into a sprint. Trains a clean, explosive release from a split stance.",
+  "coaching_cues": [
+   "Set a staggered split stance with weight balanced over the balls of the feet",
+   "Stay low and quiet before the release; no wasted false step",
+   "Push off the back foot and drive out on a straight line",
+   "Punch the arms and accelerate through the first steps",
+   "Keep the eyes up downfield as you release"
+  ],
+  "duration_s": 4.7,
+  "duration_label": "0:05",
+  "credit": "Coach Mo | Mo’ Skillz Performance",
+  "handle": "@msp.routes",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/p/DVSCqfYF-7Q/",
+  "creator_profile_url": "https://www.instagram.com/msp.routes/",
+  "credit_url": "https://www.instagram.com/p/DVSCqfYF-7Q/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/006.mp4",
+  "thumb": "/workout-drills/thumbs/006.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "007",
+  "name": "Trigger Step",
+  "setting": "field",
+  "category": "route running/release",
+  "equipment": [
+   "cones"
+  ],
+  "equipment_raw": [
+   "disc cones"
+  ],
+  "focus": [
+   "trigger step",
+   "quick first step",
+   "acceleration"
+  ],
+  "description": "On-screen label: TRIGGER STEP. Wide receiver works a short, explosive trigger step out of the stance among disc cones, then accelerates. Trains the quick first step that starts a release or route.",
+  "coaching_cues": [
+   "Stay in a low athletic stance, knees bent, chest over the toes",
+   "Make the trigger step short and quick, not a long stride",
+   "Push the ground away and get the hips moving forward",
+   "Keep the feet under the hips so you can accelerate immediately",
+   "Drive the arms in rhythm with the first steps"
+  ],
+  "duration_s": 5.7,
+  "duration_label": "0:06",
+  "credit": "Coach Mo | Mo’ Skillz Performance",
+  "handle": "@msp.routes",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/p/DVSCqfYF-7Q/",
+  "creator_profile_url": "https://www.instagram.com/msp.routes/",
+  "credit_url": "https://www.instagram.com/p/DVSCqfYF-7Q/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/007.mp4",
+  "thumb": "/workout-drills/thumbs/007.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "008",
+  "name": "Low Stance Sink",
+  "setting": "field",
+  "category": "stance/body control",
+  "equipment": [
+   "cones"
+  ],
+  "equipment_raw": [
+   "disc cones"
+  ],
+  "focus": [
+   "low athletic stance",
+   "sinking the hips",
+   "body control"
+  ],
+  "description": "No on-screen drill label (the post title card says \"4 fundamental WR drills,\" but this segment sits between the labeled Trigger Step and Hip Shifts). Athlete moves through the disc cones and repeatedly sinks into a deep, low athletic stance, dropping the hips and gathering before rising and moving again. Trains sinking the hips into a strong low stance and controlling the body.",
+  "coaching_cues": [
+   "Sink the hips down and back into a low athletic stance",
+   "Keep the chest up and the eyes forward while low",
+   "Keep the feet about shoulder-width and the weight on the balls of the feet",
+   "Stay balanced in the bottom position before rising",
+   "Rise under control and keep moving through the cones"
+  ],
+  "duration_s": 4.9,
+  "duration_label": "0:05",
+  "credit": "Coach Mo | Mo’ Skillz Performance",
+  "handle": "@msp.routes",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/p/DVSCqfYF-7Q/",
+  "creator_profile_url": "https://www.instagram.com/msp.routes/",
+  "credit_url": "https://www.instagram.com/p/DVSCqfYF-7Q/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/008.mp4",
+  "thumb": "/workout-drills/thumbs/008.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "009",
+  "name": "Hip Shifts",
+  "setting": "field",
+  "category": "route running/release",
+  "equipment": [
+   "cones"
+  ],
+  "equipment_raw": [
+   "disc cones"
+  ],
+  "focus": [
+   "hip shift",
+   "lateral weight shift",
+   "change of direction"
+  ],
+  "description": "On-screen label: HIP SHIFTS. Wide receiver shifts the hips side to side in an athletic stance among disc cones, from two camera angles. A short blurred swirl transition between the two angles was removed, so the clip joins the two angles directly. Trains shifting the hips to set up a release or break.",
+  "coaching_cues": [
+   "Stay low in an athletic stance with the knees bent",
+   "Shift the hips laterally without standing up",
+   "Keep the shoulders quiet while the hips move",
+   "Plant the outside foot and push the hips the other way",
+   "Stay balanced so you can accelerate out of the shift"
+  ],
+  "duration_s": 5.2,
+  "duration_label": "0:05",
+  "credit": "Coach Mo | Mo’ Skillz Performance",
+  "handle": "@msp.routes",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/p/DVSCqfYF-7Q/",
+  "creator_profile_url": "https://www.instagram.com/msp.routes/",
+  "credit_url": "https://www.instagram.com/p/DVSCqfYF-7Q/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/009.mp4",
+  "thumb": "/workout-drills/thumbs/009.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "010",
+  "name": "Two Step Release",
+  "setting": "field",
+  "category": "route running/release",
+  "equipment": [
+   "cones"
+  ],
+  "equipment_raw": [
+   "disc cones"
+  ],
+  "focus": [
+   "two-step release",
+   "footwork off the line",
+   "acceleration"
+  ],
+  "description": "On-screen label: 2 STEP RELEASE. Wide receiver practices a two-step release among disc cones, shown from two camera angles. A short blurred swirl transition between the two angles was removed, so the clip joins the two angles directly. Trains a quick two-step release off the line.",
+  "coaching_cues": [
+   "Take two quick, controlled steps to win the release",
+   "Stay low through both steps; do not pop up early",
+   "Keep the steps short so the body stays balanced",
+   "Push off and accelerate after the second step",
+   "Drive the arms to match the foot speed"
+  ],
+  "duration_s": 5.5,
+  "duration_label": "0:06",
+  "credit": "Coach Mo | Mo’ Skillz Performance",
+  "handle": "@msp.routes",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/p/DVSCqfYF-7Q/",
+  "creator_profile_url": "https://www.instagram.com/msp.routes/",
+  "credit_url": "https://www.instagram.com/p/DVSCqfYF-7Q/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/010.mp4",
+  "thumb": "/workout-drills/thumbs/010.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "011",
+  "name": "Great WR Drill",
+  "setting": "field",
+  "category": "route running/change of direction",
+  "equipment": [
+   "cones"
+  ],
+  "equipment_raw": [
+   "disc cones"
+  ],
+  "focus": [
+   "change of direction",
+   "acceleration out of cuts",
+   "low base"
+  ],
+  "description": "On-screen label: Great WR Drill! Single continuous clip of a wide receiver working change-of-direction cuts around disc cones on grass, sinking into cuts and accelerating out. Caption emphasis: change of direction, accelerating out of your cuts, no wasted movement, great base and center of gravity.",
+  "coaching_cues": [
+   "Sink the hips into each cut and keep a low center of gravity",
+   "Plant the outside foot and push out of the cut",
+   "Accelerate out of the cut with no wasted steps",
+   "Keep the chest over the base so you stay balanced",
+   "Drive the arms to help accelerate out of the break"
+  ],
+  "duration_s": 6.4,
+  "duration_label": "0:06",
+  "credit": "Football Training Coach",
+  "handle": "@footballtrainingcoach",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/p/DL275M0TgMR/",
+  "creator_profile_url": "https://www.instagram.com/footballtrainingcoach/",
+  "credit_url": "https://www.instagram.com/p/DL275M0TgMR/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/011.mp4",
+  "thumb": "/workout-drills/thumbs/011.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "012",
+  "name": "DB Change of Direction & Fluid Hips",
+  "setting": "field",
+  "category": "defensive back/change of direction",
+  "equipment": [
+   "cones"
+  ],
+  "equipment_raw": [
+   "disc cones"
+  ],
+  "focus": [
+   "smooth backpedal",
+   "planting and driving",
+   "fluid hip flip"
+  ],
+  "description": "On-screen label: Elite DB drill for change of direction & fluid hips. Single continuous clip on a football field: the defensive back backpedals, plants, flips the hips, and drives upfield. Caption: smooth backpedal, planting and driving, being fluid in your hip flips.",
+  "coaching_cues": [
+   "Backpedal smoothly with short steps and a low, balanced stance",
+   "Plant the foot under the hips before changing direction",
+   "Flip the hips fluidly to open upfield",
+   "Drive out of the plant and accelerate up the field",
+   "Keep the eyes up and the shoulders square through the turn"
+  ],
+  "duration_s": 8.5,
+  "duration_label": "0:08",
+  "credit": "Javien Elliott",
+  "handle": "@javien._",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/p/DELK5DQSShe/",
+  "creator_profile_url": "https://www.instagram.com/javien._/",
+  "credit_url": "https://www.instagram.com/p/DELK5DQSShe/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/012.mp4",
+  "thumb": "/workout-drills/thumbs/012.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "013",
+  "name": "DB Ladder Drill",
+  "setting": "field",
+  "category": "defensive back/footwork",
+  "equipment": [
+   "cones"
+  ],
+  "equipment_raw": [
+   "disc cones"
+  ],
+  "focus": [
+   "hip flip",
+   "transition upfield",
+   "lateral-to-linear footwork"
+  ],
+  "description": "On-screen label: DB ladder drill (later changes to \"Like and follow for more football drills\" while the drill continues). Single drill on a football field: the athlete works up a line of disc cones, flipping the hips to transition from lateral movement to running up the field. Caption: DB ladder drills working on flipping hips to transition up the field. The markers are disc cones arranged like a ladder, not a rope ladder.",
+  "coaching_cues": [
+   "Stay low and move laterally along the line of cones",
+   "Flip the hips to open upfield without extra steps",
+   "Plant and drive up the field after the hip flip",
+   "Keep the feet quick and close to the ground",
+   "Keep the upper body balanced through the transition"
+  ],
+  "duration_s": 11.5,
+  "duration_label": "0:12",
+  "credit": "Jesse Cooper",
+  "handle": "@coach_coop1",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/p/DfCmQ2vBm9S/",
+  "creator_profile_url": "https://www.instagram.com/coach_coop1/",
+  "credit_url": "https://www.instagram.com/p/DfCmQ2vBm9S/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/013.mp4",
+  "thumb": "/workout-drills/thumbs/013.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "014",
+  "name": "Kettlebell Hill Carry",
+  "setting": "gym",
+  "category": "strength/conditioning",
+  "equipment": [
+   "kettlebells"
+  ],
+  "equipment_raw": [
+   "kettlebells"
+  ],
+  "focus": [
+   "loaded carry",
+   "hill conditioning",
+   "grip and posture"
+  ],
+  "description": "No on-screen drill label; watermark only (Mason Fobbs C/O 2033). Caption: Hills grind. A montage of youth athletes carrying kettlebells, including walking up a hill with a kettlebell in each hand (farmer carry). Edited with camera-angle changes; one continuous exercise theme, kept as one clip. Setting is gym because the drill is loaded with kettlebells, even though it is filmed outdoors on grass and a hill.",
+  "coaching_cues": [
+   "Hold a kettlebell in each hand with arms straight at the sides",
+   "Stand tall: shoulders down, chest up, ribs stacked over the hips",
+   "Take short, controlled steps up the hill",
+   "Keep the core braced so the weights do not swing you side to side",
+   "Breathe steadily and keep an even pace"
+  ],
+  "duration_s": 57.9,
+  "duration_label": "0:58",
+  "credit": "Maso",
+  "handle": "@masonfobbs",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/reel/Dgi0M_isO5E/",
+  "creator_profile_url": "https://www.instagram.com/masonfobbs/",
+  "credit_url": "https://www.instagram.com/reel/Dgi0M_isO5E/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/014.mp4",
+  "thumb": "/workout-drills/thumbs/014.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "015",
+  "name": "Mini-Hurdle Footwork into Flag Pull",
+  "setting": "field",
+  "category": "footwork/agility",
+  "equipment": [
+   "mini hurdles",
+   "cones",
+   "flags"
+  ],
+  "equipment_raw": [
+   "mini hurdles",
+   "cones",
+   "flags"
+  ],
+  "focus": [
+   "quick feet",
+   "hurdle footwork",
+   "flag pulling / tag defense"
+  ],
+  "description": "On-screen title (first seconds): Flag Championship Prep: Technique & Route Development; caption: Championship Mindset. Flag-football athletes work in pairs through a lane of red mini hurdles, then a partner/defender works to pull the flag. Cut from the close and mid-distance shots; the distant wide shots and the repeat of the loop at the end were skipped.",
+  "coaching_cues": [
+   "Stay low and keep quick, short ground contacts through the hurdles",
+   "Eyes up, not down at the hurdles",
+   "Stay square and balanced to the partner when finishing",
+   "Reach for the flag with the hands, not by lunging with the body"
+  ],
+  "duration_s": 10.8,
+  "duration_label": "0:11",
+  "credit": "@nextlevelculture and 5 others",
+  "handle": "@nextlevelculture",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/nextlevelculture/",
+  "credit_url": "https://www.instagram.com/nextlevelculture/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/015.mp4",
+  "thumb": "/workout-drills/thumbs/015.jpg",
+  "width": 480,
+  "height": 736,
+  "thumb_width": 240,
+  "thumb_height": 368
+ },
+ {
+  "id": "016",
+  "name": "Cover 2 Safety Splitting Two Verticals",
+  "setting": "field",
+  "category": "defensive back",
+  "equipment": [
+   "football"
+  ],
+  "equipment_raw": [
+   "football"
+  ],
+  "focus": [
+   "safety depth and leverage",
+   "splitting two vertical routes",
+   "reading the quarterback"
+  ],
+  "description": "On-screen label: COVER 2 SAFETY SPLITTING TWO VERTICALS. Caption: Very good job here by Jayleel splitting the two... (truncated). Filmed from a distance on a full-size field: the safety starts in his deep-half shell and works to the middle of the two vertical routes. Low confidence on fine technique detail because the players are small in frame.",
+  "coaching_cues": [
+   "Keep depth: stay over the top of both verticals",
+   "Read the quarterback's eyes and shoulders",
+   "Split the distance between the two receivers",
+   "Break on the ball once it is thrown"
+  ],
+  "duration_s": 6.3,
+  "duration_label": "0:06",
+  "credit": "@justmakeplaysathletics",
+  "handle": "@justmakeplaysathletics",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/justmakeplaysathletics/",
+  "credit_url": "https://www.instagram.com/justmakeplaysathletics/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/016.mp4",
+  "thumb": "/workout-drills/thumbs/016.jpg",
+  "width": 480,
+  "height": 736,
+  "thumb_width": 240,
+  "thumb_height": 368
+ },
+ {
+  "id": "017",
+  "name": "Flag Football Defensive Pursuit",
+  "setting": "field",
+  "category": "defensive back",
+  "equipment": [
+   "flags",
+   "cones"
+  ],
+  "equipment_raw": [
+   "flags",
+   "cones"
+  ],
+  "focus": [
+   "pursuit angles",
+   "defending in space",
+   "flag football defense"
+  ],
+  "description": "Caption (truncated in the recording): Here, we're focusing on defense coming from... Wide shots of a flag-football team defensive session on a stadium field with a cone setup in the foreground. The exact drill name is not visible; this is catalogued by what is shown (defensive pursuit/closing on the ball carrier). Low confidence.",
+  "coaching_cues": [
+   "Take an inside-out angle to the ball carrier",
+   "Break down and keep your feet under you as you close",
+   "Eyes on the hips of the ball carrier",
+   "Communicate with teammates"
+  ],
+  "duration_s": 6.8,
+  "duration_label": "0:07",
+  "credit": "@desstinnyyy22 and @lnhs_flagfootball",
+  "handle": "@desstinnyyy22",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/desstinnyyy22/",
+  "credit_url": "https://www.instagram.com/desstinnyyy22/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/017.mp4",
+  "thumb": "/workout-drills/thumbs/017.jpg",
+  "width": 480,
+  "height": 736,
+  "thumb_width": 240,
+  "thumb_height": 368
+ },
+ {
+  "id": "018",
+  "name": "Rocker Step Work",
+  "setting": "field",
+  "category": "footwork/agility",
+  "equipment": [
+   "cones"
+  ],
+  "equipment_raw": [
+   "cones"
+  ],
+  "focus": [
+   "rocker step",
+   "first-step quickness",
+   "direction change",
+   "body control"
+  ],
+  "description": "On-screen title: ROCKER STEP WORK. A montage of an athlete working rocker steps (a step forward/back that rocks the weight over the lead foot to build a quick change of direction) around yellow cones, shown from several camera angles, all one continuous exercise theme.",
+  "coaching_cues": [
+   "Keep a low athletic stance with the chest over the toes",
+   "Rock weight back onto the lead foot, then drive off it",
+   "Keep the feet quick and the hips under you",
+   "Stay balanced; don't cross the feet"
+  ],
+  "duration_s": 18.8,
+  "duration_label": "0:19",
+  "credit": "@t_tucka23",
+  "handle": "@t_tucka23",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/t_tucka23/",
+  "credit_url": "https://www.instagram.com/t_tucka23/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/018.mp4",
+  "thumb": "/workout-drills/thumbs/018.jpg",
+  "width": 480,
+  "height": 736,
+  "thumb_width": 240,
+  "thumb_height": 368
+ },
+ {
+  "id": "019",
+  "name": "Explosive 2-Step Break Drill",
+  "setting": "field",
+  "category": "route running",
+  "equipment": [
+   "cones"
+  ],
+  "equipment_raw": [
+   "cones"
+  ],
+  "focus": [
+   "break explosiveness",
+   "two-step acceleration",
+   "change of direction"
+  ],
+  "description": "On-screen title: EXPLOSIVE 2-STEP BREAK DRILL. Receivers/DBs run a stem, plant at a cone and explode out of the break within two steps. Filmed from multiple angles, repeated by several athletes, on a grass field with yellow cones.",
+  "coaching_cues": [
+   "Sink the hips on the plant",
+   "Drive off the outside foot",
+   "Two steps, then full speed out of the break",
+   "Keep the shoulders over the knees through the cut"
+  ],
+  "duration_s": 19.3,
+  "duration_label": "0:19",
+  "credit": "@t_tucka23",
+  "handle": "@t_tucka23",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/t_tucka23/",
+  "credit_url": "https://www.instagram.com/t_tucka23/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/019.mp4",
+  "thumb": "/workout-drills/thumbs/019.jpg",
+  "width": 480,
+  "height": 736,
+  "thumb_width": 240,
+  "thumb_height": 368
+ },
+ {
+  "id": "020",
+  "name": "Falling Starts (Horizontal Force Projection)",
+  "setting": "either",
+  "category": "sprint/acceleration",
+  "equipment": [
+   "none"
+  ],
+  "equipment_raw": [
+   "none"
+  ],
+  "focus": [
+   "acceleration",
+   "projection angles",
+   "horizontal force"
+  ],
+  "description": "On-screen caption: Acceleration — Falling starts, projection angles, horizontal force. A group of athletes in a gym performs falling starts: lean from a standing position until you must step, then accelerate along the lean. The creator's title card is SPEED WITHOUT STRENGTH IS INCOMPLETE.",
+  "coaching_cues": [
+   "Lean from the ankles with a straight line from head to heels",
+   "Let the body fall until the first step is forced",
+   "Drive the first steps out and behind you",
+   "Stay low through the first steps"
+  ],
+  "duration_s": 2.7,
+  "duration_label": "0:03",
+  "credit": "@anavahsportsperformance",
+  "handle": "@anavahsportsperformance",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/anavahsportsperformance/",
+  "credit_url": "https://www.instagram.com/anavahsportsperformance/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/020.mp4",
+  "thumb": "/workout-drills/thumbs/020.jpg",
+  "width": 480,
+  "height": 884,
+  "thumb_width": 240,
+  "thumb_height": 442
+ },
+ {
+  "id": "021",
+  "name": "Reactive Lateral Starts",
+  "setting": "either",
+  "category": "sprint/acceleration",
+  "equipment": [
+   "none"
+  ],
+  "equipment_raw": [
+   "none"
+  ],
+  "focus": [
+   "reactive acceleration",
+   "lateral starts",
+   "prep step",
+   "rapid force production"
+  ],
+  "description": "On-screen caption: Reactive acceleration — Lateral starts, prep step, rapid force production from an athletic position. Athletes in a gym take lateral starts from an athletic stance using a prep step before accelerating.",
+  "coaching_cues": [
+   "Start in an athletic stance with weight on the balls of the feet",
+   "Use a quick prep step, then push off hard",
+   "Push the floor away through the outside leg",
+   "Stay low through the first steps"
+  ],
+  "duration_s": 7.0,
+  "duration_label": "0:07",
+  "credit": "@anavahsportsperformance",
+  "handle": "@anavahsportsperformance",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/anavahsportsperformance/",
+  "credit_url": "https://www.instagram.com/anavahsportsperformance/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/021.mp4",
+  "thumb": "/workout-drills/thumbs/021.jpg",
+  "width": 480,
+  "height": 884,
+  "thumb_width": 240,
+  "thumb_height": 442
+ },
+ {
+  "id": "022",
+  "name": "Single-Arm Dumbbell Bench Press",
+  "setting": "gym",
+  "category": "strength",
+  "equipment": [
+   "dumbbells",
+   "bench"
+  ],
+  "equipment_raw": [
+   "dumbbells",
+   "flat bench"
+  ],
+  "focus": [
+   "chest (pectoralis major)",
+   "front shoulders (anterior deltoid)",
+   "triceps",
+   "core anti-rotation",
+   "trunk stability"
+  ],
+  "description": "On-screen caption: Unilateral strength — Single-arm DB bench, landmine rows, trunk stability while producing force. One dumbbell is pressed at a time from a flat bench while the other arm stays out of the lift; the core resists rotation toward the loaded side. Load type: dumbbell (free weight), single arm. Two athletes / two camera angles are shown (yellow-shirt athlete first).",
+  "coaching_cues": [
+   "Press the dumbbell straight up over the shoulder",
+   "Keep the hips and ribs square so the torso does not rotate",
+   "Lower with control to a stretch at the chest",
+   "Brace the core hard throughout"
+  ],
+  "duration_s": 7.5,
+  "duration_label": "0:08",
+  "credit": "@anavahsportsperformance",
+  "handle": "@anavahsportsperformance",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/anavahsportsperformance/",
+  "credit_url": "https://www.instagram.com/anavahsportsperformance/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/022.mp4",
+  "thumb": "/workout-drills/thumbs/022.jpg",
+  "width": 480,
+  "height": 884,
+  "thumb_width": 240,
+  "thumb_height": 442
+ },
+ {
+  "id": "023",
+  "name": "Landmine Row",
+  "setting": "gym",
+  "category": "strength",
+  "equipment": [
+   "barbell / landmine",
+   "weight plates"
+  ],
+  "equipment_raw": [
+   "landmine (barbell)",
+   "weight plates"
+  ],
+  "focus": [
+   "lats",
+   "rhomboids and mid-back",
+   "rear delts",
+   "biceps",
+   "spinal erectors / hip hinge",
+   "trunk stability"
+  ],
+  "description": "On-screen caption: Unilateral strength — Single-arm DB bench, landmine rows, trunk stability while producing force. Athletes pull a plate-loaded landmine barbell from a hinged position, one at a time (a woman with green plates, then a man with yellow plates). Load type: barbell end loaded on a landmine with weight plates.",
+  "coaching_cues": [
+   "Hinge at the hips with a flat back",
+   "Pull the elbow to the hip without twisting the torso",
+   "Squeeze the shoulder blade at the top",
+   "Lower the weight under control"
+  ],
+  "duration_s": 4.9,
+  "duration_label": "0:05",
+  "credit": "@anavahsportsperformance",
+  "handle": "@anavahsportsperformance",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/anavahsportsperformance/",
+  "credit_url": "https://www.instagram.com/anavahsportsperformance/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/023.mp4",
+  "thumb": "/workout-drills/thumbs/023.jpg",
+  "width": 480,
+  "height": 884,
+  "thumb_width": 240,
+  "thumb_height": 442
+ },
+ {
+  "id": "024",
+  "name": "Kettlebell Halo (Rotational Strength)",
+  "setting": "gym",
+  "category": "strength",
+  "equipment": [
+   "kettlebells"
+  ],
+  "equipment_raw": [
+   "kettlebell"
+  ],
+  "focus": [
+   "shoulders (deltoids and rotator cuff)",
+   "triceps",
+   "core obliques",
+   "thoracic mobility",
+   "rotational control"
+  ],
+  "description": "On-screen caption: Rotational strength — KB around the world, controlled rotation, produce force through multiple planes. Standing athletes circle a kettlebell around the head (a halo/around-the-world) in a controlled path. The recording shows two athletes in sequence; kept together as one drill. Load type: single kettlebell held at the horns/handle. Low confidence on the exact exercise name from the captions.",
+  "coaching_cues": [
+   "Stand tall with the ribs stacked over the hips",
+   "Keep the kettlebell close to the head and circle it smoothly",
+   "Keep the core braced so the torso does not sway",
+   "Match the speed on both directions"
+  ],
+  "duration_s": 12.6,
+  "duration_label": "0:13",
+  "credit": "@anavahsportsperformance",
+  "handle": "@anavahsportsperformance",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/anavahsportsperformance/",
+  "credit_url": "https://www.instagram.com/anavahsportsperformance/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/024.mp4",
+  "thumb": "/workout-drills/thumbs/024.jpg",
+  "width": 480,
+  "height": 884,
+  "thumb_width": 240,
+  "thumb_height": 442
+ },
+ {
+  "id": "025",
+  "name": "2 Cone Foot Fire",
+  "setting": "field",
+  "category": "footwork/agility",
+  "equipment": [
+   "cones"
+  ],
+  "equipment_raw": [
+   "2 cones"
+  ],
+  "focus": [
+   "foot speed",
+   "ground contact time",
+   "acceleration out of a cone"
+  ],
+  "description": "On-screen label: 2 Cone Foot Fire, with instructions: 1. Set up 2 cones 3 yards apart. 2. Foot fire around the cone. 3. Type writer along the line and foot fire around the 2nd cone. 4. Sprint out 5 yards. Part of R7 Sports Performance's three daily footwork exercises (intro text: Heavy Feet KILLING your child's footwork? Do these 3 exercises daily).",
+  "coaching_cues": [
+   "Keep the feet fast and quiet under the hips",
+   "Stay on the balls of the feet",
+   "Stay low, chest over the knees",
+   "Sprint out the last 5 yards"
+  ],
+  "duration_s": 7.2,
+  "duration_label": "0:07",
+  "credit": "R7 Sports Performance",
+  "handle": null,
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": null,
+  "credit_url": null,
+  "credit_link_kind": null,
+  "clip": "/workout-drills/clips/025.mp4",
+  "thumb": "/workout-drills/thumbs/025.jpg",
+  "width": 480,
+  "height": 796,
+  "thumb_width": 240,
+  "thumb_height": 398
+ },
+ {
+  "id": "026",
+  "name": "3 Cone Foot Fire",
+  "setting": "field",
+  "category": "footwork/agility",
+  "equipment": [
+   "cones"
+  ],
+  "equipment_raw": [
+   "3 cones"
+  ],
+  "focus": [
+   "foot speed",
+   "linear and lateral quickness",
+   "ground contact time"
+  ],
+  "description": "On-screen label: 3 Cone Foot Fire, with written instructions: set up 3 cones 3 yards apart, foot fire around the cone, type writer along the line and foot fire around the 2nd cone, repeat (4. repeat, 5. sprint out 5 yards). Part of R7 Sports Performance's daily footwork set.",
+  "coaching_cues": [
+   "Fast feet at each cone",
+   "Type-writer steps along the line without crossing over",
+   "Stay low and balanced",
+   "Sprint out 5 yards at the end"
+  ],
+  "duration_s": 6.4,
+  "duration_label": "0:06",
+  "credit": "R7 Sports Performance",
+  "handle": null,
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": null,
+  "credit_url": null,
+  "credit_link_kind": null,
+  "clip": "/workout-drills/clips/026.mp4",
+  "thumb": "/workout-drills/thumbs/026.jpg",
+  "width": 480,
+  "height": 796,
+  "thumb_width": 240,
+  "thumb_height": 398
+ },
+ {
+  "id": "027",
+  "name": "Foot Fire & Punch",
+  "setting": "field",
+  "category": "footwork/agility",
+  "equipment": [
+   "cones"
+  ],
+  "equipment_raw": [
+   "cones (4)"
+  ],
+  "focus": [
+   "foot speed",
+   "short-area acceleration",
+   "punch step into the next cone"
+  ],
+  "description": "On-screen label: Foot Fire & Punch, with instructions: set up 4 cones 4 feet apart; foot fire around the cone; punch to the next cone in 1 step; repeat; sprint out 5 yards. Part of R7 Sports Performance's daily footwork set.",
+  "coaching_cues": [
+   "Fast feet around each cone",
+   "Punch (a short, powerful step) to the next cone in one step",
+   "Stay low, keep the chest over the knees",
+   "Sprint out at the end"
+  ],
+  "duration_s": 6.0,
+  "duration_label": "0:06",
+  "credit": "R7 Sports Performance",
+  "handle": null,
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": null,
+  "credit_url": null,
+  "credit_link_kind": null,
+  "clip": "/workout-drills/clips/027.mp4",
+  "thumb": "/workout-drills/thumbs/027.jpg",
+  "width": 480,
+  "height": 796,
+  "thumb_width": 240,
+  "thumb_height": 398
+ },
+ {
+  "id": "028",
+  "name": "Deep Route Demo and Catch",
+  "setting": "field",
+  "category": "route running",
+  "equipment": [
+   "football",
+   "cones"
+  ],
+  "equipment_raw": [
+   "football",
+   "cones"
+  ],
+  "focus": [
+   "route stem and acceleration",
+   "tracking the deep ball",
+   "catching at the sideline",
+   "teaching by demonstrating"
+  ],
+  "description": "On-screen caption: Teaching Matters.. Demonstrating Elevates It. Caption: Before we teach, we do!! An indoor-turf montage of a coach demonstrating a vertical/sideline route past an orange cone line and an athlete then running the same route and making the catch. Cut from the demo-and-rep shots only; the final shot of a new setup was left out.",
+  "coaching_cues": [
+   "Attack the stem at full speed past the cones",
+   "Look back for the ball over the correct shoulder",
+   "Track it with the eyes and hands",
+   "Finish the catch and secure the ball"
+  ],
+  "duration_s": 12.9,
+  "duration_label": "0:13",
+  "credit": "@tp3skills",
+  "handle": "@tp3skills",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/tp3skills/",
+  "credit_url": "https://www.instagram.com/tp3skills/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/028.mp4",
+  "thumb": "/workout-drills/thumbs/028.jpg",
+  "width": 480,
+  "height": 736,
+  "thumb_width": 240,
+  "thumb_height": 368
+ },
+ {
+  "id": "029",
+  "name": "Rack Lean Knee Drive",
+  "setting": "either",
+  "category": "sprint/acceleration",
+  "equipment": [
+   "squat rack"
+  ],
+  "equipment_raw": [
+   "squat rack / power rack"
+  ],
+  "focus": [
+   "acceleration posture",
+   "hip flexors and glutes",
+   "knee drive",
+   "core"
+  ],
+  "description": "Title text: In-Season Sport Performance / This Is How You Train For Speed! Athletes lean forward with their hands on the rack and drive one knee up at a time in an acceleration position (a wall/rack drive). Two athletes are shown: one in a black shirt, then one in a white shirt.",
+  "coaching_cues": [
+   "Keep a straight line from head to ankle",
+   "Brace the core and push the hands into the rack",
+   "Drive the knee up and the foot down under the hip",
+   "Alternate legs quickly"
+  ],
+  "duration_s": 3.0,
+  "duration_label": "0:03",
+  "credit": "Amede Vital",
+  "handle": null,
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": null,
+  "credit_url": null,
+  "credit_link_kind": null,
+  "clip": "/workout-drills/clips/029.mp4",
+  "thumb": "/workout-drills/thumbs/029.jpg",
+  "width": 480,
+  "height": 784,
+  "thumb_width": 240,
+  "thumb_height": 392
+ },
+ {
+  "id": "030",
+  "name": "Stability Ball Prone Exercise (partner-assisted)",
+  "setting": "either",
+  "category": "strength",
+  "equipment": [
+   "stability ball",
+   "partner"
+  ],
+  "equipment_raw": [
+   "stability ball",
+   "partner"
+  ],
+  "focus": [
+   "core",
+   "glutes and hamstrings",
+   "lower back stability"
+  ],
+  "description": "Title text: This Is How You Train For Speed! Two athletes work with a blue stability ball in a gym; one lies over the ball while a partner assists. The exact exercise (for example a prone hip extension/reverse hyper or hamstring ball work) is not obvious from the camera angle. Low confidence on the exercise name.",
+  "coaching_cues": [
+   "Keep the core tight and the body in a straight line",
+   "Move with control, no swinging",
+   "Squeeze the glutes at the top"
+  ],
+  "duration_s": 4.0,
+  "duration_label": "0:04",
+  "credit": "Amede Vital",
+  "handle": null,
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": null,
+  "credit_url": null,
+  "credit_link_kind": null,
+  "clip": "/workout-drills/clips/030.mp4",
+  "thumb": "/workout-drills/thumbs/030.jpg",
+  "width": 480,
+  "height": 784,
+  "thumb_width": 240,
+  "thumb_height": 392
+ },
+ {
+  "id": "031",
+  "name": "Bench Leg Drive (supine)",
+  "setting": "gym",
+  "category": "strength",
+  "equipment": [
+   "bench"
+  ],
+  "equipment_raw": [
+   "flat bench"
+  ],
+  "focus": [
+   "hip flexors",
+   "lower abs",
+   "glutes and hamstrings",
+   "core"
+  ],
+  "description": "Title text: This Is How You Train For Speed! An athlete lies on his back on a bench and alternately drives his legs (a running-style leg drive/march). Low confidence on the exact variation (the bench blocks part of the view). No external load.",
+  "coaching_cues": [
+   "Keep the lower back flat on the bench",
+   "Drive the knee toward the chest then extend",
+   "Alternate legs with control and rhythm",
+   "Keep the core braced"
+  ],
+  "duration_s": 3.1,
+  "duration_label": "0:03",
+  "credit": "Amede Vital",
+  "handle": null,
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": null,
+  "credit_url": null,
+  "credit_link_kind": null,
+  "clip": "/workout-drills/clips/031.mp4",
+  "thumb": "/workout-drills/thumbs/031.jpg",
+  "width": 480,
+  "height": 784,
+  "thumb_width": 240,
+  "thumb_height": 392
+ },
+ {
+  "id": "032",
+  "name": "Medicine Ball Squat Jump Throw",
+  "setting": "gym",
+  "category": "plyometrics",
+  "equipment": [
+   "medicine ball",
+   "plyo boxes"
+  ],
+  "equipment_raw": [
+   "medicine ball",
+   "plyo boxes in background"
+  ],
+  "focus": [
+   "explosive hip extension",
+   "glutes, quads and calves",
+   "shoulders and triceps",
+   "full-body power"
+  ],
+  "description": "Title text: This Is How You Train For Speed! The athlete holds a medicine ball, sinks into a squat, and jumps while throwing the ball overhead and forward. Shown from two angles. Load type: medicine ball (light-to-moderate).",
+  "coaching_cues": [
+   "Sink the hips and keep the chest tall",
+   "Explode up through the hips, knees and ankles at the same time",
+   "Throw the ball with the arms after full hip extension",
+   "Land softly and reset"
+  ],
+  "duration_s": 4.0,
+  "duration_label": "0:04",
+  "credit": "Amede Vital",
+  "handle": null,
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": null,
+  "credit_url": null,
+  "credit_link_kind": null,
+  "clip": "/workout-drills/clips/032.mp4",
+  "thumb": "/workout-drills/thumbs/032.jpg",
+  "width": 480,
+  "height": 784,
+  "thumb_width": 240,
+  "thumb_height": 392
+ },
+ {
+  "id": "033",
+  "name": "Indoor Acceleration Sprints",
+  "setting": "either",
+  "category": "sprint/acceleration",
+  "equipment": [
+   "none"
+  ],
+  "equipment_raw": [
+   "none"
+  ],
+  "focus": [
+   "acceleration mechanics",
+   "sprint start",
+   "shin angles and arm drive"
+  ],
+  "description": "Title text: This Is How You Train For Speed! Short acceleration sprints on indoor turf in a gym, filmed from the front and the side with athletes in black and white tops.",
+  "coaching_cues": [
+   "Push the ground behind you with a forward lean",
+   "Drive the arms hard",
+   "Stay low for the first steps then rise gradually",
+   "Finish through the line"
+  ],
+  "duration_s": 5.7,
+  "duration_label": "0:06",
+  "credit": "Amede Vital",
+  "handle": null,
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": null,
+  "credit_url": null,
+  "credit_link_kind": null,
+  "clip": "/workout-drills/clips/033.mp4",
+  "thumb": "/workout-drills/thumbs/033.jpg",
+  "width": 480,
+  "height": 784,
+  "thumb_width": 240,
+  "thumb_height": 392
+ },
+ {
+  "id": "034",
+  "name": "Falling Start Sprint",
+  "setting": "field",
+  "category": "sprint/acceleration",
+  "equipment": [
+   "none"
+  ],
+  "equipment_raw": [
+   "none"
+  ],
+  "focus": [
+   "sprint start",
+   "first-step power",
+   "forward lean"
+  ],
+  "description": "Post caption: 4 Speed Drills for a More Explosive Start - sprint start variations. First variation, shown in several short cuts: the athlete leans forward from a standing position, steps and sprints out on indoor turf. The posted video has four drills; this is the first. Boundary between this drill and the next is about 0.1 s of wipe.",
+  "coaching_cues": [
+   "Lean from the ankles into the start",
+   "Take powerful, low first steps",
+   "Drive the arms hard",
+   "Stay low for the first 3-4 steps"
+  ],
+  "duration_s": 7.9,
+  "duration_label": "0:08",
+  "credit": "Troy Gallen",
+  "handle": "@troygallen",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/troygallen/",
+  "credit_url": "https://www.instagram.com/troygallen/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/034.mp4",
+  "thumb": "/workout-drills/thumbs/034.jpg",
+  "width": 480,
+  "height": 644,
+  "thumb_width": 240,
+  "thumb_height": 322
+ },
+ {
+  "id": "035",
+  "name": "Harness-Resisted Sprint Start",
+  "setting": "field",
+  "category": "sprint/acceleration",
+  "equipment": [
+   "resistance band"
+  ],
+  "equipment_raw": [
+   "resistance harness",
+   "tether"
+  ],
+  "focus": [
+   "acceleration against resistance",
+   "horizontal force",
+   "stride power"
+  ],
+  "description": "Second variation in Troy Gallen's 4 Speed Drills for a More Explosive Start: sprint starts against a harness/band tether on indoor turf. Load type: band/harness resistance (no external weights).",
+  "coaching_cues": [
+   "Lean into the tether",
+   "Drive each step down and back",
+   "Keep the shins at a low angle",
+   "Keep driving through the resistance"
+  ],
+  "duration_s": 5.5,
+  "duration_label": "0:06",
+  "credit": "Troy Gallen",
+  "handle": "@troygallen",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/troygallen/",
+  "credit_url": "https://www.instagram.com/troygallen/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/035.mp4",
+  "thumb": "/workout-drills/thumbs/035.jpg",
+  "width": 480,
+  "height": 644,
+  "thumb_width": 240,
+  "thumb_height": 322
+ },
+ {
+  "id": "036",
+  "name": "Sprint Over Mini Rings",
+  "setting": "field",
+  "category": "sprint/acceleration",
+  "equipment": [
+   "agility rings"
+  ],
+  "equipment_raw": [
+   "mini rings / hoops"
+  ],
+  "focus": [
+   "stride frequency",
+   "rhythm",
+   "acceleration steps"
+  ],
+  "description": "Third variation in Troy Gallen's 4 Speed Drills: sprinting through low ring markers laid on the turf to set stride rhythm and spacing out of the start.",
+  "coaching_cues": [
+   "Take one foot between each ring",
+   "Stay tall and quick through the rings",
+   "Drive arms with the legs",
+   "Keep the head still"
+  ],
+  "duration_s": 3.4,
+  "duration_label": "0:03",
+  "credit": "Troy Gallen",
+  "handle": "@troygallen",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/troygallen/",
+  "credit_url": "https://www.instagram.com/troygallen/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/036.mp4",
+  "thumb": "/workout-drills/thumbs/036.jpg",
+  "width": 480,
+  "height": 644,
+  "thumb_width": 240,
+  "thumb_height": 322
+ },
+ {
+  "id": "037",
+  "name": "Banded Knee Drive (Sprint Start Position)",
+  "setting": "either",
+  "category": "sprint/acceleration",
+  "equipment": [
+   "resistance band"
+  ],
+  "equipment_raw": [
+   "resistance band"
+  ],
+  "focus": [
+   "knee drive",
+   "hip flexors",
+   "sprint start posture",
+   "single-leg balance"
+  ],
+  "description": "Fourth variation in Troy Gallen's 4 Speed Drills: knee-drive/stepping reps against a pink resistance band anchored from the side while holding an athletic sprint-start position. Load type: resistance band.",
+  "coaching_cues": [
+   "Stay tall with the hips under the shoulders",
+   "Drive the knee up against the band",
+   "Stay balanced on the standing leg",
+   "Control the foot back down"
+  ],
+  "duration_s": 5.9,
+  "duration_label": "0:06",
+  "credit": "Troy Gallen",
+  "handle": "@troygallen",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/troygallen/",
+  "credit_url": "https://www.instagram.com/troygallen/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/037.mp4",
+  "thumb": "/workout-drills/thumbs/037.jpg",
+  "width": 480,
+  "height": 644,
+  "thumb_width": 240,
+  "thumb_height": 322
+ },
+ {
+  "id": "038",
+  "name": "Broad Jumps",
+  "setting": "either",
+  "category": "plyometrics",
+  "equipment": [
+   "none"
+  ],
+  "equipment_raw": [
+   "none"
+  ],
+  "focus": [
+   "horizontal power",
+   "hip extension",
+   "short acceleration",
+   "landing control"
+  ],
+  "description": "From 'How to go from a 5.0 to a 4.4 40 yard dash' (three plyometrics). First plyometric: broad jumps, with narration about how standing broad jump correlates with short acceleration times. Demonstrated from several shots; the opening title/intro run and the transition were skipped.",
+  "coaching_cues": [
+   "Load the hips back with a quick arm swing",
+   "Explode forward and up through full hip extension",
+   "Land softly with both feet and hold the landing",
+   "Reset between reps"
+  ],
+  "duration_s": 11.5,
+  "duration_label": "0:11",
+  "credit": "@gonzales.performance",
+  "handle": "@gonzales.performance",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/gonzales.performance/",
+  "credit_url": "https://www.instagram.com/gonzales.performance/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/038.mp4",
+  "thumb": "/workout-drills/thumbs/038.jpg",
+  "width": 480,
+  "height": 736,
+  "thumb_width": 240,
+  "thumb_height": 368
+ },
+ {
+  "id": "039",
+  "name": "Bounding",
+  "setting": "either",
+  "category": "plyometrics",
+  "equipment": [
+   "none"
+  ],
+  "equipment_raw": [
+   "none"
+  ],
+  "focus": [
+   "horizontal power",
+   "alternating-leg stride mechanics",
+   "ground force"
+  ],
+  "description": "Second plyometric in the gonzales.performance 40-yard dash reel: bounding (an exaggerated alternating-leg running stride that mimics the alternating gait of sprinting and trains force application). Filmed from front and side angles on a football field.",
+  "coaching_cues": [
+   "Push off the ground hard through each stride",
+   "Drive the opposite knee and arm",
+   "Cover ground per stride, not speed of feet",
+   "Stay tall through the hips"
+  ],
+  "duration_s": 11.1,
+  "duration_label": "0:11",
+  "credit": "@gonzales.performance",
+  "handle": "@gonzales.performance",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/gonzales.performance/",
+  "credit_url": "https://www.instagram.com/gonzales.performance/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/039.mp4",
+  "thumb": "/workout-drills/thumbs/039.jpg",
+  "width": 480,
+  "height": 736,
+  "thumb_width": 240,
+  "thumb_height": 368
+ },
+ {
+  "id": "040",
+  "name": "Pogo Hops",
+  "setting": "either",
+  "category": "plyometrics",
+  "equipment": [
+   "none"
+  ],
+  "equipment_raw": [
+   "none"
+  ],
+  "focus": [
+   "ankle stiffness",
+   "ground contact time",
+   "calf and lower-leg reactive strength"
+  ],
+  "description": "Third plyometric in the gonzales.performance 40-yard dash reel: pogo hops, small quick two-foot hops on the balls of the feet for minimum ground contact time.",
+  "coaching_cues": [
+   "Hop off the balls of the feet with straight knees",
+   "Keep ground contact as short as possible",
+   "Stay tall with the chest up",
+   "Land quietly and rebound immediately"
+  ],
+  "duration_s": 4.8,
+  "duration_label": "0:05",
+  "credit": "@gonzales.performance",
+  "handle": "@gonzales.performance",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/gonzales.performance/",
+  "credit_url": "https://www.instagram.com/gonzales.performance/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/040.mp4",
+  "thumb": "/workout-drills/thumbs/040.jpg",
+  "width": 480,
+  "height": 736,
+  "thumb_width": 240,
+  "thumb_height": 368
+ },
+ {
+  "id": "041",
+  "name": "Run-Through Catch",
+  "setting": "either",
+  "category": "catching/ball skills",
+  "equipment": [
+   "football"
+  ],
+  "equipment_raw": [
+   "football"
+  ],
+  "focus": [
+   "catching in stride",
+   "hand-eye coordination",
+   "tracking the ball"
+  ],
+  "description": "On-screen label: RUN THROUGH CATCH. From tp3skills' '300 Catches. 30 Minutes. With NY Jets...' routine (title card: 300 Catches 30 Minutes Routine). The athlete runs past the passer and catches the ball in stride, indoors in a gym.",
+  "coaching_cues": [
+   "Run through the catch without slowing",
+   "Eyes on the ball into the hands",
+   "Catch with the hands away from the body",
+   "Tuck it away immediately"
+  ],
+  "duration_s": 3.6,
+  "duration_label": "0:04",
+  "credit": "@tp3skills",
+  "handle": "@tp3skills",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/tp3skills/",
+  "credit_url": "https://www.instagram.com/tp3skills/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/041.mp4",
+  "thumb": "/workout-drills/thumbs/041.jpg",
+  "width": 480,
+  "height": 736,
+  "thumb_width": 240,
+  "thumb_height": 368
+ },
+ {
+  "id": "042",
+  "name": "Single-Leg Balance Catch",
+  "setting": "either",
+  "category": "catching/ball skills",
+  "equipment": [
+   "football"
+  ],
+  "equipment_raw": [
+   "football"
+  ],
+  "focus": [
+   "catching on one leg",
+   "balance and stability",
+   "hand-eye coordination"
+  ],
+  "description": "On-screen label: SL BALANCE. From tp3skills' '300 Catches. 30 Minutes. With NY Jets...' routine (title card: 300 Catches 30 Minutes Routine). The athlete balances on one leg while catching passes.",
+  "coaching_cues": [
+   "Stand tall and stable on the support leg",
+   "Keep the hips level",
+   "Catch with the hands, eyes on the ball",
+   "Switch legs"
+  ],
+  "duration_s": 3.5,
+  "duration_label": "0:04",
+  "credit": "@tp3skills",
+  "handle": "@tp3skills",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/tp3skills/",
+  "credit_url": "https://www.instagram.com/tp3skills/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/042.mp4",
+  "thumb": "/workout-drills/thumbs/042.jpg",
+  "width": 480,
+  "height": 736,
+  "thumb_width": 240,
+  "thumb_height": 368
+ },
+ {
+  "id": "043",
+  "name": "One-Hand Catch",
+  "setting": "either",
+  "category": "catching/ball skills",
+  "equipment": [
+   "football"
+  ],
+  "equipment_raw": [
+   "football"
+  ],
+  "focus": [
+   "one-hand catching",
+   "grip and hand strength",
+   "tracking"
+  ],
+  "description": "On-screen label: 1 HAND. From tp3skills' '300 Catches. 30 Minutes. With NY Jets...' routine (title card: 300 Catches 30 Minutes Routine). One-hand catch reps (about 1.4 s). Short clip.",
+  "coaching_cues": [
+   "Reach out and catch with one hand and the fingertips",
+   "Pull the ball into the body",
+   "Eyes on the ball to the hand"
+  ],
+  "duration_s": 1.4,
+  "duration_label": "0:01",
+  "credit": "@tp3skills",
+  "handle": "@tp3skills",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/tp3skills/",
+  "credit_url": "https://www.instagram.com/tp3skills/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/043.mp4",
+  "thumb": "/workout-drills/thumbs/043.jpg",
+  "width": 480,
+  "height": 736,
+  "thumb_width": 240,
+  "thumb_height": 368
+ },
+ {
+  "id": "044",
+  "name": "Catch, Jab, YAC",
+  "setting": "either",
+  "category": "catching/ball skills",
+  "equipment": [
+   "football"
+  ],
+  "equipment_raw": [
+   "football"
+  ],
+  "focus": [
+   "catch then jab step",
+   "yards after catch",
+   "first move after the catch"
+  ],
+  "description": "On-screen label: CATCH JAB YAC. From tp3skills' '300 Catches. 30 Minutes. With NY Jets...' routine (title card: 300 Catches 30 Minutes Routine). Catch the ball, jab step and turn upfield for yards after the catch.",
+  "coaching_cues": [
+   "Secure the catch first",
+   "Use a quick jab step to freeze the defender",
+   "Accelerate upfield after the jab",
+   "Keep the ball high and tight"
+  ],
+  "duration_s": 4.4,
+  "duration_label": "0:04",
+  "credit": "@tp3skills",
+  "handle": "@tp3skills",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/tp3skills/",
+  "credit_url": "https://www.instagram.com/tp3skills/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/044.mp4",
+  "thumb": "/workout-drills/thumbs/044.jpg",
+  "width": 480,
+  "height": 736,
+  "thumb_width": 240,
+  "thumb_height": 368
+ },
+ {
+  "id": "045",
+  "name": "Roll Catch",
+  "setting": "either",
+  "category": "catching/ball skills",
+  "equipment": [
+   "football"
+  ],
+  "equipment_raw": [
+   "football"
+  ],
+  "focus": [
+   "catching from the ground",
+   "body control",
+   "get-up speed"
+  ],
+  "description": "On-screen label: ROLL CATCH. From tp3skills' '300 Catches. 30 Minutes. With NY Jets...' routine (title card: 300 Catches 30 Minutes Routine). The athlete rolls on the floor and pops up to catch the ball.",
+  "coaching_cues": [
+   "Roll under control",
+   "Get to feet quickly",
+   "Find the ball and catch with the hands",
+   "Tuck it"
+  ],
+  "duration_s": 4.7,
+  "duration_label": "0:05",
+  "credit": "@tp3skills",
+  "handle": "@tp3skills",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/tp3skills/",
+  "credit_url": "https://www.instagram.com/tp3skills/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/045.mp4",
+  "thumb": "/workout-drills/thumbs/045.jpg",
+  "width": 480,
+  "height": 736,
+  "thumb_width": 240,
+  "thumb_height": 368
+ },
+ {
+  "id": "046",
+  "name": "Low, Left, Middle, Right Catches",
+  "setting": "either",
+  "category": "catching/ball skills",
+  "equipment": [
+   "football"
+  ],
+  "equipment_raw": [
+   "football"
+  ],
+  "focus": [
+   "catching at different heights and locations",
+   "reaction",
+   "hand positioning"
+  ],
+  "description": "On-screen label: LOW LEFT, MIDDLE, RIGHT. From tp3skills' '300 Catches. 30 Minutes. With NY Jets...' routine (title card: 300 Catches 30 Minutes Routine). The athlete catches passes thrown low, left, middle and right (called out in the label).",
+  "coaching_cues": [
+   "Adjust your hands to where the ball is",
+   "Catch with the fingers spread",
+   "Stay balanced and low for low balls",
+   "Eyes on the ball"
+  ],
+  "duration_s": 4.5,
+  "duration_label": "0:04",
+  "credit": "@tp3skills",
+  "handle": "@tp3skills",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/tp3skills/",
+  "credit_url": "https://www.instagram.com/tp3skills/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/046.mp4",
+  "thumb": "/workout-drills/thumbs/046.jpg",
+  "width": 480,
+  "height": 736,
+  "thumb_width": 240,
+  "thumb_height": 368
+ },
+ {
+  "id": "047",
+  "name": "Bosu Ball Single-Leg Balance Catch",
+  "setting": "either",
+  "category": "catching/ball skills",
+  "equipment": [
+   "bosu ball",
+   "football"
+  ],
+  "equipment_raw": [
+   "bosu ball",
+   "football"
+  ],
+  "focus": [
+   "catching on an unstable surface",
+   "single-leg balance",
+   "ankle stability"
+  ],
+  "description": "On-screen label: BOSU BALL SL BALANCE. From tp3skills' '300 Catches. 30 Minutes. With NY Jets...' routine (title card: 300 Catches 30 Minutes Routine). Balance on one leg on a Bosu ball while catching passes. Load type: unstable surface only (no external weight).",
+  "coaching_cues": [
+   "Stand tall on the bosu, hips level",
+   "Keep the ankle stable",
+   "Catch with the hands",
+   "Switch legs"
+  ],
+  "duration_s": 4.2,
+  "duration_label": "0:04",
+  "credit": "@tp3skills",
+  "handle": "@tp3skills",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/tp3skills/",
+  "credit_url": "https://www.instagram.com/tp3skills/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/047.mp4",
+  "thumb": "/workout-drills/thumbs/047.jpg",
+  "width": 480,
+  "height": 736,
+  "thumb_width": 240,
+  "thumb_height": 368
+ },
+ {
+  "id": "048",
+  "name": "Flip and Get Vertical",
+  "setting": "either",
+  "category": "catching/ball skills",
+  "equipment": [
+   "football"
+  ],
+  "equipment_raw": [
+   "football"
+  ],
+  "focus": [
+   "jumping to catch",
+   "high-point catching",
+   "body control"
+  ],
+  "description": "On-screen label: FLIP GET VERTICAL. From tp3skills' '300 Catches. 30 Minutes. With NY Jets...' routine (title card: 300 Catches 30 Minutes Routine). Flip the ball and get vertical to catch at the high point. Low confidence on the exact drill mechanic (the label is the only description).",
+  "coaching_cues": [
+   "Time the jump to meet the ball at the highest point",
+   "Catch with the hands out front",
+   "Land balanced"
+  ],
+  "duration_s": 3.6,
+  "duration_label": "0:04",
+  "credit": "@tp3skills",
+  "handle": "@tp3skills",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/tp3skills/",
+  "credit_url": "https://www.instagram.com/tp3skills/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/048.mp4",
+  "thumb": "/workout-drills/thumbs/048.jpg",
+  "width": 480,
+  "height": 736,
+  "thumb_width": 240,
+  "thumb_height": 368
+ },
+ {
+  "id": "049",
+  "name": "Man Hands (Machine Catches)",
+  "setting": "either",
+  "category": "catching/ball skills",
+  "equipment": [
+   "passing machine",
+   "football"
+  ],
+  "equipment_raw": [
+   "JUGS-style passing machine",
+   "football"
+  ],
+  "focus": [
+   "hand strength",
+   "catching with the hands (not the body)",
+   "reactive catching"
+  ],
+  "description": "On-screen label: MAN HANDS. From tp3skills' '300 Catches. 30 Minutes. With NY Jets...' routine (title card: 300 Catches 30 Minutes Routine). Catches from a ball-throwing machine ('Man Hands' label). Low confidence on the equipment name (a blue tripod machine feeds the ball).",
+  "coaching_cues": [
+   "Catch away from the body",
+   "Strong fingers and firm hands",
+   "Eyes on the ball into the hands"
+  ],
+  "duration_s": 3.2,
+  "duration_label": "0:03",
+  "credit": "@tp3skills",
+  "handle": "@tp3skills",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/tp3skills/",
+  "credit_url": "https://www.instagram.com/tp3skills/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/049.mp4",
+  "thumb": "/workout-drills/thumbs/049.jpg",
+  "width": 480,
+  "height": 736,
+  "thumb_width": 240,
+  "thumb_height": 368
+ },
+ {
+  "id": "050",
+  "name": "Core Catches on Stability Ball",
+  "setting": "either",
+  "category": "catching/ball skills",
+  "equipment": [
+   "stability ball",
+   "football"
+  ],
+  "equipment_raw": [
+   "stability ball (pink)",
+   "football"
+  ],
+  "focus": [
+   "core stability",
+   "catching while balancing",
+   "trunk control"
+  ],
+  "description": "On-screen label: CORE WORK. From tp3skills' '300 Catches. 30 Minutes. With NY Jets...' routine (title card: 300 Catches 30 Minutes Routine). Core work: catch while balancing on an inflated pink ball.",
+  "coaching_cues": [
+   "Brace the core",
+   "Keep the hips stable",
+   "Catch with the hands, eyes on the ball"
+  ],
+  "duration_s": 2.0,
+  "duration_label": "0:02",
+  "credit": "@tp3skills",
+  "handle": "@tp3skills",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/tp3skills/",
+  "credit_url": "https://www.instagram.com/tp3skills/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/050.mp4",
+  "thumb": "/workout-drills/thumbs/050.jpg",
+  "width": 480,
+  "height": 736,
+  "thumb_width": 240,
+  "thumb_height": 368
+ },
+ {
+  "id": "051",
+  "name": "Bosu Ball Balance Catch",
+  "setting": "either",
+  "category": "catching/ball skills",
+  "equipment": [
+   "bosu ball",
+   "football"
+  ],
+  "equipment_raw": [
+   "bosu ball",
+   "football"
+  ],
+  "focus": [
+   "catching on an unstable surface",
+   "balance",
+   "core"
+  ],
+  "description": "On-screen label: BOSU BALL BALANCE. From tp3skills' '300 Catches. 30 Minutes. With NY Jets...' routine (title card: 300 Catches 30 Minutes Routine). Both feet on a Bosu ball, catching passes. Load type: unstable surface only.",
+  "coaching_cues": [
+   "Stand tall",
+   "Stay balanced on the bosu",
+   "Catch with the hands"
+  ],
+  "duration_s": 2.8,
+  "duration_label": "0:03",
+  "credit": "@tp3skills",
+  "handle": "@tp3skills",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/tp3skills/",
+  "credit_url": "https://www.instagram.com/tp3skills/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/051.mp4",
+  "thumb": "/workout-drills/thumbs/051.jpg",
+  "width": 480,
+  "height": 736,
+  "thumb_width": 240,
+  "thumb_height": 368
+ },
+ {
+  "id": "052",
+  "name": "High Ball Catch (seated/low)",
+  "setting": "either",
+  "category": "catching/ball skills",
+  "equipment": [
+   "football"
+  ],
+  "equipment_raw": [
+   "football"
+  ],
+  "focus": [
+   "catching high balls",
+   "hand-eye coordination",
+   "tracking"
+  ],
+  "description": "On-screen label: HIGH BALL. From tp3skills' '300 Catches. 30 Minutes. With NY Jets...' routine (title card: 300 Catches 30 Minutes Routine). High-ball catches from a low starting position. Low confidence on the athlete's start position.",
+  "coaching_cues": [
+   "Eyes on the ball",
+   "Extend the arms and hands to the ball",
+   "Catch with the fingers"
+  ],
+  "duration_s": 2.6,
+  "duration_label": "0:03",
+  "credit": "@tp3skills",
+  "handle": "@tp3skills",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/tp3skills/",
+  "credit_url": "https://www.instagram.com/tp3skills/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/052.mp4",
+  "thumb": "/workout-drills/thumbs/052.jpg",
+  "width": 480,
+  "height": 736,
+  "thumb_width": 240,
+  "thumb_height": 368
+ },
+ {
+  "id": "053",
+  "name": "Attack the Football",
+  "setting": "either",
+  "category": "catching/ball skills",
+  "equipment": [
+   "football",
+   "cones",
+   "turf lane"
+  ],
+  "equipment_raw": [
+   "football",
+   "cone",
+   "turf lane"
+  ],
+  "focus": [
+   "attacking the ball",
+   "ball tracking",
+   "catch in stride"
+  ],
+  "description": "On-screen label: ATTACK FOOTBALL. From tp3skills' '300 Catches. 30 Minutes. With NY Jets...' routine (title card: 300 Catches 30 Minutes Routine). The athlete sprints toward the ball and attacks it at the catch point.",
+  "coaching_cues": [
+   "Accelerate to the ball",
+   "Attack the football with the hands",
+   "Do not wait for it",
+   "Secure it and turn upfield"
+  ],
+  "duration_s": 5.6,
+  "duration_label": "0:06",
+  "credit": "@tp3skills",
+  "handle": "@tp3skills",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/tp3skills/",
+  "credit_url": "https://www.instagram.com/tp3skills/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/053.mp4",
+  "thumb": "/workout-drills/thumbs/053.jpg",
+  "width": 480,
+  "height": 736,
+  "thumb_width": 240,
+  "thumb_height": 368
+ },
+ {
+  "id": "054",
+  "name": "Turn Drill (Catch)",
+  "setting": "either",
+  "category": "catching/ball skills",
+  "equipment": [
+   "football"
+  ],
+  "equipment_raw": [
+   "football"
+  ],
+  "focus": [
+   "turning to find the ball",
+   "catching on the turn",
+   "reaction"
+  ],
+  "description": "On-screen label: TURN DRILL. From tp3skills' '300 Catches. 30 Minutes. With NY Jets...' routine (title card: 300 Catches 30 Minutes Routine). The athlete turns to find the ball and catches it. About 2 s; title card overlay (300 Catches 30 Minutes Routine) appears again.",
+  "coaching_cues": [
+   "Plant and turn the head and shoulders first",
+   "Find the ball quickly",
+   "Catch with the hands"
+  ],
+  "duration_s": 2.1,
+  "duration_label": "0:02",
+  "credit": "@tp3skills",
+  "handle": "@tp3skills",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/tp3skills/",
+  "credit_url": "https://www.instagram.com/tp3skills/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/054.mp4",
+  "thumb": "/workout-drills/thumbs/054.jpg",
+  "width": 480,
+  "height": 736,
+  "thumb_width": 240,
+  "thumb_height": 368
+ },
+ {
+  "id": "055",
+  "name": "Group Lateral Cuts (Red Wall Turf)",
+  "setting": "field",
+  "category": "footwork/agility",
+  "equipment": [
+   "cones"
+  ],
+  "equipment_raw": [
+   "cones"
+  ],
+  "focus": [
+   "change of direction",
+   "decelerate and re-accelerate",
+   "lateral cutting"
+  ],
+  "description": "Title text: Elite Change of Direction Work. A group of athletes in a facility with turf and a red wall perform cutting/change-of-direction reps in pairs, shown from low and wide angles. Cut after the first pause icon and ends at the cut to the cone lanes.",
+  "coaching_cues": [
+   "Stay low and sink the hips on the plant",
+   "Push off the outside foot",
+   "Keep the chest up and eyes forward",
+   "Explode out of the cut"
+  ],
+  "duration_s": 3.5,
+  "duration_label": "0:04",
+  "credit": "Pure Performance",
+  "handle": null,
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": null,
+  "credit_url": null,
+  "credit_link_kind": null,
+  "clip": "/workout-drills/clips/055.mp4",
+  "thumb": "/workout-drills/thumbs/055.jpg",
+  "width": 480,
+  "height": 776,
+  "thumb_width": 240,
+  "thumb_height": 388
+ },
+ {
+  "id": "056",
+  "name": "Cone Lane Change of Direction",
+  "setting": "field",
+  "category": "footwork/agility",
+  "equipment": [
+   "cones"
+  ],
+  "equipment_raw": [
+   "cones"
+  ],
+  "focus": [
+   "change of direction",
+   "cone cutting",
+   "acceleration out of cuts"
+  ],
+  "description": "Title text: Elite Change of Direction Work. Athletes run a lane of orange cones in a training facility, planting and cutting at the cones; several camera angles. The cone lane later in the recording (after the 22 s mark) shows more of the same and was skipped as repeated angles.",
+  "coaching_cues": [
+   "Plant outside foot and push off",
+   "Keep the hips low and the chest over the knees",
+   "Accelerate out of each cut"
+  ],
+  "duration_s": 4.4,
+  "duration_label": "0:04",
+  "credit": "Pure Performance",
+  "handle": null,
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": null,
+  "credit_url": null,
+  "credit_link_kind": null,
+  "clip": "/workout-drills/clips/056.mp4",
+  "thumb": "/workout-drills/thumbs/056.jpg",
+  "width": 480,
+  "height": 776,
+  "thumb_width": 240,
+  "thumb_height": 388
+ },
+ {
+  "id": "057",
+  "name": "Group Staggered Burst Starts",
+  "setting": "field",
+  "category": "sprint/acceleration",
+  "equipment": [
+   "none"
+  ],
+  "equipment_raw": [
+   "none"
+  ],
+  "focus": [
+   "start/acceleration",
+   "reaction burst",
+   "decel into stance"
+  ],
+  "description": "Title text: Elite Change of Direction Work. A staggered line of athletes in athletic stances explode forward in waves in a facility with a red wall and turf, shown from one wide angle. Low confidence on the exact drill label.",
+  "coaching_cues": [
+   "Start in an athletic, staggered stance",
+   "Explode with the first step",
+   "Accelerate through the line"
+  ],
+  "duration_s": 6.8,
+  "duration_label": "0:07",
+  "credit": "Pure Performance",
+  "handle": null,
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": null,
+  "credit_url": null,
+  "credit_link_kind": null,
+  "clip": "/workout-drills/clips/057.mp4",
+  "thumb": "/workout-drills/thumbs/057.jpg",
+  "width": 480,
+  "height": 776,
+  "thumb_width": 240,
+  "thumb_height": 388
+ },
+ {
+  "id": "058",
+  "name": "Alternating Knee-Drive Hops (in place)",
+  "setting": "either",
+  "category": "plyometrics",
+  "equipment": [
+   "none"
+  ],
+  "equipment_raw": [
+   "none"
+  ],
+  "focus": [
+   "knee drive",
+   "rhythm and elasticity",
+   "calf and hip flexor power"
+  ],
+  "description": "Overlay text on every clip: 'Sports performance coach'. Caption: As a trainer I make it a priority to stay sh... (truncated). One short exercise from a ~52 s montage of many movements. Barefoot athlete in a weight room hops with exaggerated alternating knee drives.",
+  "coaching_cues": [
+   "Stay tall",
+   "Drive the knee up and snap the foot down under the hip",
+   "Stay on the balls of the feet",
+   "Keep the arms opposite the legs"
+  ],
+  "duration_s": 2.6,
+  "duration_label": "0:03",
+  "credit": "Pure Performance",
+  "handle": null,
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": null,
+  "credit_url": null,
+  "credit_link_kind": null,
+  "clip": "/workout-drills/clips/058.mp4",
+  "thumb": "/workout-drills/thumbs/058.jpg",
+  "width": 480,
+  "height": 776,
+  "thumb_width": 240,
+  "thumb_height": 388
+ },
+ {
+  "id": "059",
+  "name": "Box Jump Series",
+  "setting": "either",
+  "category": "plyometrics",
+  "equipment": [
+   "plyo boxes"
+  ],
+  "equipment_raw": [
+   "plyo boxes (stacked wooden)"
+  ],
+  "focus": [
+   "explosive leg power",
+   "landing mechanics"
+  ],
+  "description": "Overlay text on every clip: 'Sports performance coach'. Caption: As a trainer I make it a priority to stay sh... (truncated). One short exercise from a ~52 s montage of many movements. An athlete jumps up and down off stacked wooden boxes on turf (box jumps / drop landings).",
+  "coaching_cues": [
+   "Swing the arms and jump",
+   "Land softly in a squat with the hips back",
+   "Stand tall at the top",
+   "Step down, don't jump down, unless doing a drop landing"
+  ],
+  "duration_s": 3.3,
+  "duration_label": "0:03",
+  "credit": "Pure Performance",
+  "handle": null,
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": null,
+  "credit_url": null,
+  "credit_link_kind": null,
+  "clip": "/workout-drills/clips/059.mp4",
+  "thumb": "/workout-drills/thumbs/059.jpg",
+  "width": 480,
+  "height": 776,
+  "thumb_width": 240,
+  "thumb_height": 388
+ },
+ {
+  "id": "060",
+  "name": "Sprint Runs (field and track)",
+  "setting": "field",
+  "category": "sprint/acceleration",
+  "equipment": [
+   "none"
+  ],
+  "equipment_raw": [
+   "none"
+  ],
+  "focus": [
+   "acceleration",
+   "top speed mechanics"
+  ],
+  "description": "Overlay text on every clip: 'Sports performance coach'. Caption: As a trainer I make it a priority to stay sh... (truncated). One short exercise from a ~52 s montage of many movements. Montage of sprint reps: at night on a grass field, then on a track with cones. Not a labelled drill; catalogued as sprint footage.",
+  "coaching_cues": [
+   "Drive the arms",
+   "Push the ground behind you",
+   "Stay relaxed in the face and shoulders"
+  ],
+  "duration_s": 4.5,
+  "duration_label": "0:05",
+  "credit": "Pure Performance",
+  "handle": null,
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": null,
+  "credit_url": null,
+  "credit_link_kind": null,
+  "clip": "/workout-drills/clips/060.mp4",
+  "thumb": "/workout-drills/thumbs/060.jpg",
+  "width": 480,
+  "height": 776,
+  "thumb_width": 240,
+  "thumb_height": 388
+ },
+ {
+  "id": "061",
+  "name": "Band-Resisted Sprint",
+  "setting": "field",
+  "category": "sprint/acceleration",
+  "equipment": [
+   "resistance band"
+  ],
+  "equipment_raw": [
+   "resistance band / harness"
+  ],
+  "focus": [
+   "resisted acceleration",
+   "horizontal force"
+  ],
+  "description": "Overlay text on every clip: 'Sports performance coach'. Caption: As a trainer I make it a priority to stay sh... (truncated). One short exercise from a ~52 s montage of many movements. An athlete in blue sprints on a turf field in a batting-cage-style facility against a band tether around the waist. Load type: band resistance.",
+  "coaching_cues": [
+   "Lean into the band",
+   "Drive the knees and push back with each step",
+   "Stay low and powerful"
+  ],
+  "duration_s": 1.9,
+  "duration_label": "0:02",
+  "credit": "Pure Performance",
+  "handle": null,
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": null,
+  "credit_url": null,
+  "credit_link_kind": null,
+  "clip": "/workout-drills/clips/061.mp4",
+  "thumb": "/workout-drills/thumbs/061.jpg",
+  "width": 480,
+  "height": 776,
+  "thumb_width": 240,
+  "thumb_height": 388
+ },
+ {
+  "id": "062",
+  "name": "Mini-Hurdle High-Knee Runs",
+  "setting": "field",
+  "category": "footwork/agility",
+  "equipment": [
+   "mini hurdles"
+  ],
+  "equipment_raw": [
+   "mini hurdles"
+  ],
+  "focus": [
+   "knee drive",
+   "foot speed",
+   "hurdle clearance"
+  ],
+  "description": "Overlay text on every clip: 'Sports performance coach'. Caption: As a trainer I make it a priority to stay sh... (truncated). One short exercise from a ~52 s montage of many movements. An athlete in black lifts the knees high running through a row of low yellow hurdles. Low confidence on the exact variation.",
+  "coaching_cues": [
+   "Pull the toes up",
+   "Lift the knee over each hurdle",
+   "Stay light on the feet",
+   "Keep the chest up"
+  ],
+  "duration_s": 2.3,
+  "duration_label": "0:02",
+  "credit": "Pure Performance",
+  "handle": null,
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": null,
+  "credit_url": null,
+  "credit_link_kind": null,
+  "clip": "/workout-drills/clips/062.mp4",
+  "thumb": "/workout-drills/thumbs/062.jpg",
+  "width": 480,
+  "height": 776,
+  "thumb_width": 240,
+  "thumb_height": 388
+ },
+ {
+  "id": "063",
+  "name": "Agility Ring Hops into Sprint-Out",
+  "setting": "field",
+  "category": "footwork/agility",
+  "equipment": [
+   "agility rings"
+  ],
+  "equipment_raw": [
+   "agility rings / hoops"
+  ],
+  "focus": [
+   "foot speed",
+   "agility",
+   "acceleration out of footwork"
+  ],
+  "description": "Overlay text on every clip: 'Sports performance coach'. Caption: As a trainer I make it a priority to stay sh... (truncated). One short exercise from a ~52 s montage of many movements. An athlete in blue runs quick footwork through ground rings then sprints out on turf.",
+  "coaching_cues": [
+   "Quick, light feet in the rings",
+   "Eyes up",
+   "Explode out after the last ring"
+  ],
+  "duration_s": 3.3,
+  "duration_label": "0:03",
+  "credit": "Pure Performance",
+  "handle": null,
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": null,
+  "credit_url": null,
+  "credit_link_kind": null,
+  "clip": "/workout-drills/clips/063.mp4",
+  "thumb": "/workout-drills/thumbs/063.jpg",
+  "width": 480,
+  "height": 776,
+  "thumb_width": 240,
+  "thumb_height": 388
+ },
+ {
+  "id": "064",
+  "name": "Bench Acceleration Drive",
+  "setting": "gym",
+  "category": "sprint/acceleration",
+  "equipment": [
+   "bench"
+  ],
+  "equipment_raw": [
+   "incline/flat bench"
+  ],
+  "focus": [
+   "acceleration drive",
+   "hip flexors, glutes and hamstrings",
+   "forward lean"
+  ],
+  "description": "Overlay text on every clip: 'Sports performance coach'. Caption: As a trainer I make it a priority to stay sh... (truncated). One short exercise from a ~52 s montage of many movements. An athlete in a light-blue top and grey pants braces his hands on a rack/bench and drives his legs in a sprint pattern against a low bench base (two clips of the same movement joined: front view in sneakers, then side view barefoot). Bodyweight only. Low confidence on the exact exercise name.",
+  "coaching_cues": [
+   "Keep a straight line from head to heel",
+   "Drive one knee at a time",
+   "Push the hands into the bench",
+   "Stay braced through the core"
+  ],
+  "duration_s": 3.5,
+  "duration_label": "0:04",
+  "credit": "Pure Performance",
+  "handle": null,
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": null,
+  "credit_url": null,
+  "credit_link_kind": null,
+  "clip": "/workout-drills/clips/064.mp4",
+  "thumb": "/workout-drills/thumbs/064.jpg",
+  "width": 480,
+  "height": 776,
+  "thumb_width": 240,
+  "thumb_height": 388
+ },
+ {
+  "id": "065",
+  "name": "Lateral Box Jump",
+  "setting": "either",
+  "category": "plyometrics",
+  "equipment": [
+   "plyo boxes"
+  ],
+  "equipment_raw": [
+   "plyo boxes"
+  ],
+  "focus": [
+   "lateral power",
+   "landing control",
+   "hip and leg power"
+  ],
+  "description": "Overlay text on every clip: 'Sports performance coach'. Caption: As a trainer I make it a priority to stay sh... (truncated). One short exercise from a ~52 s montage of many movements. An athlete jumps sideways over/onto plyometric boxes on turf. Low confidence on the exact variation.",
+  "coaching_cues": [
+   "Load the hips",
+   "Jump and tuck the knees",
+   "Land softly with the knees bent"
+  ],
+  "duration_s": 1.8,
+  "duration_label": "0:02",
+  "credit": "Pure Performance",
+  "handle": null,
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": null,
+  "credit_url": null,
+  "credit_link_kind": null,
+  "clip": "/workout-drills/clips/065.mp4",
+  "thumb": "/workout-drills/thumbs/065.jpg",
+  "width": 480,
+  "height": 776,
+  "thumb_width": 240,
+  "thumb_height": 388
+ },
+ {
+  "id": "066",
+  "name": "Mini-Hurdle Run into Box Step-Up",
+  "setting": "either",
+  "category": "footwork/agility",
+  "equipment": [
+   "mini hurdles",
+   "plyo boxes"
+  ],
+  "equipment_raw": [
+   "mini hurdles",
+   "wooden plyo box"
+  ],
+  "focus": [
+   "foot speed",
+   "knee drive",
+   "single-leg power"
+  ],
+  "description": "Overlay text on every clip: 'Sports performance coach'. Caption: As a trainer I make it a priority to stay sh... (truncated). One short exercise from a ~52 s montage of many movements. Athlete runs through yellow mini hurdles on turf, then drives a knee and steps up onto a wooden box.",
+  "coaching_cues": [
+   "Quick feet over the hurdles",
+   "Drive the knee up onto the box",
+   "Stand tall on top"
+  ],
+  "duration_s": 2.0,
+  "duration_label": "0:02",
+  "credit": "Pure Performance",
+  "handle": null,
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": null,
+  "credit_url": null,
+  "credit_link_kind": null,
+  "clip": "/workout-drills/clips/066.mp4",
+  "thumb": "/workout-drills/thumbs/066.jpg",
+  "width": 480,
+  "height": 776,
+  "thumb_width": 240,
+  "thumb_height": 388
+ },
+ {
+  "id": "067",
+  "name": "Wall Drive (Acceleration Lean)",
+  "setting": "either",
+  "category": "sprint/acceleration",
+  "equipment": [
+   "wall"
+  ],
+  "equipment_raw": [
+   "wall"
+  ],
+  "focus": [
+   "acceleration posture",
+   "knee drive",
+   "hip flexors and glutes"
+  ],
+  "description": "Overlay text on every clip: 'Sports performance coach'. Caption: As a trainer I make it a priority to stay sh... (truncated). One short exercise from a ~52 s montage of many movements. An athlete leans into a wall at a sprint-start angle and drives one knee at a time.",
+  "coaching_cues": [
+   "Straight line from head to ankle",
+   "Press the hands into the wall",
+   "Drive the knee up fast",
+   "Hold the lean"
+  ],
+  "duration_s": 2.2,
+  "duration_label": "0:02",
+  "credit": "Pure Performance",
+  "handle": null,
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": null,
+  "credit_url": null,
+  "credit_link_kind": null,
+  "clip": "/workout-drills/clips/067.mp4",
+  "thumb": "/workout-drills/thumbs/067.jpg",
+  "width": 480,
+  "height": 776,
+  "thumb_width": 240,
+  "thumb_height": 388
+ },
+ {
+  "id": "068",
+  "name": "Banded Sled Push",
+  "setting": "gym",
+  "category": "strength",
+  "equipment": [
+   "sled",
+   "resistance band"
+  ],
+  "equipment_raw": [
+   "weighted sled (weight plates)",
+   "resistance band"
+  ],
+  "focus": [
+   "leg drive",
+   "glutes, quads and hamstrings",
+   "acceleration strength"
+  ],
+  "description": "Overlay text on every clip: 'Sports performance coach'. Caption: As a trainer I make it a priority to stay sh... (truncated). One short exercise from a ~52 s montage of many movements. An athlete pushes a plate-loaded sled with a pink resistance band attached, in a weight room with a Marucci banner. Load type: weight-plate sled plus band resistance.",
+  "coaching_cues": [
+   "Lean into the sled with a straight back",
+   "Drive the knees and push back through the floor",
+   "Take powerful strides"
+  ],
+  "duration_s": 2.2,
+  "duration_label": "0:02",
+  "credit": "Pure Performance",
+  "handle": null,
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": null,
+  "credit_url": null,
+  "credit_link_kind": null,
+  "clip": "/workout-drills/clips/068.mp4",
+  "thumb": "/workout-drills/thumbs/068.jpg",
+  "width": 480,
+  "height": 776,
+  "thumb_width": 240,
+  "thumb_height": 388
+ },
+ {
+  "id": "069",
+  "name": "Kneeling Get-Up to Hurdle Hop",
+  "setting": "either",
+  "category": "plyometrics",
+  "equipment": [
+   "mini hurdles"
+  ],
+  "equipment_raw": [
+   "mini hurdles"
+  ],
+  "focus": [
+   "explosive start from kneeling",
+   "reactive jumping"
+  ],
+  "description": "Overlay text on every clip: 'Sports performance coach'. Caption: As a trainer I make it a priority to stay sh... (truncated). One short exercise from a ~52 s montage of many movements. An athlete starts kneeling, pops up and hops over a mini hurdle. Low confidence on the exact variation.",
+  "coaching_cues": [
+   "Drive the feet under you to stand",
+   "Explode into the hop",
+   "Land softly"
+  ],
+  "duration_s": 2.5,
+  "duration_label": "0:02",
+  "credit": "Pure Performance",
+  "handle": null,
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": null,
+  "credit_url": null,
+  "credit_link_kind": null,
+  "clip": "/workout-drills/clips/069.mp4",
+  "thumb": "/workout-drills/thumbs/069.jpg",
+  "width": 480,
+  "height": 776,
+  "thumb_width": 240,
+  "thumb_height": 388
+ },
+ {
+  "id": "070",
+  "name": "Box Jump (tall black box)",
+  "setting": "either",
+  "category": "plyometrics",
+  "equipment": [
+   "plyo boxes"
+  ],
+  "equipment_raw": [
+   "plyo box (black)"
+  ],
+  "focus": [
+   "explosive leg power",
+   "landing control"
+  ],
+  "description": "Overlay text on every clip: 'Sports performance coach'. Caption: As a trainer I make it a priority to stay sh... (truncated). One short exercise from a ~52 s montage of many movements. An athlete jumps onto a tall black plyo box and lands in a stable stance.",
+  "coaching_cues": [
+   "Swing the arms",
+   "Land softly on the box",
+   "Stand tall to finish"
+  ],
+  "duration_s": 2.0,
+  "duration_label": "0:02",
+  "credit": "Pure Performance",
+  "handle": null,
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": null,
+  "credit_url": null,
+  "credit_link_kind": null,
+  "clip": "/workout-drills/clips/070.mp4",
+  "thumb": "/workout-drills/thumbs/070.jpg",
+  "width": 480,
+  "height": 776,
+  "thumb_width": 240,
+  "thumb_height": 388
+ },
+ {
+  "id": "071",
+  "name": "Push-Up Between Boxes",
+  "setting": "either",
+  "category": "strength",
+  "equipment": [
+   "plyo boxes"
+  ],
+  "equipment_raw": [
+   "wooden plyo boxes"
+  ],
+  "focus": [
+   "chest",
+   "shoulders",
+   "triceps",
+   "core"
+  ],
+  "description": "Overlay text on every clip: 'Sports performance coach'. Caption: As a trainer I make it a priority to stay sh... (truncated). One short exercise from a ~52 s montage of many movements. An athlete in blue performs a push-up between two wooden boxes (hands elevated). Low confidence on the exact variation.",
+  "coaching_cues": [
+   "Keep the body in a straight line",
+   "Lower with control",
+   "Press up fast"
+  ],
+  "duration_s": 2.2,
+  "duration_label": "0:02",
+  "credit": "Pure Performance",
+  "handle": null,
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": null,
+  "credit_url": null,
+  "credit_link_kind": null,
+  "clip": "/workout-drills/clips/071.mp4",
+  "thumb": "/workout-drills/thumbs/071.jpg",
+  "width": 480,
+  "height": 776,
+  "thumb_width": 240,
+  "thumb_height": 388
+ },
+ {
+  "id": "072",
+  "name": "Kneeling Jump onto Plate Stack",
+  "setting": "either",
+  "category": "plyometrics",
+  "equipment": [
+   "weight plates",
+   "plyo boxes"
+  ],
+  "equipment_raw": [
+   "weight plates stack",
+   "box"
+  ],
+  "focus": [
+   "explosive hip extension",
+   "jumping power"
+  ],
+  "description": "Overlay text on every clip: 'Sports performance coach'. Caption: As a trainer I make it a priority to stay sh... (truncated). One short exercise from a ~52 s montage of many movements. An athlete starts kneeling, explodes up and jumps onto/over a stack of weight plates. Low confidence on the exact variation.",
+  "coaching_cues": [
+   "Drive the hips and arms up",
+   "Land softly",
+   "Reset between reps"
+  ],
+  "duration_s": 1.7,
+  "duration_label": "0:02",
+  "credit": "Pure Performance",
+  "handle": null,
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": null,
+  "credit_url": null,
+  "credit_link_kind": null,
+  "clip": "/workout-drills/clips/072.mp4",
+  "thumb": "/workout-drills/thumbs/072.jpg",
+  "width": 480,
+  "height": 776,
+  "thumb_width": 240,
+  "thumb_height": 388
+ },
+ {
+  "id": "073",
+  "name": "Tuck Jump Over Box",
+  "setting": "either",
+  "category": "plyometrics",
+  "equipment": [
+   "plyo boxes"
+  ],
+  "equipment_raw": [
+   "plyo box / weight plates"
+  ],
+  "focus": [
+   "vertical power",
+   "knee drive",
+   "landing control"
+  ],
+  "description": "Overlay text on every clip: 'Sports performance coach'. Caption: As a trainer I make it a priority to stay sh... (truncated). One short exercise from a ~52 s montage of many movements. An athlete jumps over a wooden box/plate stack with knees tucked and lands softly. Low confidence on the exact variation.",
+  "coaching_cues": [
+   "Swing the arms",
+   "Pull the knees to the chest",
+   "Land with soft knees"
+  ],
+  "duration_s": 1.7,
+  "duration_label": "0:02",
+  "credit": "Pure Performance",
+  "handle": null,
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": null,
+  "credit_url": null,
+  "credit_link_kind": null,
+  "clip": "/workout-drills/clips/073.mp4",
+  "thumb": "/workout-drills/thumbs/073.jpg",
+  "width": 480,
+  "height": 776,
+  "thumb_width": 240,
+  "thumb_height": 388
+ },
+ {
+  "id": "074",
+  "name": "Kneeling Medicine Ball Overhead Throw",
+  "setting": "gym",
+  "category": "plyometrics",
+  "equipment": [
+   "medicine ball"
+  ],
+  "equipment_raw": [
+   "medicine ball"
+  ],
+  "focus": [
+   "explosive hip extension",
+   "shoulders and triceps",
+   "core power"
+  ],
+  "description": "Overlay text on every clip: 'Sports performance coach'. Caption: As a trainer I make it a priority to stay sh... (truncated). One short exercise from a ~52 s montage of many movements. An athlete kneels with a medicine ball, rises and throws it overhead and forward. Load type: medicine ball.",
+  "coaching_cues": [
+   "Drive the hips forward",
+   "Extend through the arms and release",
+   "Follow the throw"
+  ],
+  "duration_s": 2.1,
+  "duration_label": "0:02",
+  "credit": "Pure Performance",
+  "handle": null,
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": null,
+  "credit_url": null,
+  "credit_link_kind": null,
+  "clip": "/workout-drills/clips/074.mp4",
+  "thumb": "/workout-drills/thumbs/074.jpg",
+  "width": 480,
+  "height": 776,
+  "thumb_width": 240,
+  "thumb_height": 388
+ },
+ {
+  "id": "075",
+  "name": "Loaded Split-Stance Drive",
+  "setting": "gym",
+  "category": "strength",
+  "equipment": [
+   "barbell / landmine",
+   "weight plates"
+  ],
+  "equipment_raw": [
+   "barbell (landmine/barbell on a shoulder)",
+   "weight plates"
+  ],
+  "focus": [
+   "quads and glutes",
+   "single-leg stability",
+   "core"
+  ],
+  "description": "Overlay text on every clip: 'Sports performance coach'. Caption: As a trainer I make it a priority to stay sh... (truncated). One short exercise from a ~52 s montage of many movements. An athlete in black drives through a split stance holding a loaded barbell/landmine against the shoulder. Load type: barbell with plates. Low confidence on the exact exercise.",
+  "coaching_cues": [
+   "Keep the torso upright",
+   "Drive through the front foot",
+   "Control the descent"
+  ],
+  "duration_s": 1.7,
+  "duration_label": "0:02",
+  "credit": "Pure Performance",
+  "handle": null,
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": null,
+  "credit_url": null,
+  "credit_link_kind": null,
+  "clip": "/workout-drills/clips/075.mp4",
+  "thumb": "/workout-drills/thumbs/075.jpg",
+  "width": 480,
+  "height": 776,
+  "thumb_width": 240,
+  "thumb_height": 388
+ },
+ {
+  "id": "076",
+  "name": "Hanging Knee Raise",
+  "setting": "either",
+  "category": "strength",
+  "equipment": [
+   "pull-up rack"
+  ],
+  "equipment_raw": [
+   "pull-up rack"
+  ],
+  "focus": [
+   "abs and hip flexors",
+   "grip",
+   "shoulder stability"
+  ],
+  "description": "Overlay text on every clip: 'Sports performance coach'. Caption: As a trainer I make it a priority to stay sh... (truncated). One short exercise from a ~52 s montage of many movements. An athlete hangs from a rack and raises the knees. Bodyweight. Low confidence on the exact variation.",
+  "coaching_cues": [
+   "Pull the knees toward the chest",
+   "Avoid swinging",
+   "Lower with control"
+  ],
+  "duration_s": 1.7,
+  "duration_label": "0:02",
+  "credit": "Pure Performance",
+  "handle": null,
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": null,
+  "credit_url": null,
+  "credit_link_kind": null,
+  "clip": "/workout-drills/clips/076.mp4",
+  "thumb": "/workout-drills/thumbs/076.jpg",
+  "width": 480,
+  "height": 776,
+  "thumb_width": 240,
+  "thumb_height": 388
+ },
+ {
+  "id": "077",
+  "name": "Banded Hanging Knee Raise",
+  "setting": "either",
+  "category": "strength",
+  "equipment": [
+   "pull-up rack",
+   "resistance band"
+  ],
+  "equipment_raw": [
+   "pull-up rack",
+   "resistance band"
+  ],
+  "focus": [
+   "abs and hip flexors",
+   "grip",
+   "shoulder stability"
+  ],
+  "description": "Overlay text on every clip: 'Sports performance coach'. Caption: As a trainer I make it a priority to stay sh... (truncated). One short exercise from a ~52 s montage of many movements. An athlete hangs from a rack with a green band attached and performs knee raises/leg lifts. Low confidence on the exact variation.",
+  "coaching_cues": [
+   "Pull the knees up",
+   "Control the band tension",
+   "Lower slowly"
+  ],
+  "duration_s": 2.0,
+  "duration_label": "0:02",
+  "credit": "Pure Performance",
+  "handle": null,
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": null,
+  "credit_url": null,
+  "credit_link_kind": null,
+  "clip": "/workout-drills/clips/077.mp4",
+  "thumb": "/workout-drills/thumbs/077.jpg",
+  "width": 480,
+  "height": 776,
+  "thumb_width": 240,
+  "thumb_height": 388
+ },
+ {
+  "id": "078",
+  "name": "Low Box Step-Up Hops",
+  "setting": "either",
+  "category": "plyometrics",
+  "equipment": [
+   "plyo boxes"
+  ],
+  "equipment_raw": [
+   "low plyo box (red)"
+  ],
+  "focus": [
+   "single-leg power",
+   "foot speed",
+   "knee drive"
+  ],
+  "description": "Overlay text on every clip: 'Sports performance coach'. Caption: As a trainer I make it a priority to stay sh... (truncated). One short exercise from a ~52 s montage of many movements. An athlete in a red shirt hops up and off a low red box in a gym. Low confidence on the exact variation.",
+  "coaching_cues": [
+   "Hop up with the knee drive",
+   "Land on the ball of the foot",
+   "Stay light on the feet"
+  ],
+  "duration_s": 2.8,
+  "duration_label": "0:03",
+  "credit": "Pure Performance",
+  "handle": null,
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": null,
+  "credit_url": null,
+  "credit_link_kind": null,
+  "clip": "/workout-drills/clips/078.mp4",
+  "thumb": "/workout-drills/thumbs/078.jpg",
+  "width": 480,
+  "height": 776,
+  "thumb_width": 240,
+  "thumb_height": 388
+ },
+ {
+  "id": "079",
+  "name": "Mini-Hurdle Hops",
+  "setting": "field",
+  "category": "plyometrics",
+  "equipment": [
+   "mini hurdles"
+  ],
+  "equipment_raw": [
+   "mini hurdles"
+  ],
+  "focus": [
+   "foot speed",
+   "reactive jumping"
+  ],
+  "description": "Overlay text on every clip: 'Sports performance coach'. Caption: As a trainer I make it a priority to stay sh... (truncated). One short exercise from a ~52 s montage of many movements. An athlete hops over yellow mini hurdles on turf. Short end clip (~1.7 s).",
+  "coaching_cues": [
+   "Quick ground contacts",
+   "Stay tall",
+   "Land and re-hop"
+  ],
+  "duration_s": 1.7,
+  "duration_label": "0:02",
+  "credit": "Pure Performance",
+  "handle": null,
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": null,
+  "credit_url": null,
+  "credit_link_kind": null,
+  "clip": "/workout-drills/clips/079.mp4",
+  "thumb": "/workout-drills/thumbs/079.jpg",
+  "width": 480,
+  "height": 776,
+  "thumb_width": 240,
+  "thumb_height": 388
+ },
+ {
+  "id": "080",
+  "name": "Explosive Agility Course (Hurdles to Cone Cut)",
+  "setting": "field",
+  "category": "footwork/agility",
+  "equipment": [
+   "mini hurdles",
+   "agility sticks",
+   "cones"
+  ],
+  "equipment_raw": [
+   "mini hurdles",
+   "agility sticks",
+   "cones"
+  ],
+  "focus": [
+   "explosive footwork",
+   "hurdle hops",
+   "cutting at cones",
+   "multi-station agility"
+  ],
+  "description": "On-screen title: EXPLOSIVE AGILITY. A course on a grass field: the athlete works through rows of yellow mini hurdles, then through ground sticks and cones, planting and cutting. Seen in the Saved view.",
+  "coaching_cues": [
+   "Quick ground contacts over the hurdles",
+   "Stay low into the cut",
+   "Push off the outside leg",
+   "Accelerate out of each station"
+  ],
+  "duration_s": 10.4,
+  "duration_label": "0:10",
+  "credit": "@bigmazfitnessandperformance",
+  "handle": "@bigmazfitnessandperformance",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/bigmazfitnessandperformance/",
+  "credit_url": "https://www.instagram.com/bigmazfitnessandperformance/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/080.mp4",
+  "thumb": "/workout-drills/thumbs/080.jpg",
+  "width": 480,
+  "height": 736,
+  "thumb_width": 240,
+  "thumb_height": 368
+ },
+ {
+  "id": "081",
+  "name": "Whip Route",
+  "setting": "field",
+  "category": "route running",
+  "equipment": [
+   "cones"
+  ],
+  "equipment_raw": [
+   "2 cones"
+  ],
+  "focus": [
+   "whip route (stem, plant and whip back)",
+   "change of direction",
+   "sink and plant at the break"
+  ],
+  "description": "Caption: Whip Route Series. A receiver runs a stem to an orange/blue cone pair, plants, and whips back toward the sideline on a grass field; several reps and angles.",
+  "coaching_cues": [
+   "Sell the stem at full speed",
+   "Sink the hips on the plant",
+   "Whip back and open to the ball",
+   "Keep the pads over the knees through the turn"
+  ],
+  "duration_s": 12.5,
+  "duration_label": "0:12",
+  "credit": "@jaypeeezyy",
+  "handle": "@jaypeeezyy",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/jaypeeezyy/",
+  "credit_url": "https://www.instagram.com/jaypeeezyy/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/081.mp4",
+  "thumb": "/workout-drills/thumbs/081.jpg",
+  "width": 480,
+  "height": 736,
+  "thumb_width": 240,
+  "thumb_height": 368
+ },
+ {
+  "id": "082",
+  "name": "Nickel Curl-Flat Zone Drop",
+  "setting": "field",
+  "category": "defensive back",
+  "equipment": [
+   "football",
+   "cones"
+  ],
+  "equipment_raw": [
+   "football",
+   "cones"
+  ],
+  "focus": [
+   "zone drop",
+   "reading the quarterback",
+   "shuffling over the flat route",
+   "getting into the curl window"
+  ],
+  "description": "On-screen title: WORKING NICKEL CURL FLAT ZONE DROP, with caption steps: reading quarterback intentions and getting in the passing lane; shuffle over the flat route by 2 with vision on the QB; QB intentions: rally to the flat when the ball is thrown; by shuffling over the flat with vision on the QB you are able to get into the curl window. Caption: Being elite at DB is so much more than basic... (truncated).",
+  "coaching_cues": [
+   "Read the quarterback's intentions",
+   "Shuffle over the flat route with eyes on the QB",
+   "Rally to the flat when the ball is thrown",
+   "Get into the curl window"
+  ],
+  "duration_s": 15.1,
+  "duration_label": "0:15",
+  "credit": "@justmakeplaysathletics",
+  "handle": "@justmakeplaysathletics",
+  "source_platform": "instagram (captured from a phone screen recording; original post link not recorded)",
+  "source_url": null,
+  "creator_profile_url": "https://www.instagram.com/justmakeplaysathletics/",
+  "credit_url": "https://www.instagram.com/justmakeplaysathletics/",
+  "credit_link_kind": "profile",
+  "clip": "/workout-drills/clips/082.mp4",
+  "thumb": "/workout-drills/thumbs/082.jpg",
+  "width": 480,
+  "height": 736,
+  "thumb_width": 240,
+  "thumb_height": 368
+ },
+ {
+  "id": "083",
+  "name": "Cone Change of Direction & Acceleration",
+  "setting": "field",
+  "category": "footwork/agility",
+  "equipment": [
+   "cones"
+  ],
+  "equipment_raw": [
+   "cones (tall orange cones and flat disc cones)"
+  ],
+  "focus": [
+   "change of direction",
+   "cone cuts",
+   "deceleration and re-acceleration",
+   "acceleration out of the cut"
+  ],
+  "description": "No on-screen drill label. Caption: We been in that lab @ainitdos_ boy you getting there. A highlight-style montage of one youth athlete on a grass field doing cone agility work: he starts from an athletic stance, runs at orange cones (tall cones and flat disc cones), plants and cuts/rounds them, and accelerates away, shown from many camera angles in daylight and then at dusk/night. Scene detection found only hard cuts between camera angles of the same cone cutting and sprinting work, with no title cards, labels or wipes marking separate drills, so the reel is kept as one clip. Low confidence on the exact drill name and pattern (the cone layout and path are not shown clearly enough to name a specific drill such as a 5-10-5 or L-drill).",
+  "coaching_cues": [
+   "Start in a low athletic stance with the chest over the toes",
+   "Sink the hips and lower the center of gravity as you approach the cone",
+   "Plant on the outside foot and push off it to change direction",
+   "Keep the eyes up and the chest forward through the cut",
+   "Accelerate hard out of each cut and sprint through the finish"
+  ],
+  "duration_s": 39.9,
+  "duration_label": "0:40",
+  "credit": "L A C E",
+  "handle": "@legitgrindworldwide",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/reel/DgtdKwvAjit/",
+  "creator_profile_url": "https://www.instagram.com/legitgrindworldwide/",
+  "credit_url": "https://www.instagram.com/reel/DgtdKwvAjit/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/083.mp4",
+  "thumb": "/workout-drills/thumbs/083.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ }
+]

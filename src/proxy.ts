@@ -17,8 +17,16 @@ import { SESSION_COOKIE, sessionTokenValid } from "@/lib/auth";
 /** Assets the login page itself needs before a session exists. */
 function isPublicPath(pathname: string): boolean {
   if (pathname === "/login" || pathname === "/logout") return true;
-  // Public Texas 7v7/flag listings — page + RSC payload (`?_rsc=`). Nothing else.
+  // Public Texas 7v7/flag listings — page + RSC payload (`?_rsc=`).
   if (pathname === "/tournaments" || pathname === "/tournaments/") return true;
+  // Unlisted workout-drill library — page + RSC payload, plus static clips/thumbs.
+  if (pathname === "/workout-drills" || pathname === "/workout-drills/") return true;
+  if (
+    pathname.startsWith("/workout-drills/clips/") ||
+    pathname.startsWith("/workout-drills/thumbs/")
+  ) {
+    return true;
+  }
   // Build output and optimized images — needed to render /login at all.
   if (pathname.startsWith("/_next/static") || pathname.startsWith("/_next/image")) return true;
   if (pathname === "/favicon.ico") return true;
