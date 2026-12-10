@@ -3846,5 +3846,538 @@
   "height": 854,
   "thumb_width": 240,
   "thumb_height": 426
+ },
+ {
+  "id": "098",
+  "name": "Band-Resisted Quick Steps over Mini Hurdles",
+  "setting": "gym",
+  "category": "footwork/agility",
+  "equipment": [
+   "resistance band",
+   "mini hurdles"
+  ],
+  "equipment_raw": [
+   "resistance band (blue, around the waist, anchored behind)",
+   "mini hurdles (neon green)"
+  ],
+  "focus": [
+   "quick feet",
+   "foot speed",
+   "rhythm over hurdles",
+   "band resistance"
+  ],
+  "description": "No on-screen drill labels; the caption is only emojis (\"…🦍…\"). On an outdoor turf field a shirtless athlete works against a blue resistance band looped around his waist and anchored behind him (off to the right of the frame), with neon-green mini hurdles on the turf. The reel is six separate drills separated by hard cuts (no blurred wipes) and has no intro or outro card. The athlete leans forward and takes quick, short alternating steps in place over a mini hurdle, driving the knees and staying on the balls of the feet while the band pulls him backward.",
+  "coaching_cues": [
+   "Stay on the balls of your feet and keep the steps quick and short",
+   "Drive the knees up over the hurdle without hitting it",
+   "Keep a slight forward lean and brace against the band",
+   "Pump the arms in rhythm with the feet"
+  ],
+  "duration_s": 2.1,
+  "duration_label": "0:02",
+  "credit": "Carlos Denilson Milanes Navarro",
+  "handle": "@denilson_mn17",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/reel/DgH573ghRpm/",
+  "creator_profile_url": "https://www.instagram.com/denilson_mn17/",
+  "credit_url": "https://www.instagram.com/reel/DgH573ghRpm/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/098.mp4",
+  "thumb": "/workout-drills/thumbs/098.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "099",
+  "name": "Band-Resisted Alternating Lunge Bounds over Mini Hurdle",
+  "setting": "gym",
+  "category": "plyometrics",
+  "equipment": [
+   "resistance band",
+   "mini hurdles"
+  ],
+  "equipment_raw": [
+   "resistance band (blue, around the waist, anchored behind)",
+   "mini hurdles (neon green)"
+  ],
+  "focus": [
+   "split-stance power",
+   "alternating lunges",
+   "hip flexor drive",
+   "band resistance"
+  ],
+  "description": "No on-screen drill labels; the caption is only emojis (\"…🦍…\"). On an outdoor turf field a shirtless athlete works against a blue resistance band looped around his waist and anchored behind him (off to the right of the frame), with neon-green mini hurdles on the turf. The reel is six separate drills separated by hard cuts (no blurred wipes) and has no intro or outro card. The athlete bounds into alternating split-stance lunges over a mini hurdle, dropping the back knee low toward the turf and switching legs on each bound while working against the band.",
+  "coaching_cues": [
+   "Land in a split stance with the front knee over the foot",
+   "Drop the back knee toward the turf under control",
+   "Switch legs explosively on each bound",
+   "Keep the torso tall and fight the pull of the band"
+  ],
+  "duration_s": 3.667,
+  "duration_label": "0:04",
+  "credit": "Carlos Denilson Milanes Navarro",
+  "handle": "@denilson_mn17",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/reel/DgH573ghRpm/",
+  "creator_profile_url": "https://www.instagram.com/denilson_mn17/",
+  "credit_url": "https://www.instagram.com/reel/DgH573ghRpm/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/099.mp4",
+  "thumb": "/workout-drills/thumbs/099.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "100",
+  "name": "Band-Resisted Alternating Single-Leg Hops over Mini Hurdle",
+  "setting": "gym",
+  "category": "plyometrics",
+  "equipment": [
+   "resistance band",
+   "mini hurdles"
+  ],
+  "equipment_raw": [
+   "resistance band (blue, around the waist, anchored behind)",
+   "mini hurdles (neon green)"
+  ],
+  "focus": [
+   "single-leg explosiveness",
+   "alternating hops",
+   "ankle stiffness",
+   "band resistance"
+  ],
+  "description": "No on-screen drill labels; the caption is only emojis (\"…🦍…\"). On an outdoor turf field a shirtless athlete works against a blue resistance band looped around his waist and anchored behind him (off to the right of the frame), with neon-green mini hurdles on the turf. The reel is six separate drills separated by hard cuts (no blurred wipes) and has no intro or outro card. The athlete hops over a mini hurdle on one leg, switching legs from hop to hop, with the free leg tucked up behind; the band pulls backward from the waist.",
+  "coaching_cues": [
+   "Hop on the ball of the foot and keep the ankle stiff",
+   "Tuck the free leg up behind you",
+   "Alternate legs each hop and land balanced",
+   "Minimize ground contact time"
+  ],
+  "duration_s": 3.2,
+  "duration_label": "0:03",
+  "credit": "Carlos Denilson Milanes Navarro",
+  "handle": "@denilson_mn17",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/reel/DgH573ghRpm/",
+  "creator_profile_url": "https://www.instagram.com/denilson_mn17/",
+  "credit_url": "https://www.instagram.com/reel/DgH573ghRpm/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/100.mp4",
+  "thumb": "/workout-drills/thumbs/100.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "101",
+  "name": "Band-Resisted Single-Leg Pogos over Mini Hurdle",
+  "setting": "gym",
+  "category": "plyometrics",
+  "equipment": [
+   "resistance band",
+   "mini hurdles"
+  ],
+  "equipment_raw": [
+   "resistance band (blue, around the waist, anchored behind)",
+   "mini hurdles (neon green)"
+  ],
+  "focus": [
+   "single-leg pogo",
+   "ankle stiffness",
+   "elastic power",
+   "band resistance"
+  ],
+  "description": "No on-screen drill labels; the caption is only emojis (\"…🦍…\"). On an outdoor turf field a shirtless athlete works against a blue resistance band looped around his waist and anchored behind him (off to the right of the frame), with neon-green mini hurdles on the turf. The reel is six separate drills separated by hard cuts (no blurred wipes) and has no intro or outro card. The athlete does quick, low pogo hops on one leg over a mini hurdle, staying tall with the free leg bent behind and the band pulling backward from the waist.",
+  "coaching_cues": [
+   "Stay tall and bounce off the ball of the foot",
+   "Keep the hops low and quick",
+   "Keep the free leg bent behind you",
+   "Keep hips level and the knee tracking straight"
+  ],
+  "duration_s": 3.0,
+  "duration_label": "0:03",
+  "credit": "Carlos Denilson Milanes Navarro",
+  "handle": "@denilson_mn17",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/reel/DgH573ghRpm/",
+  "creator_profile_url": "https://www.instagram.com/denilson_mn17/",
+  "credit_url": "https://www.instagram.com/reel/DgH573ghRpm/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/101.mp4",
+  "thumb": "/workout-drills/thumbs/101.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "102",
+  "name": "Band-Resisted Alternating Lunge Steps over Two Mini Hurdles",
+  "setting": "gym",
+  "category": "footwork/agility",
+  "equipment": [
+   "resistance band",
+   "mini hurdles"
+  ],
+  "equipment_raw": [
+   "resistance band (blue, around the waist, anchored behind)",
+   "mini hurdles (neon green, two set side by side)"
+  ],
+  "focus": [
+   "alternating lunge steps",
+   "hip stability",
+   "coordination over hurdles",
+   "band resistance"
+  ],
+  "description": "No on-screen drill labels; the caption is only emojis (\"…🦍…\"). On an outdoor turf field a shirtless athlete works against a blue resistance band looped around his waist and anchored behind him (off to the right of the frame), with neon-green mini hurdles on the turf. The reel is six separate drills separated by hard cuts (no blurred wipes) and has no intro or outro card. With two mini hurdles set side by side, the athlete steps into alternating split-stance lunges over the hurdles, driving one leg forward over a hurdle and switching legs while the band pulls backward.",
+  "coaching_cues": [
+   "Step over the hurdle into a long split stance",
+   "Keep the front knee tracking over the foot",
+   "Alternate legs and keep the hips square",
+   "Stay balanced against the band"
+  ],
+  "duration_s": 2.5,
+  "duration_label": "0:02",
+  "credit": "Carlos Denilson Milanes Navarro",
+  "handle": "@denilson_mn17",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/reel/DgH573ghRpm/",
+  "creator_profile_url": "https://www.instagram.com/denilson_mn17/",
+  "credit_url": "https://www.instagram.com/reel/DgH573ghRpm/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/102.mp4",
+  "thumb": "/workout-drills/thumbs/102.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "103",
+  "name": "Band-Resisted Two-Foot Hops over Mini Hurdles",
+  "setting": "gym",
+  "category": "plyometrics",
+  "equipment": [
+   "resistance band",
+   "mini hurdles"
+  ],
+  "equipment_raw": [
+   "resistance band (blue, around the waist, anchored behind)",
+   "mini hurdles (neon green, two set side by side)"
+  ],
+  "focus": [
+   "two-foot hops",
+   "elastic power",
+   "forward/backward hops",
+   "band resistance"
+  ],
+  "description": "No on-screen drill labels; the caption is only emojis (\"…🦍…\"). On an outdoor turf field a shirtless athlete works against a blue resistance band looped around his waist and anchored behind him (off to the right of the frame), with neon-green mini hurdles on the turf. The reel is six separate drills separated by hard cuts (no blurred wipes) and has no intro or outro card. With two mini hurdles set side by side, the athlete hops forward and backward over the hurdles with both feet together, keeping the feet quick and the knees soft while the band pulls backward.",
+  "coaching_cues": [
+   "Jump with both feet together",
+   "Stay on the balls of your feet with soft knees",
+   "Keep the hops quick and rhythmic",
+   "Keep the chest up against the band"
+  ],
+  "duration_s": 3.133,
+  "duration_label": "0:03",
+  "credit": "Carlos Denilson Milanes Navarro",
+  "handle": "@denilson_mn17",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/reel/DgH573ghRpm/",
+  "creator_profile_url": "https://www.instagram.com/denilson_mn17/",
+  "credit_url": "https://www.instagram.com/reel/DgH573ghRpm/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/103.mp4",
+  "thumb": "/workout-drills/thumbs/103.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "104",
+  "name": "High-Knee Skips",
+  "setting": "either",
+  "category": "sprint/acceleration",
+  "equipment": [
+   "none"
+  ],
+  "equipment_raw": [],
+  "focus": [
+   "high knees",
+   "skipping rhythm",
+   "knee drive",
+   "coordination"
+  ],
+  "description": "No on-screen drill labels; caption: \"Details / Exercises from @teamascension_ifbb_pro / #thankyouJesus\". Filmed in an indoor garage gym. The reel is seven separate drills separated by hard cuts (no blurred wipes) and has no intro or outro card. Seen from the side on black gym mats, an athlete in a white tank top does high-knee skips in place, driving the knees up and alternating legs with a skipping rhythm.",
+  "coaching_cues": [
+   "Drive the knee up to hip height",
+   "Stay tall with the chest up",
+   "Stay on the balls of your feet",
+   "Pump the arms opposite the legs"
+  ],
+  "duration_s": 1.833,
+  "duration_label": "0:02",
+  "credit": "Sean Trinder",
+  "handle": "@3.routes",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/reel/DgTG2KlKvbi/",
+  "creator_profile_url": "https://www.instagram.com/3.routes/",
+  "credit_url": "https://www.instagram.com/reel/DgTG2KlKvbi/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/104.mp4",
+  "thumb": "/workout-drills/thumbs/104.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "105",
+  "name": "Band-Resisted Single-Leg Knee-Drive Hops over Mini Hurdle",
+  "setting": "gym",
+  "category": "plyometrics",
+  "equipment": [
+   "resistance band",
+   "mini hurdles"
+  ],
+  "equipment_raw": [
+   "resistance bands (red, two crossed in front, anchored to floor plates)",
+   "mini hurdle (orange)"
+  ],
+  "focus": [
+   "single-leg knee drive",
+   "hip flexor power",
+   "alternating hops",
+   "band resistance"
+  ],
+  "description": "No on-screen drill labels; caption: \"Details / Exercises from @teamascension_ifbb_pro / #thankyouJesus\". Filmed in an indoor garage gym. The reel is seven separate drills separated by hard cuts (no blurred wipes) and has no intro or outro card. Facing the camera, an athlete in a white tank top works against two red resistance bands that cross in front of the body and are anchored to weight plates on the floor, with an orange mini hurdle in front. She hops on one leg while driving the opposite knee up over the hurdle, alternating legs.",
+  "coaching_cues": [
+   "Drive the knee up and over the hurdle",
+   "Stay tall and balanced on the stance leg",
+   "Keep the ankle stiff on landing",
+   "Alternate legs and keep the rhythm"
+  ],
+  "duration_s": 2.2,
+  "duration_label": "0:02",
+  "credit": "Sean Trinder",
+  "handle": "@3.routes",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/reel/DgTG2KlKvbi/",
+  "creator_profile_url": "https://www.instagram.com/3.routes/",
+  "credit_url": "https://www.instagram.com/reel/DgTG2KlKvbi/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/105.mp4",
+  "thumb": "/workout-drills/thumbs/105.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "106",
+  "name": "Band-Resisted Mini-Hurdle Hops (Side View)",
+  "setting": "gym",
+  "category": "plyometrics",
+  "equipment": [
+   "resistance band",
+   "mini hurdles"
+  ],
+  "equipment_raw": [
+   "resistance bands (red, two crossed, anchored to floor plates)",
+   "mini hurdles (orange)"
+  ],
+  "focus": [
+   "hurdle hops",
+   "knee drive",
+   "elastic power",
+   "band resistance"
+  ],
+  "description": "No on-screen drill labels; caption: \"Details / Exercises from @teamascension_ifbb_pro / #thankyouJesus\". Filmed in an indoor garage gym. The reel is seven separate drills separated by hard cuts (no blurred wipes) and has no intro or outro card. Seen from the side, an athlete in a white tank top works against two red resistance bands crossed in front of the body and anchored to floor plates, hopping and stepping over orange mini hurdles with quick knee drives.",
+  "coaching_cues": [
+   "Drive the knees up over each hurdle",
+   "Stay quick off the ground",
+   "Keep the torso tall against the bands",
+   "Use the arms for rhythm"
+  ],
+  "duration_s": 2.367,
+  "duration_label": "0:02",
+  "credit": "Sean Trinder",
+  "handle": "@3.routes",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/reel/DgTG2KlKvbi/",
+  "creator_profile_url": "https://www.instagram.com/3.routes/",
+  "credit_url": "https://www.instagram.com/reel/DgTG2KlKvbi/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/106.mp4",
+  "thumb": "/workout-drills/thumbs/106.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "107",
+  "name": "Band-Resisted Alternating Knee Drives at Plyo Box",
+  "setting": "gym",
+  "category": "plyometrics",
+  "equipment": [
+   "resistance band",
+   "plyo boxes",
+   "mini hurdles"
+  ],
+  "equipment_raw": [
+   "resistance bands (red, two crossed in front, anchored to floor plates)",
+   "plyo box (black)",
+   "mini hurdles (orange)"
+  ],
+  "focus": [
+   "alternating knee drive",
+   "hip flexor power",
+   "balance",
+   "band resistance"
+  ],
+  "description": "No on-screen drill labels; caption: \"Details / Exercises from @teamascension_ifbb_pro / #thankyouJesus\". Filmed in an indoor garage gym. The reel is seven separate drills separated by hard cuts (no blurred wipes) and has no intro or outro card. Facing the camera, an athlete in a white tank top stands in front of a black plyo box with orange mini hurdles in front of it, working against two red resistance bands crossed in front of the body and anchored to floor plates. She alternates driving each knee up while balancing on the other leg; in some frames a hand points toward her legs.",
+  "coaching_cues": [
+   "Drive the knee up toward hip height",
+   "Stay balanced on the stance leg",
+   "Keep the hips level",
+   "Alternate legs smoothly"
+  ],
+  "duration_s": 2.867,
+  "duration_label": "0:03",
+  "credit": "Sean Trinder",
+  "handle": "@3.routes",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/reel/DgTG2KlKvbi/",
+  "creator_profile_url": "https://www.instagram.com/3.routes/",
+  "credit_url": "https://www.instagram.com/reel/DgTG2KlKvbi/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/107.mp4",
+  "thumb": "/workout-drills/thumbs/107.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "108",
+  "name": "Single-Leg Mini-Hurdle Hops",
+  "setting": "either",
+  "category": "plyometrics",
+  "equipment": [
+   "mini hurdles"
+  ],
+  "equipment_raw": [
+   "mini hurdles (yellow)"
+  ],
+  "focus": [
+   "single-leg explosiveness",
+   "lateral/diagonal hops",
+   "ankle stiffness",
+   "balance"
+  ],
+  "description": "No on-screen drill labels; caption: \"Details / Exercises from @teamascension_ifbb_pro / #thankyouJesus\". Filmed in an indoor garage gym. The reel is seven separate drills separated by hard cuts (no blurred wipes) and has no intro or outro card. A shirtless athlete hops on one leg over yellow mini hurdles set on black mats, moving laterally/diagonally across the hurdles and landing balanced on the same leg.",
+  "coaching_cues": [
+   "Hop off the ball of the foot",
+   "Keep the ankle stiff and land softly",
+   "Stick each landing balanced",
+   "Keep the knee tracking over the toes"
+  ],
+  "duration_s": 2.233,
+  "duration_label": "0:02",
+  "credit": "Sean Trinder",
+  "handle": "@3.routes",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/reel/DgTG2KlKvbi/",
+  "creator_profile_url": "https://www.instagram.com/3.routes/",
+  "credit_url": "https://www.instagram.com/reel/DgTG2KlKvbi/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/108.mp4",
+  "thumb": "/workout-drills/thumbs/108.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "109",
+  "name": "Single-Leg Balance Knee Drives",
+  "setting": "either",
+  "category": "stance/body control",
+  "equipment": [
+   "none"
+  ],
+  "equipment_raw": [],
+  "focus": [
+   "single-leg balance",
+   "knee drive",
+   "hip stability"
+  ],
+  "description": "No on-screen drill labels; caption: \"Details / Exercises from @teamascension_ifbb_pro / #thankyouJesus\". Filmed in an indoor garage gym. The reel is seven separate drills separated by hard cuts (no blurred wipes) and has no intro or outro card. A shirtless athlete stands on one leg on a black mat facing the camera and drives the opposite knee up, holding balance on the stance leg and alternating.",
+  "coaching_cues": [
+   "Stand tall on the stance leg",
+   "Drive the opposite knee up under control",
+   "Keep the hips level",
+   "Keep the eyes forward"
+  ],
+  "duration_s": 1.067,
+  "duration_label": "0:01",
+  "credit": "Sean Trinder",
+  "handle": "@3.routes",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/reel/DgTG2KlKvbi/",
+  "creator_profile_url": "https://www.instagram.com/3.routes/",
+  "credit_url": "https://www.instagram.com/reel/DgTG2KlKvbi/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/109.mp4",
+  "thumb": "/workout-drills/thumbs/109.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "110",
+  "name": "Lateral Single-Leg Bounds",
+  "setting": "either",
+  "category": "plyometrics",
+  "equipment": [
+   "none"
+  ],
+  "equipment_raw": [],
+  "focus": [
+   "lateral power",
+   "single-leg bounds",
+   "landing stability",
+   "change of direction"
+  ],
+  "description": "No on-screen drill labels; caption: \"Details / Exercises from @teamascension_ifbb_pro / #thankyouJesus\". Filmed in an indoor garage gym. The reel is seven separate drills separated by hard cuts (no blurred wipes) and has no intro or outro card. An athlete in a white tank top bounds laterally side to side along taped lines on the floor in front of a brick wall, landing on one leg and pushing off sideways to the other; orange mini hurdles sit in the foreground but are not used.",
+  "coaching_cues": [
+   "Push off explosively to the side",
+   "Land softly on one leg and stick it",
+   "Keep the chest up and knees bent to absorb",
+   "Stay low and athletic"
+  ],
+  "duration_s": 2.533,
+  "duration_label": "0:03",
+  "credit": "Sean Trinder",
+  "handle": "@3.routes",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/reel/DgTG2KlKvbi/",
+  "creator_profile_url": "https://www.instagram.com/3.routes/",
+  "credit_url": "https://www.instagram.com/reel/DgTG2KlKvbi/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/110.mp4",
+  "thumb": "/workout-drills/thumbs/110.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
  }
 ]

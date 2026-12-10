@@ -11,7 +11,10 @@
  * Features (see SPEC.md §4, §9, §10):
  *   - YouTube-style catalog grid, play in place, creator credit lines
  *   - Multi-select filters (category, equipment, focus tags) with Match any / Match all
- *   - Workout builder: "+ Add to Workout", Today's Workout view, reorder / done / notes,
+ *   - Workout builder (cart-style, mobile first): a "Create a Workout" button in the header
+ *     turns on selection mode, where each card gets "+ Add to Cart" / "✓ Added (#N) · Remove";
+ *     a minimizable floating cart (pill bottom-right ↔ compact drawer) replaces the old
+ *     full-width bottom bar; Today's Workout view, reorder / done / notes,
  *     localStorage persistence, named saved workouts, ?workout=003,001,... links
  *
  * Plain React + inline <style>. No dependencies, no CSS framework assumed.
@@ -304,6 +307,9 @@ export default function WorkoutDrills() {
   const [hydrated, setHydrated] = useState(false);
   const [notice, setNotice] = useState("");
   const noticeTimer = useRef<number | null>(null);
+  // ---- cart-style builder UI (not persisted: browsing always starts clean) ----
+  const [selecting, setSelecting] = useState(false);
+  const [cartOpen, setCartOpen] = useState(false);
 
   function flash(msg: string) {
     setNotice(msg);
@@ -514,6 +520,26 @@ export default function WorkoutDrills() {
     window.scrollTo({ top: 0 });
   }
 
+  function startSelecting() {
+    setSelecting(true);
+    setOpenPanel(null);
+  }
+  function exitSelecting() {
+    setSelecting(false);
+    setCartOpen(false);
+  }
+  function startWorkout() {
+    setCartOpen(false);
+    switchView("workout");
+  }
+  function goSaved() {
+    switchView("workout");
+    // After the workout view renders, bring the saved list into view.
+    window.setTimeout(() => {
+      document.getElementById("wd-saved")?.scrollIntoView({ behavior: "smooth", block: "start" });
+    }, 0);
+  }
+
   const n = active.ids.length;
 
   return (
@@ -521,13 +547,38 @@ export default function WorkoutDrills() {
       <style>{CSS}</style>
 
       <header className="wd-head">
-        <h1>{view === "workout" ? "Today’s Workout" : "Workout Drills"}</h1>
-        <p className="wd-count">
-          {view === "workout"
-            ? `${doneCount} / ${n} done`
-            : `${shown.length} of ${DRILLS.length} drills`}
-        </p>
+        <div className="wd-head-title">
+          <h1>{view === "workout" ? "Today’s Workout" : "Workout Drills"}</h1>
+          <p className="wd-count">
+            {view === "workout"
+              ? `${doneCount} / ${n} done`
+              : `${shown.length} of ${DRILLS.length} drills`}
+          </p>
+        </div>
+        <div className="wd-head-actions">
+          {view === "workout" ? (
+            <button type="button" className="wd-hbtn" onClick={() => switchView("catalog")}>← Catalog</button>
+          ) : selecting ? (
+            <button type="button" className="wd-hbtn on" aria-pressed={true} onClick={exitSelecting}>Done Selecting</button>
+          ) : (
+            <>
+              <button type="button" className="wd-hbtn primary" onClick={startSelecting}>Create a Workout</button>
+              {n > 0 && (
+                <button type="button" className="wd-hbtn" onClick={() => switchView("workout")}>View Workout ({n})</button>
+              )}
+              {saved.length > 0 && (
+                <button type="button" className="wd-hbtn ghost" onClick={goSaved}>Saved Workouts ({saved.length})</button>
+              )}
+            </>
+          )}
+        </div>
       </header>
+
+      {view === "catalog" && selecting && (
+        <p className="wd-select-hint" role="status">
+          Selecting drills for your workout. Tap <strong>+ Add to Cart</strong> on any drill; tap <strong>Done Selecting</strong> when finished.
+        </p>
+      )}
 
       {view === "catalog" ? (
         <>
@@ -646,14 +697,17 @@ export default function WorkoutDrills() {
                       <span className="wd-id">{d.id}</span> {d.name}
                     </h2>
 
-                    <button
-                      type="button"
-                      className={"wd-add" + (order ? " in" : "")}
-                      aria-pressed={!!order}
-                      onClick={() => addRemove(d.id)}
-                    >
-                      {order ? `✓ In Workout · #${order}` : "+ Add to Workout"}
-                    </button>
+                    {selecting && (
+                      <button
+                        type="button"
+                        className={"wd-add" + (order ? " in" : "")}
+                        aria-pressed={!!order}
+                        aria-label={order ? `Remove ${d.name} from cart (added #${order})` : `Add ${d.name} to cart`}
+                        onClick={() => addRemove(d.id)}
+                      >
+                        {order ? `✓ Added (#${order}) · Remove` : "+ Add to Cart"}
+                      </button>
+                    )}
 
                     <div className="wd-chips">
                       <button type="button" className={`chip setting ${d.setting}` + (settings.has(d.setting) ? " on" : "")} onClick={() => setSettings((c) => toggled(c, d.setting))}>
@@ -716,7 +770,7 @@ export default function WorkoutDrills() {
 
           {n === 0 ? (
             <p className="wd-empty">
-              Nothing in today’s workout yet. <button type="button" className="wd-link" onClick={() => switchView("catalog")}>Browse the catalog</button> and tap “+ Add to Workout”.
+              Nothing in today’s workout yet. <button type="button" className="wd-link" onClick={() => switchView("catalog")}>Browse the catalog</button> and tap “Create a Workout”, then “+ Add to Cart” on any drill.
             </p>
           ) : (
             <ol className="wd-list">
@@ -770,7 +824,7 @@ export default function WorkoutDrills() {
             </ol>
           )}
 
-          <div className="wd-saved">
+          <div className="wd-saved" id="wd-saved">
             <h2>Saved workouts</h2>
             {saved.length === 0 ? (
               <p className="wd-muted">None yet. Name today’s workout above and tap “Save workout”.</p>
@@ -789,22 +843,60 @@ export default function WorkoutDrills() {
         </section>
       )}
 
-      <div className="wd-bar-space" aria-hidden="true" />
-      <div className="wd-bar" role="region" aria-label="Workout bar">
-        <div className="wd-bar-main">
-          <span className="wd-bar-count">Workout ({n})</span>
-          {view === "catalog" ? (
-            <button type="button" className="wd-primary" onClick={() => switchView("workout")}>Today’s Workout →</button>
-          ) : (
-            <button type="button" className="wd-primary" onClick={() => switchView("catalog")}>← Catalog</button>
-          )}
-        </div>
-        <div className="wd-bar-side">
-          <button type="button" className="wd-btn" onClick={copyLink} disabled={n === 0}>Copy link</button>
-          <button type="button" className="wd-btn danger" onClick={clearWorkout} disabled={n === 0}>Clear</button>
-        </div>
-        <p className="wd-toast" role="status" aria-live="polite">{notice}</p>
-      </div>
+      {view === "catalog" && (selecting || n > 0) && (
+        cartOpen ? (
+          <div className="wd-cart open" role="dialog" aria-label="Workout cart">
+            <div className="wd-cart-head">
+              <strong>Workout cart ({n})</strong>
+              <button type="button" className="wd-cart-min" onClick={() => setCartOpen(false)} aria-expanded={true} aria-label="Minimize workout cart">
+                Minimize ▾
+              </button>
+            </div>
+            {n === 0 ? (
+              <p className="wd-muted wd-cart-empty">Your cart is empty. Tap “+ Add to Cart” on any drill.</p>
+            ) : (
+              <ol className="wd-cart-list">
+                {active.ids.map((id, i) => {
+                  const d = BY_ID[id];
+                  return (
+                    <li key={id}>
+                      <span className="wd-cart-num">{i + 1}</span>
+                      <span className="wd-cart-name"><span className="wd-id">{d.id}</span> {d.name}</span>
+                      <button type="button" className="wd-cart-ico" onClick={() => move(id, -1)} disabled={i === 0} aria-label={`Move ${d.name} up`}>↑</button>
+                      <button type="button" className="wd-cart-ico" onClick={() => move(id, 1)} disabled={i === n - 1} aria-label={`Move ${d.name} down`}>↓</button>
+                      <button type="button" className="wd-cart-ico danger" onClick={() => addRemove(id)} aria-label={`Remove ${d.name} from cart`}>×</button>
+                    </li>
+                  );
+                })}
+              </ol>
+            )}
+            <div className="wd-cart-actions">
+              <button type="button" className="wd-btn" onClick={copyLink} disabled={n === 0}>Copy link</button>
+              <button type="button" className="wd-btn danger" onClick={clearWorkout} disabled={n === 0}>Clear</button>
+            </div>
+            <button type="button" className="wd-primary wd-cart-start" onClick={startWorkout} disabled={n === 0}>
+              Start / View Workout →
+            </button>
+            <p className="wd-toast" role="status" aria-live="polite">{notice}</p>
+          </div>
+        ) : (
+          <div className="wd-cart closed">
+            <button
+              type="button"
+              className="wd-cart-pill"
+              onClick={() => setCartOpen(true)}
+              aria-expanded={false}
+              aria-label={`Workout cart, ${n} ${n === 1 ? "drill" : "drills"}. Expand`}
+            >
+              <span aria-hidden="true">🛒</span> Workout ({n}) ▴
+            </button>
+            <p className="wd-toast" role="status" aria-live="polite">{notice}</p>
+          </div>
+        )
+      )}
+      {view === "workout" && notice && (
+        <p className="wd-toast wd-toast-float" role="status" aria-live="polite">{notice}</p>
+      )}
     </main>
   );
 }
@@ -816,9 +908,16 @@ function countAll(lists: string[][]): Map<string, number> {
 }
 
 const CSS = `
-.wd { max-width: 1400px; margin: 0 auto; padding: 12px 16px 8px; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #eee; }
+.wd { max-width: 1400px; margin: 0 auto; padding: 12px; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #eee; }
 .wd button { font-family: inherit; }
-.wd-head { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.wd-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.wd-head-title { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.wd-head-actions { display: flex; gap: 8px; flex-wrap: wrap; margin: 4px 0 8px; }
+.wd-hbtn { min-height: 44px; padding: 8px 14px; border: 1px solid #444; border-radius: 10px; background: #1c1c1c; color: #eee; font-size: 15px; font-weight: 600; cursor: pointer; }
+.wd-hbtn.primary { background: #0b57d0; border-color: #0b57d0; color: #fff; }
+.wd-hbtn.on { background: #eee; color: #111; border-color: #eee; }
+.wd-hbtn.ghost { border-color: #444; font-weight: 500; }
+.wd-select-hint { margin: 0 0 6px; padding: 8px 10px; border-radius: 8px; background: #1b263b; color: #cfe0ff; font-size: 14px; }
 .wd-head h1 { font-size: 22px; margin: 4px 0 8px; }
 .wd-count { color: #aaa; font-size: 14px; margin: 0; }
 .wd-sticky { position: sticky; top: 0; z-index: 5; background: #0a1220; display: flex; flex-wrap: wrap; gap: 8px; padding: 8px 0; border-bottom: 1px solid #333; }
@@ -909,11 +1008,24 @@ const CSS = `
 .wd-saved-name { flex: 1 1 160px; min-width: 0; overflow-wrap: anywhere; }
 .wd-muted { color: #aaa; font-size: 14px; }
 
-.wd-bar-space { height: 120px; }
-.wd-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 20; background: #0a1220; border-top: 1px solid #333; box-shadow: 0 -2px 10px rgba(0,0,0,.4); padding: 8px 12px calc(8px + env(safe-area-inset-bottom, 0px)); display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: center; }
-.wd-bar-main { flex: 1 1 260px; display: flex; align-items: center; gap: 10px; max-width: 520px; }
-.wd-bar-count { font-weight: 700; font-size: 16px; white-space: nowrap; }
-.wd-bar-side { display: flex; gap: 8px; }
-.wd-toast { position: absolute; left: 50%; bottom: 100%; transform: translateX(-50%); margin: 0 0 8px; background: #eee; color: #111; font-size: 14px; padding: 8px 14px; border-radius: 999px; white-space: nowrap; max-width: 92vw; overflow: hidden; text-overflow: ellipsis; }
+.wd-cart { position: fixed; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); z-index: 20; }
+.wd-cart-pill { min-height: 44px; padding: 8px 16px; border: 0; border-radius: 999px; background: #eee; color: #111; font-size: 15px; font-weight: 700; cursor: pointer; box-shadow: 0 4px 14px rgba(0,0,0,.28); white-space: nowrap; }
+.wd-cart.open { width: min(340px, calc(100vw - 24px)); max-height: min(70vh, 560px); display: flex; flex-direction: column; gap: 8px; background: #111; color: inherit; border: 1px solid #333; border-radius: 14px; padding: 10px 12px; box-shadow: 0 6px 24px rgba(0,0,0,.22); }
+.wd-cart-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 16px; }
+.wd-cart-min { min-height: 40px; padding: 6px 10px; border: 1px solid #444; border-radius: 999px; background: #1c1c1c; color: #eee; font-size: 14px; cursor: pointer; }
+.wd-cart-empty { margin: 4px 0; }
+.wd-cart-list { list-style: none; margin: 0; padding: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 4px; min-height: 0; }
+.wd-cart-list li { display: flex; align-items: center; gap: 6px; border-bottom: 1px solid #333; padding: 2px 0; }
+.wd-cart-num { flex: none; min-width: 22px; text-align: center; font-weight: 700; font-size: 13px; color: #aaa; }
+.wd-cart-name { flex: 1 1 auto; min-width: 0; font-size: 14px; overflow-wrap: anywhere; }
+.wd-cart-ico { flex: none; width: 40px; height: 40px; border: 1px solid #444; border-radius: 8px; background: #1c1c1c; color: #eee; font-size: 17px; cursor: pointer; }
+.wd-cart-ico:disabled { opacity: .35; cursor: default; }
+.wd-cart-ico.danger { color: #ff8a80; border-color: #ff8a80; }
+.wd-cart-actions { display: flex; gap: 8px; }
+.wd-cart-actions .wd-btn { flex: 1; min-height: 40px; }
+.wd-cart-start { width: 100%; flex: none; }
+.wd-cart-start:disabled { opacity: .45; cursor: default; }
+.wd-toast { position: absolute; right: 0; bottom: 100%; margin: 0 0 8px; background: #eee; color: #111; font-size: 14px; padding: 8px 14px; border-radius: 999px; white-space: nowrap; max-width: 92vw; overflow: hidden; text-overflow: ellipsis; }
 .wd-toast:empty { display: none; }
+.wd-toast-float { position: fixed; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); z-index: 21; }
 `;
