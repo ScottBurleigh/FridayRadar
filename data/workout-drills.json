@@ -4379,5 +4379,481 @@
   "height": 854,
   "thumb_width": 240,
   "thumb_height": 426
+ },
+ {
+  "id": "111",
+  "name": "Lateral Ski Box Jumps",
+  "setting": "either",
+  "category": "plyometrics",
+  "equipment": [
+   "plyo boxes"
+  ],
+  "equipment_raw": [
+   "plyo box (black)"
+  ],
+  "focus": [
+   "lateral power",
+   "side-to-side jumps",
+   "elastic power",
+   "landing control"
+  ],
+  "description": "On-screen title card at the start: \"PLYOMETRIC WORKOUT / ATHLETIC SPEED & EXPLOSION\"; each drill has an on-screen label with its number and prescribed sets x reps. Caption: \"Plyometric Workout | athletic speed & explosion\" followed by a numbered list of the 12 drills. Filmed on turf in an indoor gym. The reel opens with the title card (source frames 0–38) and then shows twelve separate drills separated by hard cuts (no blurred wipes), with no outro card. Seen from the side, an athlete in a black tank top and white shorts does lateral ski jumps side to side onto and over a black plyo box, landing softly and rebounding to the other side.",
+  "coaching_cues": [
+   "Jump sideways off both feet and land on the box with soft knees",
+   "Stay low and keep the chest up",
+   "Rebound quickly to the other side like a skier",
+   "Use the arms to drive the jump"
+  ],
+  "duration_s": 3.967,
+  "duration_label": "0:04",
+  "credit": "Dakotah",
+  "handle": "@kodyriemer",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/reel/DeNNepiOClH/",
+  "creator_profile_url": "https://www.instagram.com/kodyriemer/",
+  "credit_url": "https://www.instagram.com/reel/DeNNepiOClH/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/111.mp4",
+  "thumb": "/workout-drills/thumbs/111.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "112",
+  "name": "Kneeling Medicine Ball Box Jumps",
+  "setting": "gym",
+  "category": "plyometrics",
+  "equipment": [
+   "medicine ball",
+   "plyo boxes"
+  ],
+  "equipment_raw": [
+   "medicine ball",
+   "plyo box (black)"
+  ],
+  "focus": [
+   "starting strength",
+   "explosive jump from the knees",
+   "hip extension",
+   "medicine ball"
+  ],
+  "description": "On-screen title card at the start: \"PLYOMETRIC WORKOUT / ATHLETIC SPEED & EXPLOSION\"; each drill has an on-screen label with its number and prescribed sets x reps. Caption: \"Plyometric Workout | athletic speed & explosion\" followed by a numbered list of the 12 drills. Filmed on turf in an indoor gym. The reel opens with the title card (source frames 0–38) and then shows twelve separate drills separated by hard cuts (no blurred wipes), with no outro card. The athlete starts kneeling on both knees next to a black plyo box, holding a medicine ball at his chest, then explosively jumps from his knees up onto the box, landing in a squat and standing up with the ball.",
+  "coaching_cues": [
+   "Keep the medicine ball tight to your chest",
+   "Drive the hips forward explosively to get off the knees",
+   "Land on the box in a balanced squat",
+   "Stand tall on the box before stepping down"
+  ],
+  "duration_s": 1.367,
+  "duration_label": "0:01",
+  "credit": "Dakotah",
+  "handle": "@kodyriemer",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/reel/DeNNepiOClH/",
+  "creator_profile_url": "https://www.instagram.com/kodyriemer/",
+  "credit_url": "https://www.instagram.com/reel/DeNNepiOClH/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/112.mp4",
+  "thumb": "/workout-drills/thumbs/112.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "113",
+  "name": "Lateral Ski Hurdle Jumps",
+  "setting": "either",
+  "category": "plyometrics",
+  "equipment": [
+   "mini hurdles"
+  ],
+  "equipment_raw": [
+   "mini hurdles (yellow)"
+  ],
+  "focus": [
+   "lateral power",
+   "quick ground contacts",
+   "ankle stiffness",
+   "rhythm over hurdles"
+  ],
+  "description": "On-screen title card at the start: \"PLYOMETRIC WORKOUT / ATHLETIC SPEED & EXPLOSION\"; each drill has an on-screen label with its number and prescribed sets x reps. Caption: \"Plyometric Workout | athletic speed & explosion\" followed by a numbered list of the 12 drills. Filmed on turf in an indoor gym. The reel opens with the title card (source frames 0–38) and then shows twelve separate drills separated by hard cuts (no blurred wipes), with no outro card. Seen from the side, the athlete does lateral ski jumps side to side over a line of yellow mini hurdles, hopping on both feet over each hurdle and moving down the line.",
+  "coaching_cues": [
+   "Jump sideways over each hurdle with both feet",
+   "Keep contacts quick and light",
+   "Stay on the balls of your feet",
+   "Keep a steady rhythm down the line"
+  ],
+  "duration_s": 2.733,
+  "duration_label": "0:03",
+  "credit": "Dakotah",
+  "handle": "@kodyriemer",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/reel/DeNNepiOClH/",
+  "creator_profile_url": "https://www.instagram.com/kodyriemer/",
+  "credit_url": "https://www.instagram.com/reel/DeNNepiOClH/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/113.mp4",
+  "thumb": "/workout-drills/thumbs/113.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "114",
+  "name": "Single Leg Hurdle Box Drill",
+  "setting": "either",
+  "category": "plyometrics",
+  "equipment": [
+   "mini hurdles"
+  ],
+  "equipment_raw": [
+   "mini hurdles (yellow)"
+  ],
+  "focus": [
+   "single-leg explosiveness",
+   "hurdle hops",
+   "knee drive",
+   "balance"
+  ],
+  "description": "On-screen title card at the start: \"PLYOMETRIC WORKOUT / ATHLETIC SPEED & EXPLOSION\"; each drill has an on-screen label with its number and prescribed sets x reps. Caption: \"Plyometric Workout | athletic speed & explosion\" followed by a numbered list of the 12 drills. Filmed on turf in an indoor gym. The reel opens with the title card (source frames 0–38) and then shows twelve separate drills separated by hard cuts (no blurred wipes), with no outro card. The athlete hops forward on one leg over a line of yellow mini hurdles, driving the free knee up over each hurdle and landing balanced on the same leg.",
+  "coaching_cues": [
+   "Hop on one leg and drive the free knee up over the hurdle",
+   "Land softly and stay balanced on the same leg",
+   "Keep the hips square and the chest up",
+   "Keep the ankle stiff for quick rebounds"
+  ],
+  "duration_s": 4.6,
+  "duration_label": "0:05",
+  "credit": "Dakotah",
+  "handle": "@kodyriemer",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/reel/DeNNepiOClH/",
+  "creator_profile_url": "https://www.instagram.com/kodyriemer/",
+  "credit_url": "https://www.instagram.com/reel/DeNNepiOClH/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/114.mp4",
+  "thumb": "/workout-drills/thumbs/114.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "115",
+  "name": "Triple Broad Jump",
+  "setting": "either",
+  "category": "plyometrics",
+  "equipment": [
+   "none"
+  ],
+  "equipment_raw": [],
+  "focus": [
+   "horizontal power",
+   "consecutive jumps",
+   "triple extension",
+   "acceleration"
+  ],
+  "description": "On-screen title card at the start: \"PLYOMETRIC WORKOUT / ATHLETIC SPEED & EXPLOSION\"; each drill has an on-screen label with its number and prescribed sets x reps. Caption: \"Plyometric Workout | athletic speed & explosion\" followed by a numbered list of the 12 drills. Filmed on turf in an indoor gym. The reel opens with the title card (source frames 0–38) and then shows twelve separate drills separated by hard cuts (no blurred wipes), with no outro card. Facing the camera, the athlete does three consecutive broad jumps forward, swinging the arms and driving forward off both feet on each jump, moving toward the camera until he passes out of the frame.",
+  "coaching_cues": [
+   "Swing the arms back and then forward to drive each jump",
+   "Jump forward, not up, and land on both feet",
+   "Link the three jumps together without pausing",
+   "Absorb each landing and go straight into the next jump"
+  ],
+  "duration_s": 2.367,
+  "duration_label": "0:02",
+  "credit": "Dakotah",
+  "handle": "@kodyriemer",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/reel/DeNNepiOClH/",
+  "creator_profile_url": "https://www.instagram.com/kodyriemer/",
+  "credit_url": "https://www.instagram.com/reel/DeNNepiOClH/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/115.mp4",
+  "thumb": "/workout-drills/thumbs/115.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "116",
+  "name": "Single Leg Consecutive Box Jumps",
+  "setting": "either",
+  "category": "plyometrics",
+  "equipment": [
+   "plyo boxes"
+  ],
+  "equipment_raw": [
+   "plyo box (black)"
+  ],
+  "focus": [
+   "single-leg vertical power",
+   "repeated jumps",
+   "landing stability",
+   "elastic power"
+  ],
+  "description": "On-screen title card at the start: \"PLYOMETRIC WORKOUT / ATHLETIC SPEED & EXPLOSION\"; each drill has an on-screen label with its number and prescribed sets x reps. Caption: \"Plyometric Workout | athletic speed & explosion\" followed by a numbered list of the 12 drills. Filmed on turf in an indoor gym. The reel opens with the title card (source frames 0–38) and then shows twelve separate drills separated by hard cuts (no blurred wipes), with no outro card. The athlete stands on one leg in front of a black plyo box and does consecutive single-leg jumps up onto the box, landing on the same leg and stepping back down between reps.",
+  "coaching_cues": [
+   "Load on one leg and drive up onto the box",
+   "Land softly on the same leg and stick it",
+   "Keep the knee tracking over the toes",
+   "Reset with control between jumps"
+  ],
+  "duration_s": 2.333,
+  "duration_label": "0:02",
+  "credit": "Dakotah",
+  "handle": "@kodyriemer",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/reel/DeNNepiOClH/",
+  "creator_profile_url": "https://www.instagram.com/kodyriemer/",
+  "credit_url": "https://www.instagram.com/reel/DeNNepiOClH/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/116.mp4",
+  "thumb": "/workout-drills/thumbs/116.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "117",
+  "name": "Kneeling Single Leg Jumps",
+  "setting": "gym",
+  "category": "plyometrics",
+  "equipment": [
+   "medicine ball"
+  ],
+  "equipment_raw": [
+   "medicine ball"
+  ],
+  "focus": [
+   "starting strength",
+   "explosive jump from the knees",
+   "single-leg landing",
+   "medicine ball"
+  ],
+  "description": "On-screen title card at the start: \"PLYOMETRIC WORKOUT / ATHLETIC SPEED & EXPLOSION\"; each drill has an on-screen label with its number and prescribed sets x reps. Caption: \"Plyometric Workout | athletic speed & explosion\" followed by a numbered list of the 12 drills. Filmed on turf in an indoor gym. The reel opens with the title card (source frames 0–38) and then shows twelve separate drills separated by hard cuts (no blurred wipes), with no outro card. The athlete starts kneeling on both knees holding a medicine ball, then jumps explosively up from his knees to land standing on one leg, holding the ball at his chest.",
+  "coaching_cues": [
+   "Hold the medicine ball close to your chest",
+   "Explode up from the knees by driving the hips forward",
+   "Land on one leg and stick the landing",
+   "Keep the chest up and the landing knee soft"
+  ],
+  "duration_s": 1.633,
+  "duration_label": "0:02",
+  "credit": "Dakotah",
+  "handle": "@kodyriemer",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/reel/DeNNepiOClH/",
+  "creator_profile_url": "https://www.instagram.com/kodyriemer/",
+  "credit_url": "https://www.instagram.com/reel/DeNNepiOClH/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/117.mp4",
+  "thumb": "/workout-drills/thumbs/117.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "118",
+  "name": "Knee Drive Jumps",
+  "setting": "either",
+  "category": "plyometrics",
+  "equipment": [
+   "none"
+  ],
+  "equipment_raw": [],
+  "focus": [
+   "single-leg power",
+   "knee drive",
+   "hip flexor drive",
+   "balance"
+  ],
+  "description": "On-screen title card at the start: \"PLYOMETRIC WORKOUT / ATHLETIC SPEED & EXPLOSION\"; each drill has an on-screen label with its number and prescribed sets x reps. Caption: \"Plyometric Workout | athletic speed & explosion\" followed by a numbered list of the 12 drills. Filmed on turf in an indoor gym. The reel opens with the title card (source frames 0–38) and then shows twelve separate drills separated by hard cuts (no blurred wipes), with no outro card. The athlete hops on one leg beside a black plyo box while driving the opposite knee up high toward the chest, repeating the jumps on the same leg.",
+  "coaching_cues": [
+   "Hop on one leg and drive the opposite knee up toward the chest",
+   "Stay tall and keep the chest up",
+   "Land softly and stay balanced",
+   "Pump the arms with the knee drive"
+  ],
+  "duration_s": 3.333,
+  "duration_label": "0:03",
+  "credit": "Dakotah",
+  "handle": "@kodyriemer",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/reel/DeNNepiOClH/",
+  "creator_profile_url": "https://www.instagram.com/kodyriemer/",
+  "credit_url": "https://www.instagram.com/reel/DeNNepiOClH/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/118.mp4",
+  "thumb": "/workout-drills/thumbs/118.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "119",
+  "name": "Single Leg Kneeling Lateral Box Jumps",
+  "setting": "either",
+  "category": "plyometrics",
+  "equipment": [
+   "plyo boxes"
+  ],
+  "equipment_raw": [
+   "plyo box (black)"
+  ],
+  "focus": [
+   "lateral power",
+   "starting strength from the knees",
+   "single-leg landing",
+   "hip stability"
+  ],
+  "description": "On-screen title card at the start: \"PLYOMETRIC WORKOUT / ATHLETIC SPEED & EXPLOSION\"; each drill has an on-screen label with its number and prescribed sets x reps. Caption: \"Plyometric Workout | athletic speed & explosion\" followed by a numbered list of the 12 drills. Filmed on turf in an indoor gym. The reel opens with the title card (source frames 0–38) and then shows twelve separate drills separated by hard cuts (no blurred wipes), with no outro card. The athlete kneels on one knee next to a black plyo box, then jumps laterally up onto the box and lands on one leg, standing up tall on the box.",
+  "coaching_cues": [
+   "Explode laterally off the kneeling position",
+   "Land on one leg on the box and stick it",
+   "Keep the knee tracking over the toes",
+   "Stand tall and balanced on the box"
+  ],
+  "duration_s": 3.267,
+  "duration_label": "0:03",
+  "credit": "Dakotah",
+  "handle": "@kodyriemer",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/reel/DeNNepiOClH/",
+  "creator_profile_url": "https://www.instagram.com/kodyriemer/",
+  "credit_url": "https://www.instagram.com/reel/DeNNepiOClH/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/119.mp4",
+  "thumb": "/workout-drills/thumbs/119.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "120",
+  "name": "Kneeling Broad Jumps",
+  "setting": "gym",
+  "category": "plyometrics",
+  "equipment": [
+   "medicine ball"
+  ],
+  "equipment_raw": [
+   "medicine ball"
+  ],
+  "focus": [
+   "horizontal power",
+   "starting strength from the knees",
+   "hip extension",
+   "medicine ball"
+  ],
+  "description": "On-screen title card at the start: \"PLYOMETRIC WORKOUT / ATHLETIC SPEED & EXPLOSION\"; each drill has an on-screen label with its number and prescribed sets x reps. Caption: \"Plyometric Workout | athletic speed & explosion\" followed by a numbered list of the 12 drills. Filmed on turf in an indoor gym. The reel opens with the title card (source frames 0–38) and then shows twelve separate drills separated by hard cuts (no blurred wipes), with no outro card. The athlete kneels on both knees holding a medicine ball at his chest, then jumps forward explosively from his knees and lands on both feet in a squat, holding the ball.",
+  "coaching_cues": [
+   "Keep the medicine ball tight to your chest",
+   "Drive the hips forward to jump from the knees",
+   "Land on both feet in a balanced squat",
+   "Absorb the landing with soft knees"
+  ],
+  "duration_s": 1.633,
+  "duration_label": "0:02",
+  "credit": "Dakotah",
+  "handle": "@kodyriemer",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/reel/DeNNepiOClH/",
+  "creator_profile_url": "https://www.instagram.com/kodyriemer/",
+  "credit_url": "https://www.instagram.com/reel/DeNNepiOClH/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/120.mp4",
+  "thumb": "/workout-drills/thumbs/120.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "121",
+  "name": "Split Jumps",
+  "setting": "either",
+  "category": "plyometrics",
+  "equipment": [
+   "none"
+  ],
+  "equipment_raw": [],
+  "focus": [
+   "split-stance power",
+   "alternating jumps",
+   "leg drive",
+   "landing control"
+  ],
+  "description": "On-screen title card at the start: \"PLYOMETRIC WORKOUT / ATHLETIC SPEED & EXPLOSION\"; each drill has an on-screen label with its number and prescribed sets x reps. Caption: \"Plyometric Workout | athletic speed & explosion\" followed by a numbered list of the 12 drills. Filmed on turf in an indoor gym. The reel opens with the title card (source frames 0–38) and then shows twelve separate drills separated by hard cuts (no blurred wipes), with no outro card. Seen from the side, the athlete starts in a split stance, jumps up and switches legs in the air, landing in a split stance with the opposite leg forward, repeating the alternating split jumps.",
+  "coaching_cues": [
+   "Start in a split stance with the front knee over the foot",
+   "Jump up explosively and switch legs in the air",
+   "Land softly in a split stance and keep the torso tall",
+   "Keep the rhythm steady between jumps"
+  ],
+  "duration_s": 2.4,
+  "duration_label": "0:02",
+  "credit": "Dakotah",
+  "handle": "@kodyriemer",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/reel/DeNNepiOClH/",
+  "creator_profile_url": "https://www.instagram.com/kodyriemer/",
+  "credit_url": "https://www.instagram.com/reel/DeNNepiOClH/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/121.mp4",
+  "thumb": "/workout-drills/thumbs/121.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
+ },
+ {
+  "id": "122",
+  "name": "Banded Vertical Jumps",
+  "setting": "gym",
+  "category": "plyometrics",
+  "equipment": [
+   "resistance band"
+  ],
+  "equipment_raw": [
+   "resistance band (blue, attached overhead to a rig and held at the chest)"
+  ],
+  "focus": [
+   "vertical power",
+   "countermovement jump",
+   "band resistance",
+   "triple extension"
+  ],
+  "description": "On-screen title card at the start: \"PLYOMETRIC WORKOUT / ATHLETIC SPEED & EXPLOSION\"; each drill has an on-screen label with its number and prescribed sets x reps. Caption: \"Plyometric Workout | athletic speed & explosion\" followed by a numbered list of the 12 drills. Filmed on turf in an indoor gym. The reel opens with the title card (source frames 0–38) and then shows twelve separate drills separated by hard cuts (no blurred wipes), with no outro card. The athlete stands on a raised platform in front of a rig, holding a blue resistance band that is attached overhead, drops into a squat and jumps vertically against the band, repeating the jumps.",
+  "coaching_cues": [
+   "Hold the band firmly at your chest",
+   "Drop quickly into a quarter squat and explode straight up",
+   "Extend fully through the hips, knees and ankles",
+   "Land softly on the balls of your feet and reset"
+  ],
+  "duration_s": 2.2,
+  "duration_label": "0:02",
+  "credit": "Dakotah",
+  "handle": "@kodyriemer",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/reel/DeNNepiOClH/",
+  "creator_profile_url": "https://www.instagram.com/kodyriemer/",
+  "credit_url": "https://www.instagram.com/reel/DeNNepiOClH/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/122.mp4",
+  "thumb": "/workout-drills/thumbs/122.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
  }
 ]
