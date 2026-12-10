@@ -11,9 +11,9 @@
  * Features (see SPEC.md §4, §9, §10):
  *   - YouTube-style catalog grid, play in place, creator credit lines
  *   - Multi-select filters (category, equipment, focus tags) with Match any / Match all
- *   - Workout builder (cart-style, mobile first): a "Create a Workout" button in the header
- *     turns on selection mode, where each card gets "+ Add to Cart" / "✓ Added (#N) · Remove";
- *     a minimizable floating cart (pill bottom-right ↔ compact drawer) replaces the old
+ *   - Workout builder (selection-mode, mobile first): a "Create a Workout" button in the header
+ *     turns on selection mode, where each card gets "+ Add to Workout" / "✓ In Workout (#N) · Remove";
+ *     a minimizable floating workout pill (bottom-right ↔ compact drawer) replaces the old
  *     full-width bottom bar; Today's Workout view, reorder / done / notes,
  *     localStorage persistence, named saved workouts, ?workout=003,001,... links
  *
@@ -276,10 +276,7 @@ function Credit({ d }: { d: Drill }) {
           {d.handle && d.credit !== d.handle ? ` (${d.handle})` : ""}
         </a>
       ) : (
-        <span>
-          {d.credit}
-          {d.handle && d.credit !== d.handle ? ` (${d.handle})` : ""}
-        </span>
+        <span>{d.credit}</span>
       )}
       {d.credit_link_kind === "profile" && <span className="wd-note"> · creator profile</span>}
     </p>
@@ -307,9 +304,9 @@ export default function WorkoutDrills() {
   const [hydrated, setHydrated] = useState(false);
   const [notice, setNotice] = useState("");
   const noticeTimer = useRef<number | null>(null);
-  // ---- cart-style builder UI (not persisted: browsing always starts clean) ----
+  // ---- selection-mode builder UI (not persisted: browsing always starts clean) ----
   const [selecting, setSelecting] = useState(false);
-  const [cartOpen, setCartOpen] = useState(false);
+  const [panelOpen, setPanelOpen] = useState(false);
 
   function flash(msg: string) {
     setNotice(msg);
@@ -526,10 +523,10 @@ export default function WorkoutDrills() {
   }
   function exitSelecting() {
     setSelecting(false);
-    setCartOpen(false);
+    setPanelOpen(false);
   }
   function startWorkout() {
-    setCartOpen(false);
+    setPanelOpen(false);
     switchView("workout");
   }
   function goSaved() {
@@ -576,7 +573,7 @@ export default function WorkoutDrills() {
 
       {view === "catalog" && selecting && (
         <p className="wd-select-hint" role="status">
-          Selecting drills for your workout. Tap <strong>+ Add to Cart</strong> on any drill; tap <strong>Done Selecting</strong> when finished.
+          Selecting drills for your workout. Tap <strong>+ Add to Workout</strong> on any drill; tap <strong>Done Selecting</strong> when finished.
         </p>
       )}
 
@@ -702,10 +699,10 @@ export default function WorkoutDrills() {
                         type="button"
                         className={"wd-add" + (order ? " in" : "")}
                         aria-pressed={!!order}
-                        aria-label={order ? `Remove ${d.name} from cart (added #${order})` : `Add ${d.name} to cart`}
+                        aria-label={order ? `Remove ${d.name} from workout (added #${order})` : `Add ${d.name} to workout`}
                         onClick={() => addRemove(d.id)}
                       >
-                        {order ? `✓ Added (#${order}) · Remove` : "+ Add to Cart"}
+                        {order ? `✓ In Workout (#${order}) · Remove` : "+ Add to Workout"}
                       </button>
                     )}
 
@@ -770,7 +767,7 @@ export default function WorkoutDrills() {
 
           {n === 0 ? (
             <p className="wd-empty">
-              Nothing in today’s workout yet. <button type="button" className="wd-link" onClick={() => switchView("catalog")}>Browse the catalog</button> and tap “Create a Workout”, then “+ Add to Cart” on any drill.
+              Nothing in today’s workout yet. <button type="button" className="wd-link" onClick={() => switchView("catalog")}>Browse the catalog</button> and tap “Create a Workout”, then “+ Add to Workout” on any drill.
             </p>
           ) : (
             <ol className="wd-list">
@@ -844,51 +841,51 @@ export default function WorkoutDrills() {
       )}
 
       {view === "catalog" && (selecting || n > 0) && (
-        cartOpen ? (
-          <div className="wd-cart open" role="dialog" aria-label="Workout cart">
-            <div className="wd-cart-head">
-              <strong>Workout cart ({n})</strong>
-              <button type="button" className="wd-cart-min" onClick={() => setCartOpen(false)} aria-expanded={true} aria-label="Minimize workout cart">
+        panelOpen ? (
+          <div className="wd-wp open" role="dialog" aria-label="Workout">
+            <div className="wd-wp-head">
+              <strong>Workout ({n})</strong>
+              <button type="button" className="wd-wp-min" onClick={() => setPanelOpen(false)} aria-expanded={true} aria-label="Minimize workout">
                 Minimize ▾
               </button>
             </div>
             {n === 0 ? (
-              <p className="wd-muted wd-cart-empty">Your cart is empty. Tap “+ Add to Cart” on any drill.</p>
+              <p className="wd-muted wd-wp-empty">Your workout is empty. Tap “+ Add to Workout” on any drill.</p>
             ) : (
-              <ol className="wd-cart-list">
+              <ol className="wd-wp-list">
                 {active.ids.map((id, i) => {
                   const d = BY_ID[id];
                   return (
                     <li key={id}>
-                      <span className="wd-cart-num">{i + 1}</span>
-                      <span className="wd-cart-name"><span className="wd-id">{d.id}</span> {d.name}</span>
-                      <button type="button" className="wd-cart-ico" onClick={() => move(id, -1)} disabled={i === 0} aria-label={`Move ${d.name} up`}>↑</button>
-                      <button type="button" className="wd-cart-ico" onClick={() => move(id, 1)} disabled={i === n - 1} aria-label={`Move ${d.name} down`}>↓</button>
-                      <button type="button" className="wd-cart-ico danger" onClick={() => addRemove(id)} aria-label={`Remove ${d.name} from cart`}>×</button>
+                      <span className="wd-wp-num">{i + 1}</span>
+                      <span className="wd-wp-name"><span className="wd-id">{d.id}</span> {d.name}</span>
+                      <button type="button" className="wd-wp-ico" onClick={() => move(id, -1)} disabled={i === 0} aria-label={`Move ${d.name} up`}>↑</button>
+                      <button type="button" className="wd-wp-ico" onClick={() => move(id, 1)} disabled={i === n - 1} aria-label={`Move ${d.name} down`}>↓</button>
+                      <button type="button" className="wd-wp-ico danger" onClick={() => addRemove(id)} aria-label={`Remove ${d.name} from workout`}>×</button>
                     </li>
                   );
                 })}
               </ol>
             )}
-            <div className="wd-cart-actions">
+            <div className="wd-wp-actions">
               <button type="button" className="wd-btn" onClick={copyLink} disabled={n === 0}>Copy link</button>
               <button type="button" className="wd-btn danger" onClick={clearWorkout} disabled={n === 0}>Clear</button>
             </div>
-            <button type="button" className="wd-primary wd-cart-start" onClick={startWorkout} disabled={n === 0}>
+            <button type="button" className="wd-primary wd-wp-start" onClick={startWorkout} disabled={n === 0}>
               Start / View Workout →
             </button>
             <p className="wd-toast" role="status" aria-live="polite">{notice}</p>
           </div>
         ) : (
-          <div className="wd-cart closed">
+          <div className="wd-wp closed">
             <button
               type="button"
-              className="wd-cart-pill"
-              onClick={() => setCartOpen(true)}
+              className="wd-wp-pill"
+              onClick={() => setPanelOpen(true)}
               aria-expanded={false}
-              aria-label={`Workout cart, ${n} ${n === 1 ? "drill" : "drills"}. Expand`}
+              aria-label={`Workout, ${n} ${n === 1 ? "drill" : "drills"}. Expand`}
             >
-              <span aria-hidden="true">🛒</span> Workout ({n}) ▴
+              Workout ({n}) ▴
             </button>
             <p className="wd-toast" role="status" aria-live="polite">{notice}</p>
           </div>
@@ -908,45 +905,45 @@ function countAll(lists: string[][]): Map<string, number> {
 }
 
 const CSS = `
-.wd { max-width: 1400px; margin: 0 auto; padding: 12px; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #eee; }
+.wd { max-width: 1400px; margin: 0 auto; padding: 12px; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #111; }
 .wd button { font-family: inherit; }
 .wd-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
 .wd-head-title { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
 .wd-head-actions { display: flex; gap: 8px; flex-wrap: wrap; margin: 4px 0 8px; }
-.wd-hbtn { min-height: 44px; padding: 8px 14px; border: 1px solid #444; border-radius: 10px; background: #1c1c1c; color: #eee; font-size: 15px; font-weight: 600; cursor: pointer; }
+.wd-hbtn { min-height: 44px; padding: 8px 14px; border: 1px solid #111; border-radius: 10px; background: #fff; color: #111; font-size: 15px; font-weight: 600; cursor: pointer; }
 .wd-hbtn.primary { background: #0b57d0; border-color: #0b57d0; color: #fff; }
-.wd-hbtn.on { background: #eee; color: #111; border-color: #eee; }
-.wd-hbtn.ghost { border-color: #444; font-weight: 500; }
-.wd-select-hint { margin: 0 0 6px; padding: 8px 10px; border-radius: 8px; background: #1b263b; color: #cfe0ff; font-size: 14px; }
+.wd-hbtn.on { background: #111; color: #fff; }
+.wd-hbtn.ghost { border-color: #ccc; font-weight: 500; }
+.wd-select-hint { margin: 0 0 6px; padding: 8px 10px; border-radius: 8px; background: #eef4ff; color: #1a3d7c; font-size: 14px; }
 .wd-head h1 { font-size: 22px; margin: 4px 0 8px; }
-.wd-count { color: #aaa; font-size: 14px; margin: 0; }
-.wd-sticky { position: sticky; top: 0; z-index: 5; background: #0a1220; display: flex; flex-wrap: wrap; gap: 8px; padding: 8px 0; border-bottom: 1px solid #333; }
-.wd-search { flex: 1 1 220px; min-width: 0; padding: 9px 10px; font-size: 16px; border: 1px solid #444; border-radius: 8px; background: #1c1c1c; color: #eee; }
-.wd-seg { display: flex; border: 1px solid #444; border-radius: 8px; overflow: hidden; }
-.wd-seg button { border: 0; background: #1c1c1c; color: #eee; padding: 9px 12px; font-size: 15px; cursor: pointer; min-height: 44px; }
-.wd-seg button + button { border-left: 1px solid #333; }
-.wd-seg button.on { background: #eee; color: #111; }
+.wd-count { color: #555; font-size: 14px; margin: 0; }
+.wd-sticky { position: sticky; top: 0; z-index: 5; background: #fff; display: flex; flex-wrap: wrap; gap: 8px; padding: 8px 0; border-bottom: 1px solid #e5e5e5; }
+.wd-search { flex: 1 1 220px; min-width: 0; padding: 9px 10px; font-size: 16px; border: 1px solid #ccc; border-radius: 8px; }
+.wd-seg { display: flex; border: 1px solid #ccc; border-radius: 8px; overflow: hidden; }
+.wd-seg button { border: 0; background: #fff; padding: 9px 12px; font-size: 15px; cursor: pointer; min-height: 44px; }
+.wd-seg button + button { border-left: 1px solid #e0e0e0; }
+.wd-seg button.on { background: #111; color: #fff; }
 .wd-filters { display: flex; flex-wrap: wrap; gap: 8px; padding: 8px 0 0; align-items: flex-start; }
 .wd-ms { flex: 1 1 140px; min-width: 0; }
-.wd-ms-btn { width: 100%; min-height: 44px; display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: 9px 12px; font-size: 15px; border: 1px solid #444; border-radius: 8px; background: #1c1c1c; color: #eee; cursor: pointer; }
-.wd-ms-btn.has { border-color: #eee; font-weight: 600; }
-.wd-badge { background: #eee; color: #111; border-radius: 999px; font-size: 12px; padding: 1px 7px; margin-left: auto; margin-right: 4px; }
-.wd-ms-panel { margin-top: 6px; border: 1px solid #444; border-radius: 10px; padding: 8px; background: #1c1c1c; display: flex; flex-direction: column; gap: 6px; }
+.wd-ms-btn { width: 100%; min-height: 44px; display: flex; align-items: center; justify-content: space-between; gap: 6px; padding: 9px 12px; font-size: 15px; border: 1px solid #ccc; border-radius: 8px; background: #fff; color: inherit; cursor: pointer; }
+.wd-ms-btn.has { border-color: #111; font-weight: 600; }
+.wd-badge { background: #111; color: #fff; border-radius: 999px; font-size: 12px; padding: 1px 7px; margin-left: auto; margin-right: 4px; }
+.wd-ms-panel { margin-top: 6px; border: 1px solid #ccc; border-radius: 10px; padding: 8px; background: #fff; display: flex; flex-direction: column; gap: 6px; }
 .wd-ms-top { display: flex; gap: 8px; align-items: center; }
-.wd-ms-search { flex: 1; min-width: 0; padding: 8px 10px; font-size: 16px; border: 1px solid #444; border-radius: 8px; background: #1c1c1c; color: #eee; }
+.wd-ms-search { flex: 1; min-width: 0; padding: 8px 10px; font-size: 16px; border: 1px solid #ccc; border-radius: 8px; }
 .wd-ms-list { list-style: none; margin: 0; padding: 0; max-height: min(45vh, 320px); overflow-y: auto; -webkit-overflow-scrolling: touch; }
-.wd-ms-empty { color: #aaa; font-size: 14px; padding: 8px 4px; }
+.wd-ms-empty { color: #777; font-size: 14px; padding: 8px 4px; }
 .wd-opt { display: flex; align-items: center; gap: 10px; padding: 9px 6px; min-height: 44px; cursor: pointer; border-radius: 6px; }
 .wd-opt input { width: 20px; height: 20px; flex: none; }
-.wd-opt.on { background: #2a2a2a; font-weight: 600; }
+.wd-opt.on { background: #f0f0f0; font-weight: 600; }
 .wd-opt.zero { opacity: .45; }
 .wd-opt-name { flex: 1; min-width: 0; overflow-wrap: anywhere; font-size: 15px; }
-.wd-opt-count { color: #aaa; font-size: 13px; font-variant-numeric: tabular-nums; }
-.wd-mode { display: inline-flex; border: 1px solid #444; border-radius: 999px; overflow: hidden; align-self: flex-start; }
-.wd-mode button { border: 0; background: #1c1c1c; color: #eee; padding: 5px 11px; font-size: 13px; cursor: pointer; min-height: 32px; }
-.wd-mode button.on { background: #eee; color: #111; }
+.wd-opt-count { color: #666; font-size: 13px; font-variant-numeric: tabular-nums; }
+.wd-mode { display: inline-flex; border: 1px solid #ccc; border-radius: 999px; overflow: hidden; align-self: flex-start; }
+.wd-mode button { border: 0; background: #fff; padding: 5px 11px; font-size: 13px; cursor: pointer; min-height: 32px; }
+.wd-mode button.on { background: #111; color: #fff; }
 .wd-active { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 10px 0 0; }
-.wd-link { border: 0; background: none; color: #8ab4f8; font-size: 14px; cursor: pointer; text-decoration: underline; padding: 6px 4px; min-height: 32px; }
+.wd-link { border: 0; background: none; color: #0b57d0; font-size: 14px; cursor: pointer; text-decoration: underline; padding: 6px 4px; min-height: 32px; }
 .wd-empty { margin: 18px 0; }
 .wd-grid { list-style: none; padding: 0; margin: 12px 0; display: grid; gap: 18px 12px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 @media (min-width: 700px) { .wd-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
@@ -959,73 +956,101 @@ const CSS = `
 .wd-play { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); width: 48px; height: 48px; border-radius: 50%; background: rgba(0,0,0,.55); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 20px; padding-left: 3px; }
 .wd-dur { position: absolute; right: 6px; bottom: 6px; background: rgba(0,0,0,.8); color: #fff; font-size: 12px; padding: 2px 5px; border-radius: 4px; font-variant-numeric: tabular-nums; }
 .wd-title { font-size: 15px; line-height: 1.3; margin: 8px 0 6px; font-weight: 600; }
-.wd-id { color: #aaa; font-weight: 500; margin-right: 4px; }
-.wd-add { width: 100%; min-height: 44px; margin: 0 0 8px; border: 2px solid #444; background: #1c1c1c; color: #eee; border-radius: 10px; font-size: 15px; font-weight: 600; cursor: pointer; }
-.wd-add.in { background: #eee; color: #111; }
+.wd-id { color: #777; font-weight: 500; margin-right: 4px; }
+.wd-add { width: 100%; min-height: 44px; margin: 0 0 8px; border: 2px solid #111; background: #fff; color: #111; border-radius: 10px; font-size: 15px; font-weight: 600; cursor: pointer; }
+.wd-add.in { background: #111; color: #fff; }
 .wd-chips { display: flex; flex-wrap: wrap; gap: 5px; }
-.chip { border: 1px solid #444; background: #222; color: #eee; border-radius: 999px; padding: 4px 10px; font-size: 12px; cursor: pointer; min-height: 28px; }
-.chip.focus { background: #1a1a1a; border-style: dashed; }
-.chip.setting.field { background: #16351c; border-color: #2f6a3a; }
-.chip.setting.gym { background: #1a2740; border-color: #3a5a8a; }
-.chip.setting.either { background: #3a3418; border-color: #6a5c28; }
-.chip.on { background: #eee; color: #111; border-color: #eee; border-style: solid; }
-.wd-credit { font-size: 12px; color: #aaa; margin: 6px 0 0; }
-.wd-credit a { color: #8ab4f8; }
+.chip { border: 1px solid #ddd; background: #f4f4f4; color: #222; border-radius: 999px; padding: 4px 10px; font-size: 12px; cursor: pointer; min-height: 28px; }
+.chip.focus { background: #fff; border-style: dashed; }
+.chip.setting.field { background: #e3f3e6; border-color: #b7dfbf; }
+.chip.setting.gym { background: #e6eefb; border-color: #bcd0f3; }
+.chip.setting.either { background: #f3f0e3; border-color: #e0d7b0; }
+.chip.on { background: #111; color: #fff; border-color: #111; border-style: solid; }
+.wd-credit { font-size: 12px; color: #555; margin: 6px 0 0; }
+.wd-credit a { color: #0b57d0; }
 .wd-note { color: #888; }
 .wd-details { font-size: 13px; margin-top: 4px; }
-.wd-details summary { cursor: pointer; color: #bbb; }
+.wd-details summary { cursor: pointer; color: #444; }
 .wd-details ul { padding-left: 18px; margin: 4px 0; }
 
-.wd-btn { min-height: 44px; padding: 8px 14px; border: 1px solid #444; border-radius: 10px; background: #1c1c1c; color: #eee; font-size: 15px; cursor: pointer; }
+.wd-btn { min-height: 44px; padding: 8px 14px; border: 1px solid #111; border-radius: 10px; background: #fff; color: #111; font-size: 15px; cursor: pointer; }
 .wd-btn:disabled { opacity: .4; cursor: default; }
-.wd-btn.danger { border-color: #ff8a80; color: #ff8a80; }
-.wd-btn.ghost { border-color: #444; }
+.wd-btn.danger { border-color: #b3261e; color: #b3261e; }
+.wd-btn.ghost { border-color: #ccc; }
 .wd-primary { min-height: 48px; padding: 10px 18px; border: 0; border-radius: 12px; background: #0b57d0; color: #fff; font-size: 16px; font-weight: 700; cursor: pointer; flex: 1; }
 .wd-wk { max-width: 640px; margin: 0 auto; }
 .wd-wk-meta { display: flex; flex-direction: column; gap: 10px; margin: 8px 0 14px; }
-.wd-field { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #aaa; }
-.wd-field input, .wd-note-input { padding: 10px; font-size: 16px; border: 1px solid #444; border-radius: 8px; width: 100%; box-sizing: border-box; background: #1c1c1c; color: #eee; }
+.wd-field { display: flex; flex-direction: column; gap: 4px; font-size: 13px; color: #555; }
+.wd-field input, .wd-note-input { padding: 10px; font-size: 16px; border: 1px solid #ccc; border-radius: 8px; width: 100%; box-sizing: border-box; }
 .wd-wk-actions { display: flex; flex-wrap: wrap; gap: 8px; }
-.wd-progress { height: 6px; background: #333; border-radius: 999px; overflow: hidden; }
+.wd-progress { height: 6px; background: #e5e5e5; border-radius: 999px; overflow: hidden; }
 .wd-progress span { display: block; height: 100%; background: #1a8f3c; }
 .wd-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 22px; }
-.wd-item { border: 1px solid #333; border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 10px; }
+.wd-item { border: 1px solid #e5e5e5; border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 10px; }
 .wd-item.done { opacity: .6; }
 .wd-item .wd-media { width: min(100%, 360px); align-self: center; }
 .wd-item-head { display: flex; align-items: center; gap: 10px; }
 .wd-item-head .wd-title { margin: 0; }
-.wd-num { flex: none; min-width: 38px; text-align: center; background: #eee; color: #111; border-radius: 999px; padding: 5px 8px; font-weight: 700; font-size: 14px; }
+.wd-num { flex: none; min-width: 38px; text-align: center; background: #111; color: #fff; border-radius: 999px; padding: 5px 8px; font-weight: 700; font-size: 14px; }
 .wd-done { display: flex; align-items: center; gap: 10px; min-height: 44px; font-size: 16px; font-weight: 600; cursor: pointer; }
 .wd-done input { width: 26px; height: 26px; }
 .wd-ctrl { display: flex; flex-wrap: wrap; gap: 8px; }
 .wd-ctrl .wd-btn { flex: 1 1 90px; }
 .wd-equip, .wd-desc { font-size: 14px; margin: 0; }
 .wd-cues { font-size: 14px; margin: 0; padding-left: 20px; }
-.wd-saved { margin-top: 28px; border-top: 1px solid #333; padding-top: 12px; }
+.wd-saved { margin-top: 28px; border-top: 1px solid #e5e5e5; padding-top: 12px; }
 .wd-saved h2 { font-size: 17px; margin: 0 0 8px; }
 .wd-saved ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px; }
 .wd-saved li { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
 .wd-saved-name { flex: 1 1 160px; min-width: 0; overflow-wrap: anywhere; }
-.wd-muted { color: #aaa; font-size: 14px; }
+.wd-muted { color: #777; font-size: 14px; }
 
-.wd-cart { position: fixed; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); z-index: 20; }
-.wd-cart-pill { min-height: 44px; padding: 8px 16px; border: 0; border-radius: 999px; background: #eee; color: #111; font-size: 15px; font-weight: 700; cursor: pointer; box-shadow: 0 4px 14px rgba(0,0,0,.28); white-space: nowrap; }
-.wd-cart.open { width: min(340px, calc(100vw - 24px)); max-height: min(70vh, 560px); display: flex; flex-direction: column; gap: 8px; background: #111; color: inherit; border: 1px solid #333; border-radius: 14px; padding: 10px 12px; box-shadow: 0 6px 24px rgba(0,0,0,.22); }
-.wd-cart-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 16px; }
-.wd-cart-min { min-height: 40px; padding: 6px 10px; border: 1px solid #444; border-radius: 999px; background: #1c1c1c; color: #eee; font-size: 14px; cursor: pointer; }
-.wd-cart-empty { margin: 4px 0; }
-.wd-cart-list { list-style: none; margin: 0; padding: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 4px; min-height: 0; }
-.wd-cart-list li { display: flex; align-items: center; gap: 6px; border-bottom: 1px solid #333; padding: 2px 0; }
-.wd-cart-num { flex: none; min-width: 22px; text-align: center; font-weight: 700; font-size: 13px; color: #aaa; }
-.wd-cart-name { flex: 1 1 auto; min-width: 0; font-size: 14px; overflow-wrap: anywhere; }
-.wd-cart-ico { flex: none; width: 40px; height: 40px; border: 1px solid #444; border-radius: 8px; background: #1c1c1c; color: #eee; font-size: 17px; cursor: pointer; }
-.wd-cart-ico:disabled { opacity: .35; cursor: default; }
-.wd-cart-ico.danger { color: #ff8a80; border-color: #ff8a80; }
-.wd-cart-actions { display: flex; gap: 8px; }
-.wd-cart-actions .wd-btn { flex: 1; min-height: 40px; }
-.wd-cart-start { width: 100%; flex: none; }
-.wd-cart-start:disabled { opacity: .45; cursor: default; }
-.wd-toast { position: absolute; right: 0; bottom: 100%; margin: 0 0 8px; background: #eee; color: #111; font-size: 14px; padding: 8px 14px; border-radius: 999px; white-space: nowrap; max-width: 92vw; overflow: hidden; text-overflow: ellipsis; }
+.wd-wp { position: fixed; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); z-index: 20; }
+.wd-wp-pill { min-height: 44px; padding: 8px 16px; border: 0; border-radius: 999px; background: #111; color: #fff; font-size: 15px; font-weight: 700; cursor: pointer; box-shadow: 0 4px 14px rgba(0,0,0,.28); white-space: nowrap; }
+.wd-wp.open { width: min(340px, calc(100vw - 24px)); max-height: min(70vh, 560px); display: flex; flex-direction: column; gap: 8px; background: #fff; color: inherit; border: 1px solid #ccc; border-radius: 14px; padding: 10px 12px; box-shadow: 0 6px 24px rgba(0,0,0,.22); }
+.wd-wp-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 16px; }
+.wd-wp-min { min-height: 40px; padding: 6px 10px; border: 1px solid #ccc; border-radius: 999px; background: #fff; color: inherit; font-size: 14px; cursor: pointer; }
+.wd-wp-empty { margin: 4px 0; }
+.wd-wp-list { list-style: none; margin: 0; padding: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 4px; min-height: 0; }
+.wd-wp-list li { display: flex; align-items: center; gap: 6px; border-bottom: 1px solid #eee; padding: 2px 0; }
+.wd-wp-num { flex: none; min-width: 22px; text-align: center; font-weight: 700; font-size: 13px; color: #555; }
+.wd-wp-name { flex: 1 1 auto; min-width: 0; font-size: 14px; overflow-wrap: anywhere; }
+.wd-wp-ico { flex: none; width: 40px; height: 40px; border: 1px solid #ccc; border-radius: 8px; background: #fff; color: inherit; font-size: 17px; cursor: pointer; }
+.wd-wp-ico:disabled { opacity: .35; cursor: default; }
+.wd-wp-ico.danger { color: #b3261e; border-color: #e3b3af; }
+.wd-wp-actions { display: flex; gap: 8px; }
+.wd-wp-actions .wd-btn { flex: 1; min-height: 40px; }
+.wd-wp-start { width: 100%; flex: none; }
+.wd-wp-start:disabled { opacity: .45; cursor: default; }
+.wd-toast { position: absolute; right: 0; bottom: 100%; margin: 0 0 8px; background: #111; color: #fff; font-size: 14px; padding: 8px 14px; border-radius: 999px; white-space: nowrap; max-width: 92vw; overflow: hidden; text-overflow: ellipsis; }
 .wd-toast:empty { display: none; }
 .wd-toast-float { position: fixed; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom, 0px)); z-index: 21; }
+
+@media (prefers-color-scheme: dark) {
+  .wd { color: #eee; }
+  .wd-sticky, .wd-wp.open { background: #111; border-color: #333; }
+  .wd-wp-pill { background: #eee; color: #111; }
+  .wd-wp-min, .wd-wp-ico { background: #1c1c1c; color: #eee; border-color: #444; }
+  .wd-wp-ico.danger { color: #ff8a80; border-color: #ff8a80; }
+  .wd-wp-list li { border-color: #333; }
+  .wd-hbtn { background: #1c1c1c; color: #eee; border-color: #444; }
+  .wd-hbtn.primary { background: #8ab4f8; border-color: #8ab4f8; color: #111; }
+  .wd-hbtn.on { background: #eee; color: #111; }
+  .wd-select-hint { background: #1b263b; color: #cfe0ff; }
+  .wd-search, .wd-seg, .wd-seg button, .wd-ms-btn, .wd-ms-panel, .wd-ms-search, .wd-mode button, .wd-btn, .wd-field input, .wd-note-input, .wd-add { background: #1c1c1c; color: #eee; border-color: #444; }
+  .wd-seg button.on, .wd-mode button.on { background: #eee; color: #111; }
+  .wd-ms-btn.has { border-color: #eee; }
+  .wd-badge { background: #eee; color: #111; }
+  .wd-opt.on { background: #2a2a2a; }
+  .wd-opt-count { color: #aaa; }
+  .chip { background: #222; color: #eee; border-color: #444; }
+  .chip.on { background: #eee; color: #111; border-color: #eee; }
+  .wd-add.in { background: #eee; color: #111; }
+  .wd-btn.danger { color: #ff8a80; border-color: #ff8a80; }
+  .wd-credit, .wd-count, .wd-id, .wd-muted, .wd-field { color: #aaa; }
+  .wd-item, .wd-saved { border-color: #333; }
+  .wd-num { background: #eee; color: #111; }
+  .wd-progress { background: #333; }
+  .wd-link, .wd-credit a { color: #8ab4f8; }
+}
 `;
