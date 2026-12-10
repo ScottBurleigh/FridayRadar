@@ -4855,5 +4855,49 @@
   "height": 854,
   "thumb_width": 240,
   "thumb_height": 426
+ },
+ {
+  "id": "123",
+  "name": "Contrast Trap Bar Deadlift to Box Jump",
+  "setting": "gym",
+  "category": "strength",
+  "equipment": [
+   "trap bar",
+   "weight plates",
+   "plyo boxes"
+  ],
+  "equipment_raw": [
+   "trap bar (loaded with weight plates)",
+   "plyo boxes (stacked, black)"
+  ],
+  "focus": [
+   "contrast training",
+   "explosive hip extension",
+   "posterior chain",
+   "lower-body power",
+   "box jump"
+  ],
+  "description": "Caption: \"🔥😲Explosive Contrast Trap Bar Deadlift to Box Jump @deestroying ....\" with the hashtags #contrasttraining #trapbardeadlift #boxjump. Filmed side-on in an indoor weight room. The post is a single continuous shot with no cuts, wipes, title card or outro card, and shows one contrast set: a loaded trap-bar deadlift followed immediately by a box jump. Seen from the side, the athlete sets up inside a loaded trap bar next to a tall stack of black plyo boxes, performs several explosive trap-bar deadlift reps, stands tall, then drops the bar, loads his hips and jumps forward onto the plyo box, landing in a balanced athletic position and standing tall on the box. After holding on the box for a few seconds he steps down and walks toward the camera; that step-down and walk-off (source frames 434–541) is trimmed from the clip.",
+  "coaching_cues": [
+   "Set your hips, brace your core and keep a flat back before each pull",
+   "Drive through the floor and extend the hips explosively to stand tall",
+   "Drop the bar under control, then load the hips and swing the arms for the box jump",
+   "Land softly on the box with bent knees and stand tall to finish"
+  ],
+  "duration_s": 14.467,
+  "duration_label": "0:14",
+  "credit": "Shea Pierre | Speed & Performance Coach",
+  "handle": "@pierreseliteperformance",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/p/ByifzJ9g9M2/",
+  "creator_profile_url": "https://www.instagram.com/pierreseliteperformance/",
+  "credit_url": "https://www.instagram.com/p/ByifzJ9g9M2/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/123.mp4",
+  "thumb": "/workout-drills/thumbs/123.jpg",
+  "width": 480,
+  "height": 270,
+  "thumb_width": 240,
+  "thumb_height": 136
  }
 ]
