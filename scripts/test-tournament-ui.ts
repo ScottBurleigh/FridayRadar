@@ -175,7 +175,7 @@ function checkAges() {
   );
   assert.equal(
     ageLine(byName("Santa Bowl 2026")),
-    "8U, 9U, 10U, 11U, 12U, 13U, 14U, HS (girls: 10U, 12U, 14U, HS)",
+    "7U–18U",
   );
   assert.equal(
     ageLine(byName("2027 Kickoff Classic Tournament")),

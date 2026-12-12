@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-09T07:08:09",
+  "generated": "2026-12-12T07:04:38",
   "window": [
-    "2026-12-09",
-    "2027-07-09"
+    "2026-12-12",
+    "2027-07-12"
   ],
   "count": 129,
   "tournaments": [
@@ -17,7 +17,7 @@
       "venue": "Dallas, TX, USA",
       "sport": "Football (5v5 Flag)",
       "age_groups": "7u to 18u",
-      "divisions": "Boy's 8U 5v5; Girl's 8U 5v5; Boy's 10U 5v5; Girl's 10U 5v5; Boy's 12U 5v5; Girl's 12U 5v5; Boy's 14U 5v5 (Full); Girl's 14U 5v5; Boy's 16U 5v5; Girl's 16U 5v5; Boy's 18U 5v5 (Full); Girl's 18U 5v5",
+      "divisions": "Boy's 8U 5v5; Girl's 8U 5v5; Boy's 10U 5v5 (Full); Girl's 10U 5v5; Boy's 12U 5v5; Girl's 12U 5v5; Boy's 14U 5v5; Girl's 14U 5v5; Boy's 16U 5v5; Girl's 16U 5v5; Boy's 18U 5v5 (Full); Girl's 18U 5v5; Boy's 10U Boys USA v MEX",
       "entry_fee": "$550.00 USD per team",
       "registration_ends": "Dec 11, 2026 @ 11:55 PM",
       "organizer": "5v5 Sports",
@@ -46,32 +46,33 @@
       ],
       "open_divisions": [
         "Boy's 8U 5v5",
-        "Boy's 10U 5v5",
+        "Boy's 10U 5v5 (Full)",
         "Boy's 12U 5v5",
-        "Boy's 14U 5v5 (Full)",
+        "Boy's 14U 5v5",
         "Boy's 16U 5v5",
-        "Boy's 18U 5v5 (Full)"
+        "Boy's 18U 5v5 (Full)",
+        "Boy's 10U Boys USA v MEX"
       ]
     },
     {
-      "id": "zorts-26737",
+      "id": "flag50-zs26737",
       "category": "both",
       "state": "TX",
       "name": "Santa Bowl 2026",
       "start_date": "2026-12-12",
       "end_date": "2026-12-12",
-      "city": "Prosper",
-      "venue": "Frontier Park, Frontier Parkway, Prosper, TX, USA",
-      "sport": "Football (7v7), Football (5v5 Flag)",
+      "city": "Fort Worth",
+      "venue": "Boswell High School In Fort Worth Texas, West Bailey Boswell Road, Fort Worth, TX",
+      "sport": "Boy's Football (5v5, 7v7)",
       "age_groups": "7u to 18u",
-      "divisions": "Boy's Football (7v7) 9U; Boy's Football (7v7) 10U; Boy's Football (7v7) 11U; Boy's Football (7v7) 12U; Boy's Football (7v7) 13U; Boy's Football (7v7) 14U; Boy's Football (7v7) HS Division; Coed Football (5v5 Flag) 8U Flag; Coed Football (5v5 Flag) 10U Flag; Coed Football (5v5 Flag) 12U Flag; Girl's Football (5v5 Flag) 10U Girls; Girl's Football (5v5 Flag) 12U Girls; Girl's Football (5v5 Flag) 14U Girls; Girl's Football (5v5 Flag) HS Girls",
+      "divisions": "",
       "entry_fee": "$397.00 USD per team",
-      "registration_ends": "Dec 9, 2026 @ 11:30 PM",
+      "registration_ends": "",
       "organizer": "Gridiron Texas Elite Tournaments",
-      "contact_email": "ssmith@gridironfb.com",
-      "contact_phone": "(817) 690-8458",
-      "event_url": "https://www.zortssports.com/join/tournament/26737",
-      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/26737",
+      "contact_email": "",
+      "contact_phone": "",
+      "event_url": "https://flag50.com/tournaments/santa-bowl-2026-fort-worth-tx-zs26737",
+      "clubhouse_url": "https://www.zortssports.com/post/clubHouse?tid=26737",
       "source": "flag50+zorts",
       "sources": [
         "flag50",
@@ -80,29 +81,11 @@
       "verified": true,
       "zorts_url": "https://www.zortssports.com/join/tournament/26737",
       "flag50_url": "https://flag50.com/tournaments/santa-bowl-2026-fort-worth-tx-zs26737",
-      "also_listed_as": [
-        "https://www.zortssports.com/join/tournament/28543"
-      ],
-      "conflicts": "city differs: zorts 26737=Prosper; zorts 28543=Prosper; flag50 flag50-zs26737=Fort Worth | fee differs: zorts 26737=$397.00 USD per team; zorts 28543=$319.00 USD per team; flag50 flag50-zs26737=$397.00 USD per team",
-      "has_girls_divisions": true,
-      "girls_divisions": [
-        "Girl's Football (5v5 Flag) 10U Girls",
-        "Girl's Football (5v5 Flag) 12U Girls",
-        "Girl's Football (5v5 Flag) 14U Girls",
-        "Girl's Football (5v5 Flag) HS Girls"
-      ],
-      "open_divisions": [
-        "Boy's Football (7v7) 9U",
-        "Boy's Football (7v7) 10U",
-        "Boy's Football (7v7) 11U",
-        "Boy's Football (7v7) 12U",
-        "Boy's Football (7v7) 13U",
-        "Boy's Football (7v7) 14U",
-        "Boy's Football (7v7) HS Division",
-        "Coed Football (5v5 Flag) 8U Flag",
-        "Coed Football (5v5 Flag) 10U Flag",
-        "Coed Football (5v5 Flag) 12U Flag"
-      ]
+      "also_listed_as": [],
+      "conflicts": "linked Zorts event 26737 is not in the Zorts feed; its page says: Football (7v7), Football (5v5 Flag) Tournament - December 12, 2026",
+      "has_girls_divisions": false,
+      "girls_divisions": [],
+      "open_divisions": []
     },
     {
       "id": "zorts-28075",
@@ -117,7 +100,7 @@
       "age_groups": "6u to 12u",
       "divisions": "Coed Other 6u; Boy's Football (Tackle) 8u; Boy's Football (Tackle) 10u; Boy's Football (Tackle) 12u; Girl's Football (5v5 Flag) 8u; Girl's Football (5v5 Flag) 10u; Girl's Football (5v5 Flag) 12u",
       "entry_fee": "$300.00 USD per team",
-      "registration_ends": "Dec 9, 2026 @ 12:00 AM",
+      "registration_ends": "Dec 10, 2026 @ 12:00 AM",
       "organizer": "The CTX Sports Saga",
       "contact_email": "thectxsaga@gmail.com",
       "contact_phone": "254-410-9237",
@@ -188,10 +171,10 @@
       "city": "Fort Worth",
       "venue": "4321 East 1st Street, Fort Worth, TX, USA",
       "sport": "Football (7v7), Football (5v5 Flag)",
-      "age_groups": "6u to 18u",
-      "divisions": "Boy's Football (5v5 Flag) 6U; Boy's Football (5v5 Flag) 7U; Boy's Football (5v5 Flag) 8U; Boy's Football (5v5 Flag) 9U; Boy's Football (5v5 Flag) 10U; Boy's Football (5v5 Flag) 11U; Boy's Football (5v5 Flag) 12U; Boy's Football (5v5 Flag) 13U; Boy's Football (5v5 Flag) 14U; Boy's Football (5v5 Flag) HS; Boy's Football (5v5 Flag) 8U Air it Out; Boy's Football (5v5 Flag) 10U Air it Out; Boy's Football (5v5 Flag) 12U Air it Out; Boy's Football (5v5 Flag) 14U Air it Out; Girl's Football (5v5 Flag) 8U; Girl's Football (5v5 Flag) 10U; Girl's Football (5v5 Flag) 12U; Girl's Football (5v5 Flag) 14U; Girl's Football (5v5 Flag) 16U; Girl's Football (5v5 Flag) 18U; Girl's Football (5v5 Flag) 8U Air it Out; Girl's Football (5v5 Flag) 10U Air it Out; Girl's Football (5v5 Flag) 12U Air it Out; Girl's Football (5v5 Flag) 14U Air it Out; Girl's Football (5v5 Flag) HS Air it Out; Girl's Football (7v7) HS",
+      "age_groups": "7u to 18u",
+      "divisions": "Boy's Football (5v5 Flag) 7U (Full); Boy's Football (5v5 Flag) 8U; Boy's Football (5v5 Flag) 9U; Boy's Football (5v5 Flag) 10U; Boy's Football (5v5 Flag) 11U; Boy's Football (5v5 Flag) 12U; Boy's Football (5v5 Flag) HS; Boy's Football (5v5 Flag) 10U Air it Out; Boy's Football (5v5 Flag) 12U Air it Out (Full); Girl's Football (5v5 Flag) 12U; Girl's Football (5v5 Flag) 14U; Girl's Football (5v5 Flag) 16U; Girl's Football (5v5 Flag) 18U; Girl's Football (5v5 Flag) HS Air it Out; Girl's Football (7v7) HS",
       "entry_fee": "$425.00 USD per team",
-      "registration_ends": "Dec 9, 2026 @ 11:55 PM",
+      "registration_ends": "Dec 11, 2026 @ 11:55 PM",
       "organizer": "Rise Up Flag Football",
       "contact_email": "cassie@riseupflagfootball.com",
       "contact_phone": "8177132129",
@@ -209,34 +192,23 @@
       "conflicts": "",
       "has_girls_divisions": true,
       "girls_divisions": [
-        "Girl's Football (5v5 Flag) 8U",
-        "Girl's Football (5v5 Flag) 10U",
         "Girl's Football (5v5 Flag) 12U",
         "Girl's Football (5v5 Flag) 14U",
         "Girl's Football (5v5 Flag) 16U",
         "Girl's Football (5v5 Flag) 18U",
-        "Girl's Football (5v5 Flag) 8U Air it Out",
-        "Girl's Football (5v5 Flag) 10U Air it Out",
-        "Girl's Football (5v5 Flag) 12U Air it Out",
-        "Girl's Football (5v5 Flag) 14U Air it Out",
         "Girl's Football (5v5 Flag) HS Air it Out",
         "Girl's Football (7v7) HS"
       ],
       "open_divisions": [
-        "Boy's Football (5v5 Flag) 6U",
-        "Boy's Football (5v5 Flag) 7U",
+        "Boy's Football (5v5 Flag) 7U (Full)",
         "Boy's Football (5v5 Flag) 8U",
         "Boy's Football (5v5 Flag) 9U",
         "Boy's Football (5v5 Flag) 10U",
         "Boy's Football (5v5 Flag) 11U",
         "Boy's Football (5v5 Flag) 12U",
-        "Boy's Football (5v5 Flag) 13U",
-        "Boy's Football (5v5 Flag) 14U",
         "Boy's Football (5v5 Flag) HS",
-        "Boy's Football (5v5 Flag) 8U Air it Out",
         "Boy's Football (5v5 Flag) 10U Air it Out",
-        "Boy's Football (5v5 Flag) 12U Air it Out",
-        "Boy's Football (5v5 Flag) 14U Air it Out"
+        "Boy's Football (5v5 Flag) 12U Air it Out (Full)"
       ]
     },
     {
@@ -315,7 +287,7 @@
       "id": "zorts-28806",
       "category": "7v7",
       "state": "TX",
-      "name": "Up The Score 7v7 Holiday Shootout",
+      "name": "UTS7",
       "start_date": "2026-12-19",
       "end_date": "2026-12-20",
       "city": "Fort Worth",
@@ -324,7 +296,7 @@
       "age_groups": "8u to 18u",
       "divisions": "",
       "entry_fee": "$350.00 USD per team",
-      "registration_ends": "Dec 20, 2026 @ 12:00 AM",
+      "registration_ends": "Dec 17, 2026 @ 11:00 PM",
       "organizer": "Up The Score",
       "contact_email": "Upthescorebusiness@gmail.com",
       "contact_phone": "214-872-0807",
@@ -686,7 +658,7 @@
       "venue": "AT&T Stadium Tours, AT&T Way, Arlington, TX, USA",
       "sport": "Football (5v5 Flag)",
       "age_groups": "5u to 18u",
-      "divisions": "Boy's 5U; Boy's 6U (Full); Boy's 7U (Full); Boy's 8U; Boy's 9U; Boy's 10U; Boy's 11U (Full); Boy's 12U; Boy's 13U (Full); Boy's 14U; Girl's 8UG (Full); Girl's 10UG (Full); Girl's 12UG (Full); Girl's 14UG; Girl's HSG",
+      "divisions": "Boy's 5U; Boy's 6U (Full); Boy's 7U (Full); Boy's 8U; Boy's 9U (Full); Boy's 10U (Full); Boy's 11U (Full); Boy's 12U (Full); Boy's 13U (Full); Boy's 14U; Girl's 8UG (Full); Girl's 10UG (Full); Girl's 12UG; Girl's 14UG; Girl's HSG",
       "entry_fee": "$495.00 USD per team",
       "registration_ends": "Jan 10, 2027 @ 12:00 AM",
       "organizer": "FlagFootballX",
@@ -708,7 +680,7 @@
       "girls_divisions": [
         "Girl's 8UG (Full)",
         "Girl's 10UG (Full)",
-        "Girl's 12UG (Full)",
+        "Girl's 12UG",
         "Girl's 14UG",
         "Girl's HSG"
       ],
@@ -717,10 +689,10 @@
         "Boy's 6U (Full)",
         "Boy's 7U (Full)",
         "Boy's 8U",
-        "Boy's 9U",
-        "Boy's 10U",
+        "Boy's 9U (Full)",
+        "Boy's 10U (Full)",
         "Boy's 11U (Full)",
-        "Boy's 12U",
+        "Boy's 12U (Full)",
         "Boy's 13U (Full)",
         "Boy's 14U"
       ]
