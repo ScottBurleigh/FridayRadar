@@ -1,166 +1,11 @@
 {
-  "generated": "2026-12-12T07:04:38",
+  "generated": "2026-12-13T07:17:06",
   "window": [
-    "2026-12-12",
-    "2027-07-12"
+    "2026-12-13",
+    "2027-07-13"
   ],
-  "count": 129,
+  "count": 125,
   "tournaments": [
-    {
-      "id": "zorts-26812",
-      "category": "flag",
-      "state": "TX",
-      "name": "INT'L SUPERFLAG INVITATIONAL December 12-13, 2026",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-13",
-      "city": "Dallas",
-      "venue": "Dallas, TX, USA",
-      "sport": "Football (5v5 Flag)",
-      "age_groups": "7u to 18u",
-      "divisions": "Boy's 8U 5v5; Girl's 8U 5v5; Boy's 10U 5v5 (Full); Girl's 10U 5v5; Boy's 12U 5v5; Girl's 12U 5v5; Boy's 14U 5v5; Girl's 14U 5v5; Boy's 16U 5v5; Girl's 16U 5v5; Boy's 18U 5v5 (Full); Girl's 18U 5v5; Boy's 10U Boys USA v MEX",
-      "entry_fee": "$550.00 USD per team",
-      "registration_ends": "Dec 11, 2026 @ 11:55 PM",
-      "organizer": "5v5 Sports",
-      "contact_email": "isi@5v5sports.com",
-      "contact_phone": "972-701-2162",
-      "event_url": "https://www.zortssports.com/join/tournament/26812",
-      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/26812",
-      "source": "flag50+zorts",
-      "sources": [
-        "flag50",
-        "zorts"
-      ],
-      "verified": true,
-      "zorts_url": "https://www.zortssports.com/join/tournament/26812",
-      "flag50_url": "https://flag50.com/tournaments/int-l-superflag-invitational-december-12-13-2026-dallas-tx-zs26812",
-      "also_listed_as": [],
-      "conflicts": "Flag50 marks a listing as adult (isAdult)",
-      "has_girls_divisions": true,
-      "girls_divisions": [
-        "Girl's 8U 5v5",
-        "Girl's 10U 5v5",
-        "Girl's 12U 5v5",
-        "Girl's 14U 5v5",
-        "Girl's 16U 5v5",
-        "Girl's 18U 5v5"
-      ],
-      "open_divisions": [
-        "Boy's 8U 5v5",
-        "Boy's 10U 5v5 (Full)",
-        "Boy's 12U 5v5",
-        "Boy's 14U 5v5",
-        "Boy's 16U 5v5",
-        "Boy's 18U 5v5 (Full)",
-        "Boy's 10U Boys USA v MEX"
-      ]
-    },
-    {
-      "id": "flag50-zs26737",
-      "category": "both",
-      "state": "TX",
-      "name": "Santa Bowl 2026",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "city": "Fort Worth",
-      "venue": "Boswell High School In Fort Worth Texas, West Bailey Boswell Road, Fort Worth, TX",
-      "sport": "Boy's Football (5v5, 7v7)",
-      "age_groups": "7u to 18u",
-      "divisions": "",
-      "entry_fee": "$397.00 USD per team",
-      "registration_ends": "",
-      "organizer": "Gridiron Texas Elite Tournaments",
-      "contact_email": "",
-      "contact_phone": "",
-      "event_url": "https://flag50.com/tournaments/santa-bowl-2026-fort-worth-tx-zs26737",
-      "clubhouse_url": "https://www.zortssports.com/post/clubHouse?tid=26737",
-      "source": "flag50+zorts",
-      "sources": [
-        "flag50",
-        "zorts"
-      ],
-      "verified": true,
-      "zorts_url": "https://www.zortssports.com/join/tournament/26737",
-      "flag50_url": "https://flag50.com/tournaments/santa-bowl-2026-fort-worth-tx-zs26737",
-      "also_listed_as": [],
-      "conflicts": "linked Zorts event 26737 is not in the Zorts feed; its page says: Football (7v7), Football (5v5 Flag) Tournament - December 12, 2026",
-      "has_girls_divisions": false,
-      "girls_divisions": [],
-      "open_divisions": []
-    },
-    {
-      "id": "zorts-28075",
-      "category": "flag",
-      "state": "TX",
-      "name": "The CTX Holiday Bowl",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-13",
-      "city": "",
-      "venue": "Texas, USA",
-      "sport": "Football (5v5 Flag), Football (Tackle), 11V11 FLAG FOOTBALL",
-      "age_groups": "6u to 12u",
-      "divisions": "Coed Other 6u; Boy's Football (Tackle) 8u; Boy's Football (Tackle) 10u; Boy's Football (Tackle) 12u; Girl's Football (5v5 Flag) 8u; Girl's Football (5v5 Flag) 10u; Girl's Football (5v5 Flag) 12u",
-      "entry_fee": "$300.00 USD per team",
-      "registration_ends": "Dec 10, 2026 @ 12:00 AM",
-      "organizer": "The CTX Sports Saga",
-      "contact_email": "thectxsaga@gmail.com",
-      "contact_phone": "254-410-9237",
-      "event_url": "https://www.zortssports.com/join/tournament/28075",
-      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/28075",
-      "source": "zorts",
-      "sources": [
-        "zorts"
-      ],
-      "verified": false,
-      "zorts_url": "https://www.zortssports.com/join/tournament/28075",
-      "flag50_url": "",
-      "also_listed_as": [],
-      "conflicts": "",
-      "has_girls_divisions": true,
-      "girls_divisions": [
-        "Girl's Football (5v5 Flag) 8u",
-        "Girl's Football (5v5 Flag) 10u",
-        "Girl's Football (5v5 Flag) 12u"
-      ],
-      "open_divisions": [
-        "Coed Other 6u",
-        "Boy's Football (Tackle) 8u",
-        "Boy's Football (Tackle) 10u",
-        "Boy's Football (Tackle) 12u"
-      ]
-    },
-    {
-      "id": "flag50-zs27601",
-      "category": "flag",
-      "state": "TX",
-      "name": "Toys for tots flag football tournament",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-13",
-      "city": "Lubbock",
-      "venue": "Lubbock, TX",
-      "sport": "Coed Football (5v5)",
-      "age_groups": "4u to 17u",
-      "divisions": "",
-      "entry_fee": "$0.00 USD per team",
-      "registration_ends": "",
-      "organizer": "FLAG LIFE",
-      "contact_email": "",
-      "contact_phone": "",
-      "event_url": "https://flag50.com/tournaments/toys-for-tots-flag-football-tournament-lubbock-tx-zs27601",
-      "clubhouse_url": "https://www.zortssports.com/post/clubHouse?tid=27601",
-      "source": "flag50+zorts",
-      "sources": [
-        "flag50",
-        "zorts"
-      ],
-      "verified": true,
-      "zorts_url": "https://www.zortssports.com/join/tournament/27601",
-      "flag50_url": "https://flag50.com/tournaments/toys-for-tots-flag-football-tournament-lubbock-tx-zs27601",
-      "also_listed_as": [],
-      "conflicts": "linked Zorts event 27601 is not in the Zorts feed; its page says: Football (5v5 Flag) Tournament - December 13, 2026 | start date differs: flag50=2026-12-12; zorts page=2026-12-13",
-      "has_girls_divisions": false,
-      "girls_divisions": [],
-      "open_divisions": []
-    },
     {
       "id": "zorts-27346",
       "category": "flag",
@@ -172,7 +17,7 @@
       "venue": "4321 East 1st Street, Fort Worth, TX, USA",
       "sport": "Football (7v7), Football (5v5 Flag)",
       "age_groups": "7u to 18u",
-      "divisions": "Boy's Football (5v5 Flag) 7U (Full); Boy's Football (5v5 Flag) 8U; Boy's Football (5v5 Flag) 9U; Boy's Football (5v5 Flag) 10U; Boy's Football (5v5 Flag) 11U; Boy's Football (5v5 Flag) 12U; Boy's Football (5v5 Flag) HS; Boy's Football (5v5 Flag) 10U Air it Out; Boy's Football (5v5 Flag) 12U Air it Out (Full); Girl's Football (5v5 Flag) 12U; Girl's Football (5v5 Flag) 14U; Girl's Football (5v5 Flag) 16U; Girl's Football (5v5 Flag) 18U; Girl's Football (5v5 Flag) HS Air it Out; Girl's Football (7v7) HS",
+      "divisions": "Boy's Football (5v5 Flag) 7U; Boy's Football (5v5 Flag) 8U; Boy's Football (5v5 Flag) 9U; Boy's Football (5v5 Flag) 10U; Boy's Football (5v5 Flag) 11U; Boy's Football (5v5 Flag) 12U; Boy's Football (5v5 Flag) HS; Boy's Football (5v5 Flag) 10U Air it Out; Boy's Football (5v5 Flag) 12U Air it Out (Full); Girl's Football (5v5 Flag) 12U; Girl's Football (5v5 Flag) 14U; Girl's Football (5v5 Flag) 16U; Girl's Football (5v5 Flag) 18U; Girl's Football (5v5 Flag) HS Air it Out; Girl's Football (7v7) HS",
       "entry_fee": "$425.00 USD per team",
       "registration_ends": "Dec 11, 2026 @ 11:55 PM",
       "organizer": "Rise Up Flag Football",
@@ -200,7 +45,7 @@
         "Girl's Football (7v7) HS"
       ],
       "open_divisions": [
-        "Boy's Football (5v5 Flag) 7U (Full)",
+        "Boy's Football (5v5 Flag) 7U",
         "Boy's Football (5v5 Flag) 8U",
         "Boy's Football (5v5 Flag) 9U",
         "Boy's Football (5v5 Flag) 10U",
@@ -325,8 +170,8 @@
       "city": "Fort Worth",
       "venue": "North Crowley High School, South Hulen Street, Fort Worth, TX, USA",
       "sport": "Football (7v7), Football (5v5 Flag)",
-      "age_groups": "5u to 18u",
-      "divisions": "Boy's Football (7v7) 5u to 18u; Girl's Football (5v5 Flag) 8u to 18u",
+      "age_groups": "4u to 18u",
+      "divisions": "Boy's Football (7v7) 18U HS; Girl's Football (5v5 Flag) 18U HS; Boy's Football (7v7) 15U; Girl's Football (5v5 Flag) 14U; Girl's Football (5v5 Flag) 12U; Girl's Football (5v5 Flag) 10U; Boy's Football (7v7) 10U; Boy's Football (7v7) 14U; Boy's Football (7v7) 13U; Boy's Football (7v7) 12U; Boy's Football (7v7) 8U",
       "entry_fee": "$100.00 USD per team",
       "registration_ends": "Dec 18, 2026 @ 12:00 AM",
       "organizer": "Xtreme Sports",
@@ -345,10 +190,19 @@
       "conflicts": "",
       "has_girls_divisions": true,
       "girls_divisions": [
-        "Girl's Football (5v5 Flag) 8u to 18u"
+        "Girl's Football (5v5 Flag) 18U HS",
+        "Girl's Football (5v5 Flag) 14U",
+        "Girl's Football (5v5 Flag) 12U",
+        "Girl's Football (5v5 Flag) 10U"
       ],
       "open_divisions": [
-        "Boy's Football (7v7) 5u to 18u"
+        "Boy's Football (7v7) 18U HS",
+        "Boy's Football (7v7) 15U",
+        "Boy's Football (7v7) 10U",
+        "Boy's Football (7v7) 14U",
+        "Boy's Football (7v7) 13U",
+        "Boy's Football (7v7) 12U",
+        "Boy's Football (7v7) 8U"
       ]
     },
     {
