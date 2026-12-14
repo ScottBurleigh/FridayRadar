@@ -1467,17 +1467,75 @@ def stored_schedule_url(school: dict) -> str | None:
     return None
 
 
-def next_page_props(html: str) -> dict | None:
-    """Parse __NEXT_DATA__ from the HTML. Contests live on props.pageProps."""
-    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', html or "", re.S)
-    if not m:
+def _json_value_after(text: str, key: str):
+    """Decode the JSON value of `"key":` inside an RSC flight string."""
+    needle = f'"{key}":'
+    p = text.find(needle)
+    if p < 0:
         return None
-    raw = m.group(1).replace("\n", "").replace("\r", "")
+    p += len(needle)
     try:
-        data = json.loads(raw)
+        val, _ = json.JSONDecoder().raw_decode(text, p)
     except json.JSONDecodeError:
         return None
-    return (data.get("props") or {}).get("pageProps") or data.get("pageProps") or None
+    return val
+
+
+def rsc_page_props(html: str) -> dict | None:
+    """MaxPreps schedule pages (late 2026) put contests in self.__next_f, not __NEXT_DATA__."""
+    if not html or "self.__next_f.push" not in html:
+        return None
+    dec = json.JSONDecoder()
+    idx = 0
+    text = ""
+    while True:
+        idx = html.find("self.__next_f.push(", idx)
+        if idx < 0:
+            break
+        start = html.find("[", idx)
+        if start < 0:
+            break
+        try:
+            arr, end = dec.raw_decode(html, start)
+        except json.JSONDecodeError:
+            idx += 19
+            continue
+        idx = end
+        if isinstance(arr, list) and len(arr) >= 2 and isinstance(arr[1], str) and '"contests":' in arr[1]:
+            text = arr[1]
+            break
+    if not text:
+        return None
+    contests = _json_value_after(text, "contests")
+    if not isinstance(contests, list) or not contests:
+        return None
+    team_context = _json_value_after(text, "teamContext")
+    canonical = None
+    if isinstance(team_context, dict):
+        data = team_context.get("data") if isinstance(team_context.get("data"), dict) else {}
+        canonical = data.get("schoolCanonicalUrl") or data.get("canonicalUrl")
+    out: dict = {"contests": contests}
+    if isinstance(team_context, dict):
+        out["teamContext"] = team_context
+    if canonical:
+        out["canonicalUrl"] = canonical
+    return out
+
+
+def next_page_props(html: str) -> dict | None:
+    """Parse schedule page props. Contests live on props.pageProps or RSC __next_f."""
+    m = re.search(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', html or "", re.S)
+    if m:
+        raw = m.group(1).replace("\n", "").replace("\r", "")
+        try:
+            data = json.loads(raw)
+        except json.JSONDecodeError:
+            data = None
+        if isinstance(data, dict):
+            pp = (data.get("props") or {}).get("pageProps") or data.get("pageProps")
+            if isinstance(pp, dict) and (pp.get("contests") or pp.get("teamContext")):
+                return pp
+    return rsc_page_props(html)
 
 
 def remember_team_path(mp_id: str | None, url: str | None) -> None:
@@ -1633,12 +1691,12 @@ def parse_standings_26_27(pp: dict) -> str | None:
 def fetch_schedule_html(
     url: str, school: dict, *, trust: bool = False
 ) -> tuple[list[dict], str | None] | None:
-    """GET the schedule HTML and parse contests from __NEXT_DATA__. No _next/data buildId."""
+    """GET the schedule HTML and parse contests from __NEXT_DATA__ or RSC __next_f."""
     status, html = http_get(url, timeout=28, headers=HTML_UA)
     if status != 200 or not html:
         return None
     pp = None
-    if "__NEXT_DATA__" in html:
+    if "__NEXT_DATA__" in html or "self.__next_f.push" in html:
         pp = next_page_props(html)
     elif html.startswith("{"):
         try:
