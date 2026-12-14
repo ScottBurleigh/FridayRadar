@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-13T07:17:06",
+  "generated": "2026-12-14T07:08:43",
   "window": [
-    "2026-12-13",
-    "2027-07-13"
+    "2026-12-14",
+    "2027-07-14"
   ],
-  "count": 125,
+  "count": 126,
   "tournaments": [
     {
       "id": "zorts-27346",
@@ -17,7 +17,7 @@
       "venue": "4321 East 1st Street, Fort Worth, TX, USA",
       "sport": "Football (7v7), Football (5v5 Flag)",
       "age_groups": "7u to 18u",
-      "divisions": "Boy's Football (5v5 Flag) 7U; Boy's Football (5v5 Flag) 8U; Boy's Football (5v5 Flag) 9U; Boy's Football (5v5 Flag) 10U; Boy's Football (5v5 Flag) 11U; Boy's Football (5v5 Flag) 12U; Boy's Football (5v5 Flag) HS; Boy's Football (5v5 Flag) 10U Air it Out; Boy's Football (5v5 Flag) 12U Air it Out (Full); Girl's Football (5v5 Flag) 12U; Girl's Football (5v5 Flag) 14U; Girl's Football (5v5 Flag) 16U; Girl's Football (5v5 Flag) 18U; Girl's Football (5v5 Flag) HS Air it Out; Girl's Football (7v7) HS",
+      "divisions": "Boy's Football (5v5 Flag) 7U (Full); Boy's Football (5v5 Flag) 8U; Boy's Football (5v5 Flag) 9U; Boy's Football (5v5 Flag) 10U; Boy's Football (5v5 Flag) 11U; Boy's Football (5v5 Flag) 12U; Boy's Football (5v5 Flag) 18U; Boy's Football (5v5 Flag) 10U Air it Out; Boy's Football (5v5 Flag) 12U Air it Out (Full); Girl's Football (5v5 Flag) 12U; Girl's Football (5v5 Flag) 14U; Girl's Football (5v5 Flag) 18U; Girl's Football (5v5 Flag) HS Air it Out (Full); Girl's Football (7v7) HS",
       "entry_fee": "$425.00 USD per team",
       "registration_ends": "Dec 11, 2026 @ 11:55 PM",
       "organizer": "Rise Up Flag Football",
@@ -39,19 +39,18 @@
       "girls_divisions": [
         "Girl's Football (5v5 Flag) 12U",
         "Girl's Football (5v5 Flag) 14U",
-        "Girl's Football (5v5 Flag) 16U",
         "Girl's Football (5v5 Flag) 18U",
-        "Girl's Football (5v5 Flag) HS Air it Out",
+        "Girl's Football (5v5 Flag) HS Air it Out (Full)",
         "Girl's Football (7v7) HS"
       ],
       "open_divisions": [
-        "Boy's Football (5v5 Flag) 7U",
+        "Boy's Football (5v5 Flag) 7U (Full)",
         "Boy's Football (5v5 Flag) 8U",
         "Boy's Football (5v5 Flag) 9U",
         "Boy's Football (5v5 Flag) 10U",
         "Boy's Football (5v5 Flag) 11U",
         "Boy's Football (5v5 Flag) 12U",
-        "Boy's Football (5v5 Flag) HS",
+        "Boy's Football (5v5 Flag) 18U",
         "Boy's Football (5v5 Flag) 10U Air it Out",
         "Boy's Football (5v5 Flag) 12U Air it Out (Full)"
       ]
@@ -89,6 +88,40 @@
       "open_divisions": [
         "Coed 4u to 7u",
         "Boy's Jungle kings"
+      ]
+    },
+    {
+      "id": "zorts-29225",
+      "category": "flag",
+      "state": "TX",
+      "name": "Christmas Classic",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "city": "Longview",
+      "venue": "Pine Tree Stadium, Birch Drive, Longview, TX, USA",
+      "sport": "Boy's Football (5v5 Flag)",
+      "age_groups": "Adult",
+      "divisions": "Adult",
+      "entry_fee": "",
+      "registration_ends": "",
+      "organizer": "3AM",
+      "contact_email": "arturomolina1209@gmail.com",
+      "contact_phone": "9032611392",
+      "event_url": "https://www.zortssports.com/join/tournament/29225",
+      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/29225",
+      "source": "zorts",
+      "sources": [
+        "zorts"
+      ],
+      "verified": false,
+      "zorts_url": "https://www.zortssports.com/join/tournament/29225",
+      "flag50_url": "",
+      "also_listed_as": [],
+      "conflicts": "",
+      "has_girls_divisions": false,
+      "girls_divisions": [],
+      "open_divisions": [
+        "Adult"
       ]
     },
     {
@@ -217,7 +250,7 @@
       "sport": "Boy's Football (7v7)",
       "age_groups": "7u to 18u",
       "divisions": "8U; 9U; 10U; 11U; 12U; 13U; 14U; 15U; 18U",
-      "entry_fee": "$439.00 USD per team",
+      "entry_fee": "$397.00 USD per team",
       "registration_ends": "Dec 30, 2026 @ 11:30 PM",
       "organizer": "Gridiron Texas Elite Tournaments",
       "contact_email": "ssmith@gridironfb.com",
@@ -512,7 +545,7 @@
       "venue": "AT&T Stadium Tours, AT&T Way, Arlington, TX, USA",
       "sport": "Football (5v5 Flag)",
       "age_groups": "5u to 18u",
-      "divisions": "Boy's 5U; Boy's 6U (Full); Boy's 7U (Full); Boy's 8U; Boy's 9U (Full); Boy's 10U (Full); Boy's 11U (Full); Boy's 12U (Full); Boy's 13U (Full); Boy's 14U; Girl's 8UG (Full); Girl's 10UG (Full); Girl's 12UG; Girl's 14UG; Girl's HSG",
+      "divisions": "Boy's 5U; Boy's 6U (Full); Boy's 7U (Full); Boy's 8U; Boy's 9U (Full); Boy's 10U (Full); Boy's 11U (Full); Boy's 12U (Full); Boy's 13U (Full); Boy's 14U (Full); Girl's 8UG (Full); Girl's 10UG (Full); Girl's 12UG; Girl's 14UG; Girl's HSG",
       "entry_fee": "$495.00 USD per team",
       "registration_ends": "Jan 10, 2027 @ 12:00 AM",
       "organizer": "FlagFootballX",
@@ -548,7 +581,7 @@
         "Boy's 11U (Full)",
         "Boy's 12U (Full)",
         "Boy's 13U (Full)",
-        "Boy's 14U"
+        "Boy's 14U (Full)"
       ]
     },
     {
