@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-15T07:05:49",
+  "generated": "2026-12-16T07:07:17",
   "window": [
-    "2026-12-15",
-    "2027-07-15"
+    "2026-12-16",
+    "2027-07-16"
   ],
-  "count": 128,
+  "count": 129,
   "tournaments": [
     {
       "id": "zorts-27346",
@@ -17,7 +17,7 @@
       "venue": "4321 East 1st Street, Fort Worth, TX, USA",
       "sport": "Football (7v7), Football (5v5 Flag)",
       "age_groups": "7u to 18u",
-      "divisions": "Boy's Football (5v5 Flag) 7U (Full); Boy's Football (5v5 Flag) 8U; Boy's Football (5v5 Flag) 9U; Boy's Football (5v5 Flag) 10U; Boy's Football (5v5 Flag) 11U; Boy's Football (5v5 Flag) 12U; Boy's Football (5v5 Flag) 18U; Boy's Football (5v5 Flag) 10U Air it Out; Boy's Football (5v5 Flag) 12U Air it Out (Full); Girl's Football (5v5 Flag) 12U (Full); Girl's Football (5v5 Flag) 14U; Girl's Football (5v5 Flag) 18U; Girl's Football (5v5 Flag) HS Air it Out (Full); Girl's Football (7v7) HS",
+      "divisions": "Boy's Football (5v5 Flag) 7U (Full); Boy's Football (5v5 Flag) 8U; Boy's Football (5v5 Flag) 9U; Boy's Football (5v5 Flag) 10U; Boy's Football (5v5 Flag) 11U; Boy's Football (5v5 Flag) 12U; Boy's Football (5v5 Flag) 18U; Boy's Football (5v5 Flag) 10U Air it Out; Boy's Football (5v5 Flag) 12U Air it Out (Full); Girl's Football (5v5 Flag) 12U; Girl's Football (5v5 Flag) 14U; Girl's Football (5v5 Flag) 18U; Girl's Football (5v5 Flag) HS Air it Out (Full); Girl's Football (7v7) HS",
       "entry_fee": "$425.00 USD per team",
       "registration_ends": "Dec 11, 2026 @ 11:55 PM",
       "organizer": "Rise Up Flag Football",
@@ -37,7 +37,7 @@
       "conflicts": "",
       "has_girls_divisions": true,
       "girls_divisions": [
-        "Girl's Football (5v5 Flag) 12U (Full)",
+        "Girl's Football (5v5 Flag) 12U",
         "Girl's Football (5v5 Flag) 14U",
         "Girl's Football (5v5 Flag) 18U",
         "Girl's Football (5v5 Flag) HS Air it Out (Full)",
@@ -547,7 +547,7 @@
       "venue": "AT&T Stadium Tours, AT&T Way, Arlington, TX, USA",
       "sport": "Football (5v5 Flag)",
       "age_groups": "5u to 18u",
-      "divisions": "Boy's 5U; Boy's 6U (Full); Boy's 7U (Full); Boy's 8U; Boy's 9U; Boy's 10U (Full); Boy's 11U (Full); Boy's 12U; Boy's 13U (Full); Boy's 14U (Full); Girl's 8UG (Full); Girl's 10UG (Full); Girl's 12UG; Girl's 14UG; Girl's HSG",
+      "divisions": "Boy's 5U; Boy's 6U (Full); Boy's 7U (Full); Boy's 8U; Boy's 9U (Full); Boy's 10U; Boy's 11U (Full); Boy's 12U; Boy's 13U (Full); Boy's 14U (Full); Girl's 8UG (Full); Girl's 10UG (Full); Girl's 12UG; Girl's 14UG; Girl's HSG",
       "entry_fee": "$495.00 USD per team",
       "registration_ends": "Jan 10, 2027 @ 12:00 AM",
       "organizer": "FlagFootballX",
@@ -578,8 +578,8 @@
         "Boy's 6U (Full)",
         "Boy's 7U (Full)",
         "Boy's 8U",
-        "Boy's 9U",
-        "Boy's 10U (Full)",
+        "Boy's 9U (Full)",
+        "Boy's 10U",
         "Boy's 11U (Full)",
         "Boy's 12U",
         "Boy's 13U (Full)",
@@ -963,7 +963,7 @@
       "venue": "Lubbock, TX, USA",
       "sport": "Coed Football (7v7), Football (5v5 Flag)",
       "age_groups": "4u to 15u",
-      "divisions": "Football (7v7) 8u; Football (7v7) 9u; Football (7v7) 10u; Football (7v7) 11u; Football (7v7) 12u; Football (7v7) 13u; Football (7v7) 14u; Football (7v7) 15u; Football (5v5 Flag) 4u to 5u; Football (5v5 Flag) 6u to 7u; Football (7v7) 8u to 9u; Football (5v5 Flag) 10u to 11u; Football (5v5 Flag) 12u to 13u; Football (5v5 Flag) 14u to 15u",
+      "divisions": "Football (7v7) 8u; Football (7v7) 9u; Football (7v7) 10u; Football (7v7) 11u; Football (7v7) 12u; Football (7v7) 13u; Football (7v7) 14u; Football (7v7) 15u; Football (5v5 Flag) 4u to 5u; Football (5v5 Flag) 6u to 7u; Football (7v7) 8u to 9u; Football (5v5 Flag) 10u to 11u; Football (5v5 Flag) 12u to 13u; Football (5v5 Flag) 14u to 15u; Football (5v5 Flag) 8u to 9u; Football (5v5 Flag) 8u to 9u",
       "entry_fee": "$0.00 USD per team",
       "registration_ends": "Jan 17, 2027 @ 12:00 AM",
       "organizer": "Lubbock Premier 7v7 League",
@@ -996,7 +996,9 @@
         "Football (7v7) 8u to 9u",
         "Football (5v5 Flag) 10u to 11u",
         "Football (5v5 Flag) 12u to 13u",
-        "Football (5v5 Flag) 14u to 15u"
+        "Football (5v5 Flag) 14u to 15u",
+        "Football (5v5 Flag) 8u to 9u",
+        "Football (5v5 Flag) 8u to 9u"
       ]
     },
     {
@@ -1300,42 +1302,6 @@
       ]
     },
     {
-      "id": "zorts-27212",
-      "category": "7v7",
-      "state": "TX",
-      "name": "High School Divisions Secure The Bag-Opening Day",
-      "start_date": "2027-01-30",
-      "end_date": "2027-01-31",
-      "city": "Rowlett",
-      "venue": "Rowlett, TX, USA",
-      "sport": "Boy's Football (7v7)",
-      "age_groups": "15u to 18u",
-      "divisions": "15u; 16u; 18u",
-      "entry_fee": "$495.00 USD per team",
-      "registration_ends": "Jan 26, 2027 @ 12:00 AM",
-      "organizer": "The Bullitt Experience",
-      "contact_email": "info@thebullittexperience.com",
-      "contact_phone": "214-326-7853",
-      "event_url": "https://www.zortssports.com/join/tournament/27212",
-      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/27212",
-      "source": "zorts",
-      "sources": [
-        "zorts"
-      ],
-      "verified": false,
-      "zorts_url": "https://www.zortssports.com/join/tournament/27212",
-      "flag50_url": "",
-      "also_listed_as": [],
-      "conflicts": "",
-      "has_girls_divisions": false,
-      "girls_divisions": [],
-      "open_divisions": [
-        "15u",
-        "16u",
-        "18u"
-      ]
-    },
-    {
       "id": "zorts-27903",
       "category": "7v7",
       "state": "TX",
@@ -1463,6 +1429,42 @@
       ]
     },
     {
+      "id": "zorts-27212",
+      "category": "7v7",
+      "state": "TX",
+      "name": "The Winter Freeze 5v5 Championship",
+      "start_date": "2027-01-30",
+      "end_date": "2027-01-30",
+      "city": "Rowlett",
+      "venue": "Rowlett, TX, USA",
+      "sport": "Boy's Football (7v7)",
+      "age_groups": "15u to 18u",
+      "divisions": "15u; 16u; 18u",
+      "entry_fee": "$250.00 USD per team",
+      "registration_ends": "Jan 26, 2027 @ 12:00 AM",
+      "organizer": "The Bullitt Experience",
+      "contact_email": "info@thebullittexperience.com",
+      "contact_phone": "214-966-4558",
+      "event_url": "https://www.zortssports.com/join/tournament/27212",
+      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/27212",
+      "source": "zorts",
+      "sources": [
+        "zorts"
+      ],
+      "verified": false,
+      "zorts_url": "https://www.zortssports.com/join/tournament/27212",
+      "flag50_url": "",
+      "also_listed_as": [],
+      "conflicts": "",
+      "has_girls_divisions": false,
+      "girls_divisions": [],
+      "open_divisions": [
+        "15u",
+        "16u",
+        "18u"
+      ]
+    },
+    {
       "id": "zorts-28621",
       "category": "7v7",
       "state": "TX",
@@ -1534,6 +1536,47 @@
         "10u",
         "12u",
         "14u"
+      ]
+    },
+    {
+      "id": "zorts-29280",
+      "category": "7v7",
+      "state": "TX",
+      "name": "The Bullitt 7v7 Winter Cup",
+      "start_date": "2027-01-31",
+      "end_date": "2027-01-31",
+      "city": "Rowlett",
+      "venue": "Rowlett, TX, USA",
+      "sport": "Soccer",
+      "age_groups": "8u to 14u",
+      "divisions": "Coed 8u; Boy's 10u; Boy's 12u; Boy's 14u; Girl's 10u; Girl's 12u; Girl's 14u",
+      "entry_fee": "$50.00 USD per team",
+      "registration_ends": "Jan 26, 2027 @ 12:00 AM",
+      "organizer": "The Bullitt Experience",
+      "contact_email": "info@thebullittexperience.com",
+      "contact_phone": "214-326-7853",
+      "event_url": "https://www.zortssports.com/join/tournament/29280",
+      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/29280",
+      "source": "zorts",
+      "sources": [
+        "zorts"
+      ],
+      "verified": false,
+      "zorts_url": "https://www.zortssports.com/join/tournament/29280",
+      "flag50_url": "",
+      "also_listed_as": [],
+      "conflicts": "",
+      "has_girls_divisions": true,
+      "girls_divisions": [
+        "Girl's 10u",
+        "Girl's 12u",
+        "Girl's 14u"
+      ],
+      "open_divisions": [
+        "Coed 8u",
+        "Boy's 10u",
+        "Boy's 12u",
+        "Boy's 14u"
       ]
     },
     {
@@ -3084,7 +3127,7 @@
       "venue": "1400 Uhl Road, DeSoto, TX, USA",
       "sport": "Football (7v7), Football (5v5 Flag), Football (5v5 Lineman)",
       "age_groups": "7u to 18u",
-      "divisions": "Boy's Football (7v7) 8U; Boy's Football (7v7) 9U; Boy's Football (7v7) 10U; Boy's Football (7v7) 12U; Boy's Football (7v7) MS (13U/14U); Boy's Football (7v7) 15U; Boy's Football (7v7) 18U (No Seniors); Girl's Football (5v5 Flag) 8U 5v5; Girl's Football (5v5 Flag) 10U 5v5; Girl's Football (5v5 Flag) 12U 5v5; Girl's Football (5v5 Flag) 14U 5v5; Girl's Football (5v5 Flag) HS 5v5 (No Seniors); Boy's Football (5v5 Lineman) 8U Lineman Challenge; Boy's Football (5v5 Lineman) 10U Lineman Challenge; Boy's Football (5v5 Lineman) 12U Lineman Challenge; Boy's Football (5v5 Lineman) MS (13U/14U) Lineman Challenge",
+      "divisions": "Boy's Football (7v7) 8U; Boy's Football (7v7) 9U; Boy's Football (7v7) 10U; Boy's Football (7v7) 12U; Boy's Football (7v7) 13U; Boy's Football (7v7) 14U; Boy's Football (7v7) 15U; Boy's Football (7v7) 18U (No Seniors); Girl's Football (5v5 Flag) 8U 5v5; Girl's Football (5v5 Flag) 10U 5v5; Girl's Football (5v5 Flag) 12U 5v5; Girl's Football (5v5 Flag) 14U 5v5; Girl's Football (5v5 Flag) HS 5v5 (No Seniors); Boy's Football (5v5 Lineman) 8U Lineman Challenge; Boy's Football (5v5 Lineman) 10U Lineman Challenge; Boy's Football (5v5 Lineman) 12U Lineman Challenge; Boy's Football (5v5 Lineman) MS (13U/14U) Lineman Challenge",
       "entry_fee": "$350.00 USD per team",
       "registration_ends": "Mar 9, 2027 @ 12:00 AM",
       "organizer": "AJ Sports Tournaments",
@@ -3114,7 +3157,8 @@
         "Boy's Football (7v7) 9U",
         "Boy's Football (7v7) 10U",
         "Boy's Football (7v7) 12U",
-        "Boy's Football (7v7) MS (13U/14U)",
+        "Boy's Football (7v7) 13U",
+        "Boy's Football (7v7) 14U",
         "Boy's Football (7v7) 15U",
         "Boy's Football (7v7) 18U (No Seniors)",
         "Boy's Football (5v5 Lineman) 8U Lineman Challenge",
@@ -5132,7 +5176,7 @@
       "sport": "Boy's Football (7v7)",
       "age_groups": "10u to 18u",
       "divisions": "5th Grade; 6th Grade; 7th Grade; 8th Grade; JV; Varsity",
-      "entry_fee": "$449.99 USD per team",
+      "entry_fee": "$450.00 USD per team",
       "registration_ends": "May 19, 2027 @ 12:00 AM",
       "organizer": "The LIST",
       "contact_email": "charliedcortez44@gmail.com",
