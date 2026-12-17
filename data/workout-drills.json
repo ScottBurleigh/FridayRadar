@@ -5614,5 +5614,51 @@
   "height": 854,
   "thumb_width": 240,
   "thumb_height": 426
+ },
+ {
+  "id": "141",
+  "name": "Open Field Work",
+  "setting": "field",
+  "category": "footwork/agility",
+  "equipment": [
+   "cones"
+  ],
+  "equipment_raw": [
+   "disc cones"
+  ],
+  "focus": [
+   "football angles",
+   "open field running",
+   "vision",
+   "footwork",
+   "change of direction",
+   "body control",
+   "explosiveness",
+   "making defenders miss",
+   "speed",
+   "running back"
+  ],
+  "description": "Caption: \"OPEN FIELD WORK!\" with \"When you get in space, you have to know how to make defenders miss! Working on vision, footwork, change of direction, body control, and explosiveness. It's about being able to read what's in front of you, make a decision, create separation, and get upfield. This drill translates to the game!\" and the hashtags #football #speed #agility #highschoolfootball #collegefootball. The reel is a single video. It opens with the on-screen title \"RB VISION CAMP / Developing the details.\" and shows open-field work at an RB vision camp in several reps by different players from different camera angles, with hard cuts at frames 164, 311 and 512 (30 fps) and on-screen labels that change between \"SPEED\", \"VISION + FOOTWORK + CHANGE OF DIRECTION + EXPLOSIVENESS\" and \"MAKE YOUR CUT. HIT THE GAS 🔥🔥\"; because every segment is the same open-field work, frames 0–707 are kept as one clip and the \"C1A\" logo outro (frames 708–776) is trimmed off. On a turf football field with orange disc cones marking lanes, a ball carrier starts low near the cones, accelerates into open space and reads the defenders in front of him. He makes his cut, changes direction to make the defender miss and gets upfield, while a chasing defender takes an angle and tries to run him down or dive at him. Teammates stand along the sideline watching and waiting for their turn.",
+  "coaching_cues": [
+   "Get into open space with speed",
+   "Read what's in front of you and make a decision",
+   "Make your cut, then hit the gas to create separation",
+   "Stay under control with your body and get upfield"
+  ],
+  "duration_s": 23.6,
+  "duration_label": "0:24",
+  "credit": "RB Vision | Chosen 1 Academy",
+  "handle": "@chosen1academy_",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/reel/DhA9DkQhmfT/",
+  "creator_profile_url": "https://www.instagram.com/chosen1academy_/",
+  "credit_url": "https://www.instagram.com/reel/DhA9DkQhmfT/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/141.mp4",
+  "thumb": "/workout-drills/thumbs/141.jpg",
+  "width": 480,
+  "height": 854,
+  "thumb_width": 240,
+  "thumb_height": 426
  }
 ]
