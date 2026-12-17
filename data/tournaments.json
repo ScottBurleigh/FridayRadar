@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-16T07:07:17",
+  "generated": "2026-12-17T07:11:56",
   "window": [
-    "2026-12-16",
-    "2027-07-16"
+    "2026-12-17",
+    "2027-07-17"
   ],
-  "count": 129,
+  "count": 130,
   "tournaments": [
     {
       "id": "zorts-27346",
@@ -236,6 +236,47 @@
         "Boy's Football (7v7) 13U",
         "Boy's Football (7v7) 12U",
         "Boy's Football (7v7) 8U"
+      ]
+    },
+    {
+      "id": "zorts-29312",
+      "category": "7v7",
+      "state": "TX",
+      "name": "War Pre-Tournament Event",
+      "start_date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "city": "Katy",
+      "venue": "Katy City Park, Franz Road, Katy, TX, USA",
+      "sport": "Coed Football (7v7)",
+      "age_groups": "8u to 18u",
+      "divisions": "8u; 10u; 12u; 13u; 14u; 15u; 16u; 18u",
+      "entry_fee": "$1.00 USD per team",
+      "registration_ends": "Dec 31, 2026 @ 12:00 AM",
+      "organizer": "WAR 101",
+      "contact_email": "tankjohnsonwar@icloud.com",
+      "contact_phone": "(713) 340-9609",
+      "event_url": "https://www.zortssports.com/join/tournament/29312",
+      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/29312",
+      "source": "zorts",
+      "sources": [
+        "zorts"
+      ],
+      "verified": false,
+      "zorts_url": "https://www.zortssports.com/join/tournament/29312",
+      "flag50_url": "",
+      "also_listed_as": [],
+      "conflicts": "",
+      "has_girls_divisions": false,
+      "girls_divisions": [],
+      "open_divisions": [
+        "8u",
+        "10u",
+        "12u",
+        "13u",
+        "14u",
+        "15u",
+        "16u",
+        "18u"
       ]
     },
     {
