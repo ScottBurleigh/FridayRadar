@@ -5660,5 +5660,321 @@
   "height": 854,
   "thumb_width": 240,
   "thumb_height": 426
+ },
+ {
+  "id": "142",
+  "name": "Banded Box Jump",
+  "setting": "gym",
+  "category": "plyometrics",
+  "equipment": [
+   "resistance band",
+   "plyo boxes",
+   "dumbbells"
+  ],
+  "equipment_raw": [
+   "resistance bands (yellow/tan, looped over the shoulders and anchored to dumbbells on the floor behind)",
+   "plyo boxes (two stacked wooden boxes)",
+   "dumbbells (floor anchors for the bands)"
+  ],
+  "focus": [
+   "box jump",
+   "vertical power",
+   "band resistance",
+   "accommodating resistance",
+   "explosive hip extension",
+   "landing control"
+  ],
+  "description": "The post has no caption (the embed page returns an empty caption) and no on-screen labels, so the drill name and description come from the footage. It is a 7-slide carousel of videos, one drill per slide, all filmed in an indoor gym with black rubber flooring, a rig with medicine balls and stacked wooden plyo boxes. Slide 1 (60 fps). The athlete stands in front of two stacked wooden plyo boxes, bent forward, with yellow resistance bands looped over his shoulders and running back down to dumbbells on the floor behind him. He swings his arms, drives up and jumps onto the top of the stacked boxes against the band resistance, lands in a squat, then stands tall on the boxes.",
+  "coaching_cues": [
+   "Set up with the bands looped over your shoulders and anchored behind you",
+   "Swing your arms back and load your hips",
+   "Explode up and forward onto the box against the band",
+   "Land softly in a squat and stand tall on the box"
+  ],
+  "duration_s": 2.717,
+  "duration_label": "0:03",
+  "credit": "@_ceizbeez",
+  "handle": "@_ceizbeez",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/p/Dg-YzcmlAxP/",
+  "creator_profile_url": "https://www.instagram.com/_ceizbeez/",
+  "credit_url": "https://www.instagram.com/p/Dg-YzcmlAxP/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/142.mp4",
+  "thumb": "/workout-drills/thumbs/142.jpg",
+  "width": 480,
+  "height": 640,
+  "thumb_width": 240,
+  "thumb_height": 320
+ },
+ {
+  "id": "143",
+  "name": "Band-Resisted Single-Leg Box Hops",
+  "setting": "gym",
+  "category": "plyometrics",
+  "equipment": [
+   "resistance band",
+   "plyo boxes",
+   "dumbbells"
+  ],
+  "equipment_raw": [
+   "resistance band (red, around the waist, anchored to dumbbells on the floor)",
+   "plyo boxes (two wooden boxes)",
+   "dumbbells (floor anchors for the band)"
+  ],
+  "focus": [
+   "single-leg power",
+   "box hops",
+   "reactive strength",
+   "band resistance",
+   "landing stability",
+   "balance"
+  ],
+  "description": "The post has no caption (the embed page returns an empty caption) and no on-screen labels, so the drill name and description come from the footage. It is a 7-slide carousel of videos, one drill per slide, all filmed in an indoor gym with black rubber flooring, a rig with medicine balls and stacked wooden plyo boxes. Slide 2. The athlete stands on one leg on top of a wooden plyo box, with a red resistance band around his waist running down to dumbbells on the floor and a second box beside it. Against the band he hops down off the box onto one leg on the floor, then hops straight back up onto the box, landing on the same leg and balancing. He repeats the down-and-up hops several times.",
+  "coaching_cues": [
+   "Stand tall on one leg on the box",
+   "Hop down off the box and land softly on the same leg",
+   "Absorb the landing with a slight bend in the knee and hip",
+   "Hop straight back up onto the box and stick the landing"
+  ],
+  "duration_s": 6.067,
+  "duration_label": "0:06",
+  "credit": "@_ceizbeez",
+  "handle": "@_ceizbeez",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/p/Dg-YzcmlAxP/",
+  "creator_profile_url": "https://www.instagram.com/_ceizbeez/",
+  "credit_url": "https://www.instagram.com/p/Dg-YzcmlAxP/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/143.mp4",
+  "thumb": "/workout-drills/thumbs/143.jpg",
+  "width": 480,
+  "height": 640,
+  "thumb_width": 240,
+  "thumb_height": 320
+ },
+ {
+  "id": "144",
+  "name": "Band-Resisted Lateral Bound",
+  "setting": "gym",
+  "category": "plyometrics",
+  "equipment": [
+   "resistance band",
+   "dumbbells"
+  ],
+  "equipment_raw": [
+   "resistance band (red, anchored to dumbbells on the floor)",
+   "dumbbells (floor anchors for the band)"
+  ],
+  "focus": [
+   "lateral power",
+   "single-leg landing stability",
+   "change of direction",
+   "band resistance",
+   "deceleration",
+   "explosiveness"
+  ],
+  "description": "The post has no caption (the embed page returns an empty caption) and no on-screen labels, so the drill name and description come from the footage. It is a 7-slide carousel of videos, one drill per slide, all filmed in an indoor gym with black rubber flooring, a rig with medicine balls and stacked wooden plyo boxes. Slide 3. Filmed from the front. The athlete stands facing the camera with a red resistance band anchored to dumbbells on the floor beside him. After a few small preparatory hops he loads and bounds sideways against the band, travelling across the floor, and lands low on one leg, absorbing the landing with his arms out for balance and holding the position.",
+  "coaching_cues": [
+   "Load into the outside leg before you push off",
+   "Bound sideways explosively against the band",
+   "Land on one leg and absorb the force with bent knee and hip",
+   "Stick the landing under control before resetting"
+  ],
+  "duration_s": 6.1,
+  "duration_label": "0:06",
+  "credit": "@_ceizbeez",
+  "handle": "@_ceizbeez",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/p/Dg-YzcmlAxP/",
+  "creator_profile_url": "https://www.instagram.com/_ceizbeez/",
+  "credit_url": "https://www.instagram.com/p/Dg-YzcmlAxP/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/144.mp4",
+  "thumb": "/workout-drills/thumbs/144.jpg",
+  "width": 480,
+  "height": 640,
+  "thumb_width": 240,
+  "thumb_height": 320
+ },
+ {
+  "id": "145",
+  "name": "Band-Resisted Rear-Foot-Elevated Split Stance Box Jump",
+  "setting": "gym",
+  "category": "plyometrics",
+  "equipment": [
+   "resistance band",
+   "plyo boxes",
+   "dumbbells"
+  ],
+  "equipment_raw": [
+   "resistance band (red, around the waist, anchored to dumbbells on the floor)",
+   "plyo box (rear foot elevated)",
+   "plyo box (wooden, jumped onto)",
+   "dumbbells (floor anchors for the band)"
+  ],
+  "focus": [
+   "split stance",
+   "single-leg power",
+   "box jump",
+   "band resistance",
+   "explosive hip extension",
+   "landing control"
+  ],
+  "description": "The post has no caption (the embed page returns an empty caption) and no on-screen labels, so the drill name and description come from the footage. It is a 7-slide carousel of videos, one drill per slide, all filmed in an indoor gym with black rubber flooring, a rig with medicine balls and stacked wooden plyo boxes. Slide 4. Side view. The athlete stands in a split stance with his rear foot on a plyo box behind him and a red resistance band around his waist running down to dumbbells on the floor. In front of him is a wooden plyo box. He drives off the front leg against the band and jumps up onto the wooden box, landing in a split/lunge position and repeating the jump.",
+  "coaching_cues": [
+   "Set the rear foot on the box behind you and stay tall",
+   "Load the front leg, keeping the chest up",
+   "Drive up and forward onto the box against the band",
+   "Land softly and under control on the box"
+  ],
+  "duration_s": 4.867,
+  "duration_label": "0:05",
+  "credit": "@_ceizbeez",
+  "handle": "@_ceizbeez",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/p/Dg-YzcmlAxP/",
+  "creator_profile_url": "https://www.instagram.com/_ceizbeez/",
+  "credit_url": "https://www.instagram.com/p/Dg-YzcmlAxP/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/145.mp4",
+  "thumb": "/workout-drills/thumbs/145.jpg",
+  "width": 480,
+  "height": 640,
+  "thumb_width": 240,
+  "thumb_height": 320
+ },
+ {
+  "id": "146",
+  "name": "Band-Resisted Kneeling Box Jump",
+  "setting": "gym",
+  "category": "plyometrics",
+  "equipment": [
+   "resistance band",
+   "plyo boxes",
+   "dumbbells"
+  ],
+  "equipment_raw": [
+   "resistance band (red, held in the hands, anchored to dumbbells on the floor)",
+   "plyo boxes (two stacked wooden boxes)",
+   "dumbbells (floor anchors for the band)"
+  ],
+  "focus": [
+   "starting strength",
+   "explosive jump from the knees",
+   "hip extension",
+   "box jump",
+   "band resistance"
+  ],
+  "description": "The post has no caption (the embed page returns an empty caption) and no on-screen labels, so the drill name and description come from the footage. It is a 7-slide carousel of videos, one drill per slide, all filmed in an indoor gym with black rubber flooring, a rig with medicine balls and stacked wooden plyo boxes. Slide 5. The athlete starts kneeling on the floor in front of two stacked wooden plyo boxes, holding a red resistance band that is anchored to dumbbells on the floor. He rises from the knees, drops the band, and jumps up onto the stacked boxes, landing on top and standing up.",
+  "coaching_cues": [
+   "Start kneeling tall with the hips forward",
+   "Drive the hips through to get up off the knees",
+   "Drop the band and jump explosively onto the box",
+   "Land softly in a squat and stand tall"
+  ],
+  "duration_s": 4.167,
+  "duration_label": "0:04",
+  "credit": "@_ceizbeez",
+  "handle": "@_ceizbeez",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/p/Dg-YzcmlAxP/",
+  "creator_profile_url": "https://www.instagram.com/_ceizbeez/",
+  "credit_url": "https://www.instagram.com/p/Dg-YzcmlAxP/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/146.mp4",
+  "thumb": "/workout-drills/thumbs/146.jpg",
+  "width": 480,
+  "height": 640,
+  "thumb_width": 240,
+  "thumb_height": 320
+ },
+ {
+  "id": "147",
+  "name": "Band-Resisted Standing Box Jump",
+  "setting": "gym",
+  "category": "plyometrics",
+  "equipment": [
+   "resistance band",
+   "plyo boxes",
+   "dumbbells"
+  ],
+  "equipment_raw": [
+   "resistance band (red, held in the hands, anchored to dumbbells on the floor)",
+   "plyo boxes (two stacked wooden boxes)",
+   "dumbbells (floor anchors for the band)"
+  ],
+  "focus": [
+   "box jump",
+   "vertical power",
+   "band resistance",
+   "triple extension",
+   "landing control"
+  ],
+  "description": "The post has no caption (the embed page returns an empty caption) and no on-screen labels, so the drill name and description come from the footage. It is a 7-slide carousel of videos, one drill per slide, all filmed in an indoor gym with black rubber flooring, a rig with medicine balls and stacked wooden plyo boxes. Slide 6. The athlete stands facing two stacked wooden plyo boxes, holding a red resistance band that is anchored to dumbbells on the floor. He makes small preparatory bounces against the band, drops it, and jumps up onto the stacked boxes, landing on top in a squat.",
+  "coaching_cues": [
+   "Hold the band with tension and stay athletic",
+   "Use quick prep bounces to load the legs",
+   "Drop the band and jump explosively onto the box",
+   "Land softly in a squat on top of the box"
+  ],
+  "duration_s": 4.1,
+  "duration_label": "0:04",
+  "credit": "@_ceizbeez",
+  "handle": "@_ceizbeez",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/p/Dg-YzcmlAxP/",
+  "creator_profile_url": "https://www.instagram.com/_ceizbeez/",
+  "credit_url": "https://www.instagram.com/p/Dg-YzcmlAxP/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/147.mp4",
+  "thumb": "/workout-drills/thumbs/147.jpg",
+  "width": 480,
+  "height": 640,
+  "thumb_width": 240,
+  "thumb_height": 320
+ },
+ {
+  "id": "148",
+  "name": "Plyo Box-to-Box Jump",
+  "setting": "either",
+  "category": "plyometrics",
+  "equipment": [
+   "plyo boxes"
+  ],
+  "equipment_raw": [
+   "plyo box (small wooden box)",
+   "plyo boxes (two stacked wooden boxes)"
+  ],
+  "focus": [
+   "box jump",
+   "reactive strength",
+   "horizontal power",
+   "change of direction",
+   "landing control",
+   "explosiveness"
+  ],
+  "description": "The post has no caption (the embed page returns an empty caption) and no on-screen labels, so the drill name and description come from the footage. It is a 7-slide carousel of videos, one drill per slide, all filmed in an indoor gym with black rubber flooring, a rig with medicine balls and stacked wooden plyo boxes. Slide 7. No band is used. The athlete stands on a small wooden box to the side of two stacked wooden plyo boxes. He steps/hops off the small box onto the floor, bounds across toward the stacked boxes and jumps up onto them, landing on top and standing tall.",
+  "coaching_cues": [
+   "Start balanced on the small box",
+   "Step off and land ready to jump again",
+   "Bound across and jump up onto the stacked boxes",
+   "Land softly on top and stand tall"
+  ],
+  "duration_s": 3.433,
+  "duration_label": "0:03",
+  "credit": "@_ceizbeez",
+  "handle": "@_ceizbeez",
+  "source_platform": "instagram",
+  "source_url": "https://www.instagram.com/p/Dg-YzcmlAxP/",
+  "creator_profile_url": "https://www.instagram.com/_ceizbeez/",
+  "credit_url": "https://www.instagram.com/p/Dg-YzcmlAxP/",
+  "credit_link_kind": "post",
+  "clip": "/workout-drills/clips/148.mp4",
+  "thumb": "/workout-drills/thumbs/148.jpg",
+  "width": 480,
+  "height": 640,
+  "thumb_width": 240,
+  "thumb_height": 320
  }
 ]
