@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-17T07:11:56",
+  "generated": "2026-12-18T07:08:15",
   "window": [
-    "2026-12-17",
-    "2027-07-17"
+    "2026-12-18",
+    "2027-07-18"
   ],
-  "count": 130,
+  "count": 129,
   "tournaments": [
     {
       "id": "zorts-27346",
@@ -88,40 +88,6 @@
       "open_divisions": [
         "Coed 4u to 7u",
         "Boy's Jungle kings"
-      ]
-    },
-    {
-      "id": "zorts-29225",
-      "category": "flag",
-      "state": "TX",
-      "name": "Christmas Classic",
-      "start_date": "2026-12-19",
-      "end_date": "2026-12-19",
-      "city": "Longview",
-      "venue": "Pine Tree Stadium, Birch Drive, Longview, TX, USA",
-      "sport": "Boy's Football (5v5 Flag)",
-      "age_groups": "Adult",
-      "divisions": "Adult",
-      "entry_fee": "",
-      "registration_ends": "",
-      "organizer": "3AM",
-      "contact_email": "arturomolina1209@gmail.com",
-      "contact_phone": "9032611392",
-      "event_url": "https://www.zortssports.com/join/tournament/29225",
-      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/29225",
-      "source": "zorts",
-      "sources": [
-        "zorts"
-      ],
-      "verified": false,
-      "zorts_url": "https://www.zortssports.com/join/tournament/29225",
-      "flag50_url": "",
-      "also_listed_as": [],
-      "conflicts": "",
-      "has_girls_divisions": false,
-      "girls_divisions": [],
-      "open_divisions": [
-        "Adult"
       ]
     },
     {
@@ -236,47 +202,6 @@
         "Boy's Football (7v7) 13U",
         "Boy's Football (7v7) 12U",
         "Boy's Football (7v7) 8U"
-      ]
-    },
-    {
-      "id": "zorts-29312",
-      "category": "7v7",
-      "state": "TX",
-      "name": "War Pre-Tournament Event",
-      "start_date": "2026-12-31",
-      "end_date": "2026-12-31",
-      "city": "Katy",
-      "venue": "Katy City Park, Franz Road, Katy, TX, USA",
-      "sport": "Coed Football (7v7)",
-      "age_groups": "8u to 18u",
-      "divisions": "8u; 10u; 12u; 13u; 14u; 15u; 16u; 18u",
-      "entry_fee": "$1.00 USD per team",
-      "registration_ends": "Dec 31, 2026 @ 12:00 AM",
-      "organizer": "WAR 101",
-      "contact_email": "tankjohnsonwar@icloud.com",
-      "contact_phone": "(713) 340-9609",
-      "event_url": "https://www.zortssports.com/join/tournament/29312",
-      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/29312",
-      "source": "zorts",
-      "sources": [
-        "zorts"
-      ],
-      "verified": false,
-      "zorts_url": "https://www.zortssports.com/join/tournament/29312",
-      "flag50_url": "",
-      "also_listed_as": [],
-      "conflicts": "",
-      "has_girls_divisions": false,
-      "girls_divisions": [],
-      "open_divisions": [
-        "8u",
-        "10u",
-        "12u",
-        "13u",
-        "14u",
-        "15u",
-        "16u",
-        "18u"
       ]
     },
     {
@@ -588,7 +513,7 @@
       "venue": "AT&T Stadium Tours, AT&T Way, Arlington, TX, USA",
       "sport": "Football (5v5 Flag)",
       "age_groups": "5u to 18u",
-      "divisions": "Boy's 5U; Boy's 6U (Full); Boy's 7U (Full); Boy's 8U; Boy's 9U (Full); Boy's 10U; Boy's 11U (Full); Boy's 12U; Boy's 13U (Full); Boy's 14U (Full); Girl's 8UG (Full); Girl's 10UG (Full); Girl's 12UG; Girl's 14UG; Girl's HSG",
+      "divisions": "Boy's 5U; Boy's 6U (Full); Boy's 7U; Boy's 8U; Boy's 9U (Full); Boy's 10U; Boy's 11U (Full); Boy's 12U; Boy's 13U (Full); Boy's 14U (Full); Girl's 8UG (Full); Girl's 10UG (Full); Girl's 12UG; Girl's 14UG; Girl's HSG (Full)",
       "entry_fee": "$495.00 USD per team",
       "registration_ends": "Jan 10, 2027 @ 12:00 AM",
       "organizer": "FlagFootballX",
@@ -612,12 +537,12 @@
         "Girl's 10UG (Full)",
         "Girl's 12UG",
         "Girl's 14UG",
-        "Girl's HSG"
+        "Girl's HSG (Full)"
       ],
       "open_divisions": [
         "Boy's 5U",
         "Boy's 6U (Full)",
-        "Boy's 7U (Full)",
+        "Boy's 7U",
         "Boy's 8U",
         "Boy's 9U (Full)",
         "Boy's 10U",
@@ -4371,7 +4296,7 @@
       "age_groups": "6u to 18u",
       "divisions": "Boy's Football (7v7) Minor (8U); Boy's Football (7v7) Next Division (10U) National; Boy's Football (7v7) Stars Division (12U) National; Boy's Football (7v7) Future Division (13U) National; Boy's Football (7v7) Intermediate Division (14U) National; Boy's Football (7v7) Junior Division (15U) National; Boy's Football (7v7) Senior Division (18U) National; Girl's Football (5v5 Flag) High School; Girl's Football (5v5 Flag) Junior Division",
       "entry_fee": "$500.00 USD per team",
-      "registration_ends": "Apr 7, 2027 @ 12:00 PM",
+      "registration_ends": "Mar 31, 2027 @ 12:00 PM",
       "organizer": "FSG National 7v7 Series",
       "contact_email": "fsgsportsgroup@gmail.com",
       "contact_phone": "404-461-3004",
@@ -5493,6 +5418,45 @@
         "14U",
         "15U",
         "18U"
+      ]
+    },
+    {
+      "id": "zorts-29313",
+      "category": "7v7",
+      "state": "TX",
+      "name": "6th Annual National 7v7 Tournament",
+      "start_date": "2027-06-26",
+      "end_date": "2027-06-26",
+      "city": "McKinney",
+      "venue": "6375 Collin McKinney Parkway, McKinney, TX, USA",
+      "sport": "Coed Football (7v7)",
+      "age_groups": "9u to 18u",
+      "divisions": "11U; 12u; 13u; 14u; 15u; HS No 2027 Seniors",
+      "entry_fee": "$400.00 USD per team",
+      "registration_ends": "Jun 26, 2027 @ 12:00 AM",
+      "organizer": "G-Series Tournaments",
+      "contact_email": "tcad@gridironfb.com",
+      "contact_phone": "214-704-1465",
+      "event_url": "https://www.zortssports.com/join/tournament/29313",
+      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/29313",
+      "source": "zorts",
+      "sources": [
+        "zorts"
+      ],
+      "verified": false,
+      "zorts_url": "https://www.zortssports.com/join/tournament/29313",
+      "flag50_url": "",
+      "also_listed_as": [],
+      "conflicts": "",
+      "has_girls_divisions": false,
+      "girls_divisions": [],
+      "open_divisions": [
+        "11U",
+        "12u",
+        "13u",
+        "14u",
+        "15u",
+        "HS No 2027 Seniors"
       ]
     },
     {
