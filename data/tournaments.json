@@ -1,126 +1,11 @@
 {
-  "generated": "2026-12-19T07:05:41",
+  "generated": "2026-12-20T07:06:39",
   "window": [
-    "2026-12-19",
-    "2027-07-19"
+    "2026-12-20",
+    "2027-07-20"
   ],
-  "count": 127,
+  "count": 125,
   "tournaments": [
-    {
-      "id": "zorts-27826",
-      "category": "7v7",
-      "state": "TX",
-      "name": "Toy BOWL 2026 (clone)",
-      "start_date": "2026-12-19",
-      "end_date": "2026-12-20",
-      "city": "Laredo",
-      "venue": "Laredo, TX, USA",
-      "sport": "Coed Football (7v7)",
-      "age_groups": "11u to 18u",
-      "divisions": "11u to 13u; 12u to 14u; 13u to 15u; 15u to 17u; 16u to 18u",
-      "entry_fee": "",
-      "registration_ends": "",
-      "organizer": "LTX Affiliated 7v7 Football League",
-      "contact_email": "ltxaffiliated7v7@gmail.com",
-      "contact_phone": "9567630140",
-      "event_url": "https://www.zortssports.com/join/tournament/27826",
-      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/27826",
-      "source": "zorts",
-      "sources": [
-        "zorts"
-      ],
-      "verified": false,
-      "zorts_url": "https://www.zortssports.com/join/tournament/27826",
-      "flag50_url": "",
-      "also_listed_as": [],
-      "conflicts": "",
-      "has_girls_divisions": false,
-      "girls_divisions": [],
-      "open_divisions": [
-        "11u to 13u",
-        "12u to 14u",
-        "13u to 15u",
-        "15u to 17u",
-        "16u to 18u"
-      ]
-    },
-    {
-      "id": "zorts-28806",
-      "category": "7v7",
-      "state": "TX",
-      "name": "UTS7",
-      "start_date": "2026-12-19",
-      "end_date": "2026-12-20",
-      "city": "Fort Worth",
-      "venue": "Fossil Ridge High School, Thompson Road, Fort Worth, TX, USA",
-      "sport": "Boy's Football (7v7)",
-      "age_groups": "8u to 18u",
-      "divisions": "",
-      "entry_fee": "$350.00 USD per team",
-      "registration_ends": "Dec 17, 2026 @ 11:00 PM",
-      "organizer": "Up The Score",
-      "contact_email": "Upthescorebusiness@gmail.com",
-      "contact_phone": "214-872-0807",
-      "event_url": "https://www.zortssports.com/join/tournament/28806",
-      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/28806",
-      "source": "zorts",
-      "sources": [
-        "zorts"
-      ],
-      "verified": false,
-      "zorts_url": "https://www.zortssports.com/join/tournament/28806",
-      "flag50_url": "",
-      "also_listed_as": [],
-      "conflicts": "",
-      "has_girls_divisions": false,
-      "girls_divisions": [],
-      "open_divisions": []
-    },
-    {
-      "id": "zorts-28958",
-      "category": "7v7",
-      "state": "TX",
-      "name": "A Chaos Christmas",
-      "start_date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "city": "Fort Worth",
-      "venue": "North Crowley High School, South Hulen Street, Fort Worth, TX, USA",
-      "sport": "Football (7v7), Football (5v5 Flag)",
-      "age_groups": "4u to 18u",
-      "divisions": "Boy's Football (7v7) 18U HS; Girl's Football (5v5 Flag) 18U HS; Boy's Football (7v7) 15U; Girl's Football (5v5 Flag) 14U; Girl's Football (5v5 Flag) 12U; Girl's Football (5v5 Flag) 10U; Boy's Football (7v7) 10U; Boy's Football (7v7) 14U; Boy's Football (7v7) 13U; Boy's Football (7v7) 12U; Boy's Football (7v7) 8U",
-      "entry_fee": "$100.00 USD per team",
-      "registration_ends": "Dec 19, 2026 @ 12:00 AM",
-      "organizer": "Xtreme Sports",
-      "contact_email": "info@xtremeyouthsports.com",
-      "contact_phone": "8704897093",
-      "event_url": "https://www.zortssports.com/join/tournament/28958",
-      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/28958",
-      "source": "zorts",
-      "sources": [
-        "zorts"
-      ],
-      "verified": false,
-      "zorts_url": "https://www.zortssports.com/join/tournament/28958",
-      "flag50_url": "",
-      "also_listed_as": [],
-      "conflicts": "",
-      "has_girls_divisions": true,
-      "girls_divisions": [
-        "Girl's Football (5v5 Flag) 18U HS",
-        "Girl's Football (5v5 Flag) 14U",
-        "Girl's Football (5v5 Flag) 12U",
-        "Girl's Football (5v5 Flag) 10U"
-      ],
-      "open_divisions": [
-        "Boy's Football (7v7) 18U HS",
-        "Boy's Football (7v7) 15U",
-        "Boy's Football (7v7) 10U",
-        "Boy's Football (7v7) 14U",
-        "Boy's Football (7v7) 13U",
-        "Boy's Football (7v7) 12U",
-        "Boy's Football (7v7) 8U"
-      ]
-    },
     {
       "id": "zorts-27318",
       "category": "7v7",
@@ -176,7 +61,7 @@
       "venue": "UTSA, UTSA Circle, San Antonio, TX, USA",
       "sport": "Football (7v7), Football (5v5 Flag)",
       "age_groups": "8u to 18u",
-      "divisions": "Boy's Football (7v7) 8U; Boy's Football (7v7) 10U; Boy's Football (7v7) 11U; Boy's Football (7v7) 12U; Boy's Football (7v7) 14u; Boy's Football (7v7) 15u; Boy's Football (7v7) 16U; Boy's Football (7v7) 18U; Girl's Football (5v5 Flag) 8U; Girl's Football (5v5 Flag) 10U; Girl's Football (5v5 Flag) 12U; Girl's Football (5v5 Flag) HIGH SCHOOL; Girl's Football (5v5 Flag) 14u; Boy's Football (7v7) 13u",
+      "divisions": "Boy's Football (7v7) 8U; Boy's Football (7v7) 10U; Boy's Football (7v7) 12U; Boy's Football (7v7) 14u; Boy's Football (7v7) 15u; Boy's Football (7v7) 18U; Girl's Football (5v5 Flag) 8U; Girl's Football (5v5 Flag) 10U; Girl's Football (5v5 Flag) 12U; Girl's Football (5v5 Flag) HIGH SCHOOL; Girl's Football (5v5 Flag) 14u",
       "entry_fee": "$475.75 USD per team",
       "registration_ends": "Jan 14, 2027 @ 12:00 AM",
       "organizer": "The San Antonio Tone Baby\u2019s",
@@ -205,13 +90,10 @@
       "open_divisions": [
         "Boy's Football (7v7) 8U",
         "Boy's Football (7v7) 10U",
-        "Boy's Football (7v7) 11U",
         "Boy's Football (7v7) 12U",
         "Boy's Football (7v7) 14u",
         "Boy's Football (7v7) 15u",
-        "Boy's Football (7v7) 16U",
-        "Boy's Football (7v7) 18U",
-        "Boy's Football (7v7) 13u"
+        "Boy's Football (7v7) 18U"
       ]
     },
     {
@@ -430,7 +312,7 @@
       "venue": "AT&T Stadium Tours, AT&T Way, Arlington, TX, USA",
       "sport": "Football (5v5 Flag)",
       "age_groups": "5u to 18u",
-      "divisions": "Boy's 5U; Boy's 6U (Full); Boy's 7U; Boy's 8U; Boy's 9U (Full); Boy's 10U; Boy's 11U (Full); Boy's 12U; Boy's 13U (Full); Boy's 14U (Full); Girl's 8UG (Full); Girl's 10UG (Full); Girl's 12UG; Girl's 14UG; Girl's HSG (Full)",
+      "divisions": "Boy's 5U; Boy's 6U (Full); Boy's 7U; Boy's 8U (Full); Boy's 9U (Full); Boy's 10U (Full); Boy's 11U (Full); Boy's 12U; Boy's 13U (Full); Boy's 14U (Full); Girl's 8UG (Full); Girl's 10UG (Full); Girl's 12UG; Girl's 14UG; Girl's HSG (Full)",
       "entry_fee": "$495.00 USD per team",
       "registration_ends": "Jan 10, 2027 @ 12:00 AM",
       "organizer": "FlagFootballX",
@@ -460,9 +342,9 @@
         "Boy's 5U",
         "Boy's 6U (Full)",
         "Boy's 7U",
-        "Boy's 8U",
+        "Boy's 8U (Full)",
         "Boy's 9U (Full)",
-        "Boy's 10U",
+        "Boy's 10U (Full)",
         "Boy's 11U (Full)",
         "Boy's 12U",
         "Boy's 13U (Full)",
@@ -1551,6 +1433,46 @@
         "Boy's Football (7v7) 9u",
         "Boy's Football (7v7) 11u",
         "Boy's Football (7v7) 16u"
+      ]
+    },
+    {
+      "id": "zorts-29343",
+      "category": "flag",
+      "state": "TX",
+      "name": "Cupids Bash Youth Flag Football Tournament",
+      "start_date": "2027-02-06",
+      "end_date": "2027-02-06",
+      "city": "Lubbock",
+      "venue": "Lubbock, TX, USA",
+      "sport": "Coed Football (5v5 Flag)",
+      "age_groups": "4u to 17u",
+      "divisions": "5u; 7u; 9u; 11u; 13u; 15u; 17u",
+      "entry_fee": "$250.00 USD per team",
+      "registration_ends": "Feb 1, 2027 @ 12:00 AM",
+      "organizer": "FLAG LIFE",
+      "contact_email": "regulator7cubs@yahoo.com",
+      "contact_phone": "806-412-9253",
+      "event_url": "https://www.zortssports.com/join/tournament/29343",
+      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/29343",
+      "source": "zorts",
+      "sources": [
+        "zorts"
+      ],
+      "verified": false,
+      "zorts_url": "https://www.zortssports.com/join/tournament/29343",
+      "flag50_url": "",
+      "also_listed_as": [],
+      "conflicts": "",
+      "has_girls_divisions": false,
+      "girls_divisions": [],
+      "open_divisions": [
+        "5u",
+        "7u",
+        "9u",
+        "11u",
+        "13u",
+        "15u",
+        "17u"
       ]
     },
     {
