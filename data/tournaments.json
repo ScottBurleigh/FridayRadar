@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T07:13:04",
+  "generated": "2026-12-21T19:19:24",
   "window": [
     "2026-12-21",
     "2027-07-21"
@@ -312,7 +312,7 @@
       "venue": "AT&T Stadium Tours, AT&T Way, Arlington, TX, USA",
       "sport": "Football (5v5 Flag)",
       "age_groups": "5u to 18u",
-      "divisions": "Boy's 5U; Boy's 6U (Full); Boy's 7U; Boy's 8U (Full); Boy's 9U (Full); Boy's 10U (Full); Boy's 11U (Full); Boy's 12U (Full); Boy's 13U (Full); Boy's 14U (Full); Girl's 8UG (Full); Girl's 10UG (Full); Girl's 12UG (Full); Girl's 14UG; Girl's HSG (Full)",
+      "divisions": "Boy's 5U; Boy's 7U; Boy's 10U; Girl's 14UG",
       "entry_fee": "$495.00 USD per team",
       "registration_ends": "Jan 10, 2027 @ 12:00 AM",
       "organizer": "FlagFootballX",
@@ -332,23 +332,12 @@
       "conflicts": "",
       "has_girls_divisions": true,
       "girls_divisions": [
-        "Girl's 8UG (Full)",
-        "Girl's 10UG (Full)",
-        "Girl's 12UG (Full)",
-        "Girl's 14UG",
-        "Girl's HSG (Full)"
+        "Girl's 14UG"
       ],
       "open_divisions": [
         "Boy's 5U",
-        "Boy's 6U (Full)",
         "Boy's 7U",
-        "Boy's 8U (Full)",
-        "Boy's 9U (Full)",
-        "Boy's 10U (Full)",
-        "Boy's 11U (Full)",
-        "Boy's 12U (Full)",
-        "Boy's 13U (Full)",
-        "Boy's 14U (Full)"
+        "Boy's 10U"
       ]
     },
     {
@@ -984,15 +973,15 @@
       "id": "zorts-27767",
       "category": "flag",
       "state": "TX",
-      "name": "Unleashed Flag Foundation Gauntlet Series: Head Top Energy",
+      "name": "Head Top Energy | UNLEASHED Gauntlet Regional 1 of 4",
       "start_date": "2027-01-29",
       "end_date": "2027-01-30",
       "city": "Abilene",
       "venue": "Hardin-Simmons University, Hickory Street, Abilene, TX, USA",
       "sport": "Football (5v5 Flag)",
-      "age_groups": "6u to 18u",
-      "divisions": "Boy's Boys 6u; Boy's Boys 8u; Boy's Boys 10u; Boy's Boys 12u; Girl's Girls 8u; Girl's Girls 10u; Girl's Girls 12u; Girl's Girls 14u; Girl's Girls 16u; Girl's Girls HS",
-      "entry_fee": "$400.00 USD per team",
+      "age_groups": "3u to Adult",
+      "divisions": "Boy's Grades 6\u20137; Boy's 8th Grade; Boy's Freshman; Boy's Sophomore; Girl's Grades 6\u20137; Girl's 8th Grade; Girl's Freshman; Girl's Sophomore; Girl's Junior; Girl's Senior; Boy's Junior; Boy's Senior",
+      "entry_fee": "$189.00 USD per athlete",
       "registration_ends": "Jan 25, 2027 @ 12:00 AM",
       "organizer": "Unleashed Flag",
       "contact_email": "unleashedflag@gmail.com",
@@ -1010,18 +999,20 @@
       "conflicts": "",
       "has_girls_divisions": true,
       "girls_divisions": [
-        "Girl's Girls 8u",
-        "Girl's Girls 10u",
-        "Girl's Girls 12u",
-        "Girl's Girls 14u",
-        "Girl's Girls 16u",
-        "Girl's Girls HS"
+        "Girl's Grades 6\u20137",
+        "Girl's 8th Grade",
+        "Girl's Freshman",
+        "Girl's Sophomore",
+        "Girl's Junior",
+        "Girl's Senior"
       ],
       "open_divisions": [
-        "Boy's Boys 6u",
-        "Boy's Boys 8u",
-        "Boy's Boys 10u",
-        "Boy's Boys 12u"
+        "Boy's Grades 6\u20137",
+        "Boy's 8th Grade",
+        "Boy's Freshman",
+        "Boy's Sophomore",
+        "Boy's Junior",
+        "Boy's Senior"
       ]
     },
     {

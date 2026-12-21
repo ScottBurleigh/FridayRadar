@@ -173,10 +173,13 @@ function checkAges() {
     ageLine(byName("Southwest Regional")),
     "8U, 10U, 12U, 14U, 15U, 18U",
   );
-  assert.equal(
-    ageLine(byName("UTS7")),
-    "8U–18U",
-  );
+  const uts7Range = t({
+    id: "uts7-range",
+    name: "UTS7",
+    start_date: "2027-01-01",
+    age_groups: "8u to 18u",
+  });
+  assert.equal(ageLine(uts7Range), "8U–18U");
   assert.equal(
     ageLine(byName("2027 Kickoff Classic Tournament")),
     "8U, 9U, 10U, 11U, 12U, 13U, 14U, 15U, 18U",
