@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-20T07:06:39",
+  "generated": "2026-12-21T07:13:04",
   "window": [
-    "2026-12-20",
-    "2027-07-20"
+    "2026-12-21",
+    "2027-07-21"
   ],
-  "count": 125,
+  "count": 126,
   "tournaments": [
     {
       "id": "zorts-27318",
@@ -312,7 +312,7 @@
       "venue": "AT&T Stadium Tours, AT&T Way, Arlington, TX, USA",
       "sport": "Football (5v5 Flag)",
       "age_groups": "5u to 18u",
-      "divisions": "Boy's 5U; Boy's 6U (Full); Boy's 7U; Boy's 8U (Full); Boy's 9U (Full); Boy's 10U (Full); Boy's 11U (Full); Boy's 12U; Boy's 13U (Full); Boy's 14U (Full); Girl's 8UG (Full); Girl's 10UG (Full); Girl's 12UG; Girl's 14UG; Girl's HSG (Full)",
+      "divisions": "Boy's 5U; Boy's 6U (Full); Boy's 7U; Boy's 8U (Full); Boy's 9U (Full); Boy's 10U (Full); Boy's 11U (Full); Boy's 12U (Full); Boy's 13U (Full); Boy's 14U (Full); Girl's 8UG (Full); Girl's 10UG (Full); Girl's 12UG (Full); Girl's 14UG; Girl's HSG (Full)",
       "entry_fee": "$495.00 USD per team",
       "registration_ends": "Jan 10, 2027 @ 12:00 AM",
       "organizer": "FlagFootballX",
@@ -334,7 +334,7 @@
       "girls_divisions": [
         "Girl's 8UG (Full)",
         "Girl's 10UG (Full)",
-        "Girl's 12UG",
+        "Girl's 12UG (Full)",
         "Girl's 14UG",
         "Girl's HSG (Full)"
       ],
@@ -346,7 +346,7 @@
         "Boy's 9U (Full)",
         "Boy's 10U (Full)",
         "Boy's 11U (Full)",
-        "Boy's 12U",
+        "Boy's 12U (Full)",
         "Boy's 13U (Full)",
         "Boy's 14U (Full)"
       ]
@@ -777,7 +777,7 @@
       "venue": "Denton High School, Bronco Way, Denton, TX, USA",
       "sport": "Football (7v7), Football (5v5 Flag)",
       "age_groups": "6u to 18u",
-      "divisions": "Coed Football (7v7) 8U; Coed Football (7v7) 10U; Coed Football (7v7) 12U; Coed Football (7v7) 13U; Coed Football (7v7) 14U; Coed Football (7v7) 15U; Coed Football (7v7) 18U; Girl's Football (5v5 Flag) 10U; Girl's Football (5v5 Flag) 12U; Girl's Football (5v5 Flag) 14U; Girl's Football (5v5 Flag) High School",
+      "divisions": "Boy's Football (7v7) 8U; Boy's Football (7v7) 10U; Boy's Football (7v7) 12U; Boy's Football (7v7) 13U; Boy's Football (7v7) 14U; Boy's Football (7v7) 15U; Boy's Football (7v7) 18U; Girl's Football (5v5 Flag) 10U; Girl's Football (5v5 Flag) 12U; Girl's Football (5v5 Flag) 14U; Girl's Football (5v5 Flag) High School",
       "entry_fee": "$500.00 USD per team",
       "registration_ends": "Jan 20, 2027 @ 12:00 AM",
       "organizer": "RATED FIVE STAR",
@@ -803,13 +803,13 @@
         "Girl's Football (5v5 Flag) High School"
       ],
       "open_divisions": [
-        "Coed Football (7v7) 8U",
-        "Coed Football (7v7) 10U",
-        "Coed Football (7v7) 12U",
-        "Coed Football (7v7) 13U",
-        "Coed Football (7v7) 14U",
-        "Coed Football (7v7) 15U",
-        "Coed Football (7v7) 18U"
+        "Boy's Football (7v7) 8U",
+        "Boy's Football (7v7) 10U",
+        "Boy's Football (7v7) 12U",
+        "Boy's Football (7v7) 13U",
+        "Boy's Football (7v7) 14U",
+        "Boy's Football (7v7) 15U",
+        "Boy's Football (7v7) 18U"
       ]
     },
     {
@@ -819,8 +819,8 @@
       "name": "Red River Rivalry",
       "start_date": "2027-01-23",
       "end_date": "2027-01-23",
-      "city": "Dallas-Fort Worth Metropolitan Area",
-      "venue": "Dallas-Fort Worth Metropolitan Area, Texas, USA",
+      "city": "Melissa",
+      "venue": "Ford Sports Village @ The Z-Plex, East Melissa Road, Melissa, TX, USA",
       "sport": "Boy's Football (7v7)",
       "age_groups": "7u to 18u",
       "divisions": "8U; 9U; 10U; 11U; 12U; 13U; 14U; 15U; 18U",
@@ -1156,10 +1156,10 @@
       "start_date": "2027-01-30",
       "end_date": "2027-01-31",
       "city": "Houston",
-      "venue": "Houston, TX, USA",
+      "venue": "C.E. King High School, East Sam Houston Parkway North, Houston, TX, USA",
       "sport": "Football (7v7), Football (5v5 Flag)",
       "age_groups": "6u to 18u",
-      "divisions": "Coed Football (7v7) 8U; Coed Football (7v7) 10U; Coed Football (7v7) 12U; Coed Football (7v7) 13U; Coed Football (7v7) 14U; Coed Football (7v7) 15U; Coed Football (7v7) 18U; Girl's Football (5v5 Flag) 10U; Girl's Football (5v5 Flag) 12U; Girl's Football (5v5 Flag) 14U; Girl's Football (5v5 Flag) High School",
+      "divisions": "Boy's Football (7v7) 8U; Boy's Football (7v7) 10U; Boy's Football (7v7) 12U; Boy's Football (7v7) 13U; Boy's Football (7v7) 14U; Boy's Football (7v7) 15U; Boy's Football (7v7) 18U; Girl's Football (5v5 Flag) 10U; Girl's Football (5v5 Flag) 12U; Girl's Football (5v5 Flag) 14U; Girl's Football (5v5 Flag) High School",
       "entry_fee": "$500.00 USD per team",
       "registration_ends": "Jan 27, 2027 @ 12:00 AM",
       "organizer": "RATED FIVE STAR",
@@ -1184,13 +1184,13 @@
         "Girl's Football (5v5 Flag) High School"
       ],
       "open_divisions": [
-        "Coed Football (7v7) 8U",
-        "Coed Football (7v7) 10U",
-        "Coed Football (7v7) 12U",
-        "Coed Football (7v7) 13U",
-        "Coed Football (7v7) 14U",
-        "Coed Football (7v7) 15U",
-        "Coed Football (7v7) 18U"
+        "Boy's Football (7v7) 8U",
+        "Boy's Football (7v7) 10U",
+        "Boy's Football (7v7) 12U",
+        "Boy's Football (7v7) 13U",
+        "Boy's Football (7v7) 14U",
+        "Boy's Football (7v7) 15U",
+        "Boy's Football (7v7) 18U"
       ]
     },
     {
@@ -1447,7 +1447,7 @@
       "sport": "Coed Football (5v5 Flag)",
       "age_groups": "4u to 17u",
       "divisions": "5u; 7u; 9u; 11u; 13u; 15u; 17u",
-      "entry_fee": "$250.00 USD per team",
+      "entry_fee": "$275.00 USD per team",
       "registration_ends": "Feb 1, 2027 @ 12:00 AM",
       "organizer": "FLAG LIFE",
       "contact_email": "regulator7cubs@yahoo.com",
@@ -2446,10 +2446,10 @@
       "start_date": "2027-02-27",
       "end_date": "2027-02-28",
       "city": "Houston",
-      "venue": "Houston, TX, USA",
+      "venue": "C.E. King High School, East Sam Houston Parkway North, Houston, TX, USA",
       "sport": "Football (7v7), Football (5v5 Flag)",
       "age_groups": "6u to 18u",
-      "divisions": "Coed Football (7v7) 8U; Coed Football (7v7) 10U; Coed Football (7v7) 12U; Coed Football (7v7) 13U; Coed Football (7v7) 14U; Coed Football (7v7) 15U; Coed Football (7v7) 18U; Girl's Football (5v5 Flag) 10U; Girl's Football (5v5 Flag) 12U; Girl's Football (5v5 Flag) 14U; Girl's Football (5v5 Flag) High School",
+      "divisions": "Boy's Football (7v7) 8U; Boy's Football (7v7) 10U; Boy's Football (7v7) 12U; Boy's Football (7v7) 13U; Boy's Football (7v7) 14U; Boy's Football (7v7) 15U; Boy's Football (7v7) 18U; Girl's Football (5v5 Flag) 10U; Girl's Football (5v5 Flag) 12U; Girl's Football (5v5 Flag) 14U; Girl's Football (5v5 Flag) High School",
       "entry_fee": "$500.00 USD per team",
       "registration_ends": "Feb 24, 2027 @ 12:00 AM",
       "organizer": "RATED FIVE STAR",
@@ -2474,13 +2474,13 @@
         "Girl's Football (5v5 Flag) High School"
       ],
       "open_divisions": [
-        "Coed Football (7v7) 8U",
-        "Coed Football (7v7) 10U",
-        "Coed Football (7v7) 12U",
-        "Coed Football (7v7) 13U",
-        "Coed Football (7v7) 14U",
-        "Coed Football (7v7) 15U",
-        "Coed Football (7v7) 18U"
+        "Boy's Football (7v7) 8U",
+        "Boy's Football (7v7) 10U",
+        "Boy's Football (7v7) 12U",
+        "Boy's Football (7v7) 13U",
+        "Boy's Football (7v7) 14U",
+        "Boy's Football (7v7) 15U",
+        "Boy's Football (7v7) 18U"
       ]
     },
     {
@@ -3241,6 +3241,40 @@
       ]
     },
     {
+      "id": "zorts-29346",
+      "category": "7v7",
+      "state": "TX",
+      "name": "Battle Of The 7's",
+      "start_date": "2027-03-20",
+      "end_date": "2027-03-21",
+      "city": "Beaumont",
+      "venue": "4400 S Martin Luther King Jr Pkwy, Beaumont, TX 77705, USA",
+      "sport": "Coed Football (7v7)",
+      "age_groups": "10u to 18u",
+      "divisions": "10u to 18u",
+      "entry_fee": "$600.00 USD per team",
+      "registration_ends": "Mar 19, 2027 @ 12:00 AM",
+      "organizer": "FOE Elite",
+      "contact_email": "foeelite409@gmail.com",
+      "contact_phone": "409-790-7773",
+      "event_url": "https://www.zortssports.com/join/tournament/29346",
+      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/29346",
+      "source": "zorts",
+      "sources": [
+        "zorts"
+      ],
+      "verified": false,
+      "zorts_url": "https://www.zortssports.com/join/tournament/29346",
+      "flag50_url": "",
+      "also_listed_as": [],
+      "conflicts": "",
+      "has_girls_divisions": false,
+      "girls_divisions": [],
+      "open_divisions": [
+        "10u to 18u"
+      ]
+    },
+    {
       "id": "zorts-27215",
       "category": "flag",
       "state": "TX",
@@ -3412,10 +3446,10 @@
       "start_date": "2027-03-20",
       "end_date": "2027-03-21",
       "city": "Houston",
-      "venue": "Houston, TX, USA",
+      "venue": "C.E. King High School, East Sam Houston Parkway North, Houston, TX, USA",
       "sport": "Football (7v7), Football (5v5 Flag)",
       "age_groups": "6u to 18u",
-      "divisions": "Coed Football (7v7) 8U; Coed Football (7v7) 10U; Coed Football (7v7) 12U; Coed Football (7v7) 13U; Coed Football (7v7) 14U; Coed Football (7v7) 15U; Coed Football (7v7) 18U; Girl's Football (5v5 Flag) 10U; Girl's Football (5v5 Flag) 12U; Girl's Football (5v5 Flag) 14U; Girl's Football (5v5 Flag) High School",
+      "divisions": "Boy's Football (7v7) 8U; Boy's Football (7v7) 10U; Boy's Football (7v7) 12U; Boy's Football (7v7) 13U; Boy's Football (7v7) 14U; Boy's Football (7v7) 15U; Boy's Football (7v7) 18U; Girl's Football (5v5 Flag) 10U; Girl's Football (5v5 Flag) 12U; Girl's Football (5v5 Flag) 14U; Girl's Football (5v5 Flag) High School",
       "entry_fee": "$500.00 USD per team",
       "registration_ends": "Mar 17, 2027 @ 12:00 AM",
       "organizer": "RATED FIVE STAR",
@@ -3440,13 +3474,13 @@
         "Girl's Football (5v5 Flag) High School"
       ],
       "open_divisions": [
-        "Coed Football (7v7) 8U",
-        "Coed Football (7v7) 10U",
-        "Coed Football (7v7) 12U",
-        "Coed Football (7v7) 13U",
-        "Coed Football (7v7) 14U",
-        "Coed Football (7v7) 15U",
-        "Coed Football (7v7) 18U"
+        "Boy's Football (7v7) 8U",
+        "Boy's Football (7v7) 10U",
+        "Boy's Football (7v7) 12U",
+        "Boy's Football (7v7) 13U",
+        "Boy's Football (7v7) 14U",
+        "Boy's Football (7v7) 15U",
+        "Boy's Football (7v7) 18U"
       ]
     },
     {
@@ -3516,8 +3550,10 @@
       "verified": false,
       "zorts_url": "https://www.zortssports.com/join/tournament/27922",
       "flag50_url": "",
-      "also_listed_as": [],
-      "conflicts": "",
+      "also_listed_as": [
+        "https://www.zortssports.com/join/tournament/29351"
+      ],
+      "conflicts": "fee differs: zorts 27922=$375.00 USD per team; zorts 29351=$300.00 USD per team",
       "has_girls_divisions": false,
       "girls_divisions": [],
       "open_divisions": [
@@ -4295,10 +4331,10 @@
       "start_date": "2027-04-17",
       "end_date": "2027-04-18",
       "city": "Houston",
-      "venue": "Houston, TX, USA",
+      "venue": "C.E. King High School, East Sam Houston Parkway North, Houston, TX, USA",
       "sport": "Football (7v7), Football (5v5 Flag)",
       "age_groups": "6u to 18u",
-      "divisions": "Coed Football (7v7) 8U; Coed Football (7v7) 10U; Coed Football (7v7) 12U; Coed Football (7v7) 13U; Coed Football (7v7) 14U; Coed Football (7v7) 15U; Coed Football (7v7) 18U; Girl's Football (5v5 Flag) 10U; Girl's Football (5v5 Flag) 12U; Girl's Football (5v5 Flag) 14U; Girl's Football (5v5 Flag) High School",
+      "divisions": "Boy's Football (7v7) 8U; Boy's Football (7v7) 10U; Boy's Football (7v7) 12U; Boy's Football (7v7) 13U; Boy's Football (7v7) 14U; Boy's Football (7v7) 15U; Boy's Football (7v7) 18U; Girl's Football (5v5 Flag) 10U; Girl's Football (5v5 Flag) 12U; Girl's Football (5v5 Flag) 14U; Girl's Football (5v5 Flag) High School",
       "entry_fee": "$500.00 USD per team",
       "registration_ends": "Apr 14, 2027 @ 12:00 AM",
       "organizer": "RATED FIVE STAR",
@@ -4323,13 +4359,13 @@
         "Girl's Football (5v5 Flag) High School"
       ],
       "open_divisions": [
-        "Coed Football (7v7) 8U",
-        "Coed Football (7v7) 10U",
-        "Coed Football (7v7) 12U",
-        "Coed Football (7v7) 13U",
-        "Coed Football (7v7) 14U",
-        "Coed Football (7v7) 15U",
-        "Coed Football (7v7) 18U"
+        "Boy's Football (7v7) 8U",
+        "Boy's Football (7v7) 10U",
+        "Boy's Football (7v7) 12U",
+        "Boy's Football (7v7) 13U",
+        "Boy's Football (7v7) 14U",
+        "Boy's Football (7v7) 15U",
+        "Boy's Football (7v7) 18U"
       ]
     },
     {
@@ -4597,10 +4633,10 @@
       "start_date": "2027-05-01",
       "end_date": "2027-05-02",
       "city": "Houston",
-      "venue": "Houston, TX, USA",
+      "venue": "C.E. King High School, East Sam Houston Parkway North, Houston, TX, USA",
       "sport": "Football (7v7), Football (5v5 Flag)",
       "age_groups": "6u to 18u",
-      "divisions": "Coed Football (7v7) 8U; Coed Football (7v7) 10U; Coed Football (7v7) 12U; Coed Football (7v7) 13U; Coed Football (7v7) 14U; Coed Football (7v7) 15U; Coed Football (7v7) 18U; Girl's Football (5v5 Flag) 10U; Girl's Football (5v5 Flag) 12U; Girl's Football (5v5 Flag) 14U; Girl's Football (5v5 Flag) High School",
+      "divisions": "Boy's Football (7v7) 8U; Boy's Football (7v7) 10U; Boy's Football (7v7) 12U; Boy's Football (7v7) 13U; Boy's Football (7v7) 14U; Boy's Football (7v7) 15U; Boy's Football (7v7) 18U; Girl's Football (5v5 Flag) 10U; Girl's Football (5v5 Flag) 12U; Girl's Football (5v5 Flag) 14U; Girl's Football (5v5 Flag) High School",
       "entry_fee": "$500.00 USD per team",
       "registration_ends": "Apr 28, 2027 @ 12:00 AM",
       "organizer": "RATED FIVE STAR",
@@ -4625,13 +4661,13 @@
         "Girl's Football (5v5 Flag) High School"
       ],
       "open_divisions": [
-        "Coed Football (7v7) 8U",
-        "Coed Football (7v7) 10U",
-        "Coed Football (7v7) 12U",
-        "Coed Football (7v7) 13U",
-        "Coed Football (7v7) 14U",
-        "Coed Football (7v7) 15U",
-        "Coed Football (7v7) 18U"
+        "Boy's Football (7v7) 8U",
+        "Boy's Football (7v7) 10U",
+        "Boy's Football (7v7) 12U",
+        "Boy's Football (7v7) 13U",
+        "Boy's Football (7v7) 14U",
+        "Boy's Football (7v7) 15U",
+        "Boy's Football (7v7) 18U"
       ]
     },
     {
@@ -4781,8 +4817,10 @@
       "verified": false,
       "zorts_url": "https://www.zortssports.com/join/tournament/27932",
       "flag50_url": "",
-      "also_listed_as": [],
-      "conflicts": "",
+      "also_listed_as": [
+        "https://www.zortssports.com/join/tournament/29357"
+      ],
+      "conflicts": "fee differs: zorts 27932=$475.00 USD per team; zorts 29357=$400.00 USD per team",
       "has_girls_divisions": false,
       "girls_divisions": [],
       "open_divisions": [
