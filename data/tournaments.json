@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-21T19:19:24",
+  "generated": "2026-12-22T07:06:37",
   "window": [
-    "2026-12-21",
-    "2027-07-21"
+    "2026-12-22",
+    "2027-07-22"
   ],
-  "count": 126,
+  "count": 127,
   "tournaments": [
     {
       "id": "zorts-27318",
@@ -312,7 +312,7 @@
       "venue": "AT&T Stadium Tours, AT&T Way, Arlington, TX, USA",
       "sport": "Football (5v5 Flag)",
       "age_groups": "5u to 18u",
-      "divisions": "Boy's 5U; Boy's 7U; Boy's 10U; Girl's 14UG",
+      "divisions": "Boy's 5U; Boy's 6U (Full); Boy's 7U; Boy's 8U (Full); Boy's 9U (Full); Boy's 10U; Boy's 11U (Full); Boy's 12U (Full); Boy's 13U (Full); Boy's 14U (Full); Girl's 8UG (Full); Girl's 10UG (Full); Girl's 12UG (Full); Girl's 14UG; Girl's HSG (Full)",
       "entry_fee": "$495.00 USD per team",
       "registration_ends": "Jan 10, 2027 @ 12:00 AM",
       "organizer": "FlagFootballX",
@@ -332,12 +332,23 @@
       "conflicts": "",
       "has_girls_divisions": true,
       "girls_divisions": [
-        "Girl's 14UG"
+        "Girl's 8UG (Full)",
+        "Girl's 10UG (Full)",
+        "Girl's 12UG (Full)",
+        "Girl's 14UG",
+        "Girl's HSG (Full)"
       ],
       "open_divisions": [
         "Boy's 5U",
+        "Boy's 6U (Full)",
         "Boy's 7U",
-        "Boy's 10U"
+        "Boy's 8U (Full)",
+        "Boy's 9U (Full)",
+        "Boy's 10U",
+        "Boy's 11U (Full)",
+        "Boy's 12U (Full)",
+        "Boy's 13U (Full)",
+        "Boy's 14U (Full)"
       ]
     },
     {
@@ -472,7 +483,7 @@
       "sport": "Boy's Football (7v7)",
       "age_groups": "7u to 18u",
       "divisions": "8U; 9U; 10U; 11U; 12U; 13U; 14U; 15U; 18U",
-      "entry_fee": "$439.00 USD per team",
+      "entry_fee": "$395.00 USD per team",
       "registration_ends": "Dec 28, 2026 @ 11:00 PM",
       "organizer": "Gridiron Texas Elite Tournaments",
       "contact_email": "ssmith@gridironfb.com",
@@ -4913,6 +4924,55 @@
         "Boy's Football (7v7) 14U 7v7",
         "Boy's Football (7v7) 15U 7v7",
         "Boy's Football (7v7) HS 7v7"
+      ]
+    },
+    {
+      "id": "zorts-29315",
+      "category": "flag",
+      "state": "TX",
+      "name": "SLCT FLAG TEXAS STATE CHAMPIONSHIP AT THE WORLD FAMOUS AT&T STADIUM brought to you by FLAGFOOTBALLX",
+      "start_date": "2027-05-15",
+      "end_date": "2027-05-16",
+      "city": "Arlington",
+      "venue": "AT&T Stadium Tours, AT&T Way, Arlington, TX, USA",
+      "sport": "Football (5v5 Flag)",
+      "age_groups": "5u to 18u",
+      "divisions": "Boy's 5U; Boy's 6U; Boy's 7U; Boy's 8U; Boy's 9U; Boy's 10U; Boy's 11U; Boy's 12U; Boy's 13U; Boy's 14U; Girl's 8UG; Girl's 10UG; Girl's 12UG; Girl's 14UG; Girl's HSG",
+      "entry_fee": "",
+      "registration_ends": "",
+      "organizer": "FlagFootballX",
+      "contact_email": "Text us at 817.482.3800",
+      "contact_phone": "817.482.3800",
+      "event_url": "https://www.zortssports.com/join/tournament/29315",
+      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/29315",
+      "source": "zorts",
+      "sources": [
+        "zorts"
+      ],
+      "verified": false,
+      "zorts_url": "https://www.zortssports.com/join/tournament/29315",
+      "flag50_url": "",
+      "also_listed_as": [],
+      "conflicts": "",
+      "has_girls_divisions": true,
+      "girls_divisions": [
+        "Girl's 8UG",
+        "Girl's 10UG",
+        "Girl's 12UG",
+        "Girl's 14UG",
+        "Girl's HSG"
+      ],
+      "open_divisions": [
+        "Boy's 5U",
+        "Boy's 6U",
+        "Boy's 7U",
+        "Boy's 8U",
+        "Boy's 9U",
+        "Boy's 10U",
+        "Boy's 11U",
+        "Boy's 12U",
+        "Boy's 13U",
+        "Boy's 14U"
       ]
     },
     {
