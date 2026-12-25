@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-24T07:04:50",
+  "generated": "2026-12-25T07:05:16",
   "window": [
-    "2026-12-24",
-    "2027-07-24"
+    "2026-12-25",
+    "2027-07-25"
   ],
-  "count": 128,
+  "count": 129,
   "tournaments": [
     {
       "id": "zorts-27318",
@@ -2178,6 +2178,46 @@
         "Boy's Football (7v7) 15U",
         "Boy's Football (7v7) High School",
         "Boy's Football (5v5 Lineman) 15u to 18u"
+      ]
+    },
+    {
+      "id": "zorts-29426",
+      "category": "7v7",
+      "state": "TX",
+      "name": "Feb 20-21,2027",
+      "start_date": "2027-02-20",
+      "end_date": "2027-02-21",
+      "city": "Fort Worth",
+      "venue": "Fort Worth, TX, USA",
+      "sport": "Boy's Football (7v7)",
+      "age_groups": "8u to 18u",
+      "divisions": "8u; 10u; 12u; 14u; 15u; 16u; 18u",
+      "entry_fee": "$100.00 USD per team",
+      "registration_ends": "Feb 14, 2027 @ 12:00 AM",
+      "organizer": "Southern Classic Showcase 7v7",
+      "contact_email": "coachsmith25@icloud.com",
+      "contact_phone": "9453942341",
+      "event_url": "https://www.zortssports.com/join/tournament/29426",
+      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/29426",
+      "source": "zorts",
+      "sources": [
+        "zorts"
+      ],
+      "verified": false,
+      "zorts_url": "https://www.zortssports.com/join/tournament/29426",
+      "flag50_url": "",
+      "also_listed_as": [],
+      "conflicts": "",
+      "has_girls_divisions": false,
+      "girls_divisions": [],
+      "open_divisions": [
+        "8u",
+        "10u",
+        "12u",
+        "14u",
+        "15u",
+        "16u",
+        "18u"
       ]
     },
     {
