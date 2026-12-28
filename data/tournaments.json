@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28T07:05:03",
+  "generated": "2026-12-28T19:20:29",
   "window": [
     "2026-12-28",
     "2027-07-28"
@@ -57,8 +57,8 @@
       "name": "THE 5TH ANNUAL NATIONAL BOYS 7v7 & GIRLS FLAG 5V5 TOURNAMENT",
       "start_date": "2027-01-02",
       "end_date": "2027-01-03",
-      "city": "San Antonio",
-      "venue": "UTSA, UTSA Circle, San Antonio, TX, USA",
+      "city": "Cibolo",
+      "venue": "Cibolo Multi-Event Center, South Main Street, Cibolo, TX, USA",
       "sport": "Football (7v7), Football (5v5 Flag)",
       "age_groups": "8u to 18u",
       "divisions": "Boy's Football (7v7) 8U; Boy's Football (7v7) 10U; Boy's Football (7v7) 12U; Boy's Football (7v7) 14u; Boy's Football (7v7) 15u; Boy's Football (7v7) 18U; Girl's Football (5v5 Flag) 8U; Girl's Football (5v5 Flag) 10U; Girl's Football (5v5 Flag) 12U; Girl's Football (5v5 Flag) HIGH SCHOOL; Girl's Football (5v5 Flag) 14u",
@@ -78,7 +78,7 @@
       "zorts_url": "https://www.zortssports.com/join/tournament/27750",
       "flag50_url": "https://flag50.com/tournaments/the-5th-annual-national-boys-7v7-girls-flag-5v5-tournament-converse-tx-zs27750",
       "also_listed_as": [],
-      "conflicts": "city differs: zorts 27750=San Antonio; flag50 flag50-zs27750=Converse",
+      "conflicts": "city differs: zorts 27750=Cibolo; flag50 flag50-zs27750=Converse",
       "has_girls_divisions": true,
       "girls_divisions": [
         "Girl's Football (5v5 Flag) 8U",
@@ -312,7 +312,7 @@
       "venue": "AT&T Stadium Tours, AT&T Way, Arlington, TX, USA",
       "sport": "Football (5v5 Flag)",
       "age_groups": "5u to 18u",
-      "divisions": "Boy's 5U (Full); Boy's 6U (Full); Boy's 7U (Full); Boy's 8U (Full); Boy's 9U (Full); Boy's 10U; Boy's 11U (Full); Boy's 12U (Full); Boy's 13U (Full); Boy's 14U (Full); Girl's 8UG (Full); Girl's 10UG (Full); Girl's 12UG (Full); Girl's 14UG (Full); Girl's HSG (Full)",
+      "divisions": "Boy's 10U",
       "entry_fee": "$495.00 USD per team",
       "registration_ends": "Jan 10, 2027 @ 12:00 AM",
       "organizer": "FlagFootballX",
@@ -330,25 +330,10 @@
       "flag50_url": "https://flag50.com/tournaments/slct-flag-new-years-bowl-at-the-world-famous-at-t-stadium-br-arlington-tx-zs26622",
       "also_listed_as": [],
       "conflicts": "",
-      "has_girls_divisions": true,
-      "girls_divisions": [
-        "Girl's 8UG (Full)",
-        "Girl's 10UG (Full)",
-        "Girl's 12UG (Full)",
-        "Girl's 14UG (Full)",
-        "Girl's HSG (Full)"
-      ],
+      "has_girls_divisions": false,
+      "girls_divisions": [],
       "open_divisions": [
-        "Boy's 5U (Full)",
-        "Boy's 6U (Full)",
-        "Boy's 7U (Full)",
-        "Boy's 8U (Full)",
-        "Boy's 9U (Full)",
-        "Boy's 10U",
-        "Boy's 11U (Full)",
-        "Boy's 12U (Full)",
-        "Boy's 13U (Full)",
-        "Boy's 14U (Full)"
+        "Boy's 10U"
       ]
     },
     {
@@ -995,7 +980,7 @@
       "age_groups": "3u to Adult",
       "divisions": "Boy's Grades 6\u20137; Boy's 8th Grade; Boy's Freshman; Boy's Sophomore; Girl's Grades 6\u20137; Girl's 8th Grade; Girl's Freshman; Girl's Sophomore; Girl's Junior; Girl's Senior; Boy's Junior; Boy's Senior",
       "entry_fee": "$159.00 USD per athlete",
-      "registration_ends": "Jan 25, 2027 @ 12:00 AM",
+      "registration_ends": "Jan 27, 2027 @ 12:00 AM",
       "organizer": "Unleashed Flag",
       "contact_email": "unleashedflag@gmail.com",
       "contact_phone": "940-290-4141",
@@ -2152,7 +2137,7 @@
       "venue": "C.E. King High School, East Sam Houston Parkway North, Houston, TX, USA",
       "sport": "Football (7v7), Football (5v5 Lineman)",
       "age_groups": "8u to 18u",
-      "divisions": "Boy's Football (7v7) 10u; Boy's Football (7v7) 12U; Boy's Football (7v7) 14U; Boy's Football (7v7) 15U; Boy's Football (7v7) High School; Boy's Football (5v5 Lineman) 15u to 18u; Girl's Football (7v7) High School",
+      "divisions": "Boy's Football (7v7) 8U; Boy's Football (7v7) 10u; Boy's Football (7v7) 12U; Boy's Football (7v7) 14U; Boy's Football (7v7) 15U; Boy's Football (7v7) High School; Boy's Football (5v5 Lineman) 15u to 18u; Girl's Football (7v7) High School",
       "entry_fee": "$900.00 USD per team",
       "registration_ends": "Jan 21, 2027 @ 11:00 PM",
       "organizer": "Battle Sports",
@@ -2174,6 +2159,7 @@
         "Girl's Football (7v7) High School"
       ],
       "open_divisions": [
+        "Boy's Football (7v7) 8U",
         "Boy's Football (7v7) 10u",
         "Boy's Football (7v7) 12U",
         "Boy's Football (7v7) 14U",
