@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-27T07:09:26",
+  "generated": "2026-12-28T07:05:03",
   "window": [
-    "2026-12-27",
-    "2027-07-27"
+    "2026-12-28",
+    "2027-07-28"
   ],
-  "count": 129,
+  "count": 130,
   "tournaments": [
     {
       "id": "zorts-27318",
@@ -5514,6 +5514,51 @@
         "Coed 12u",
         "Coed 13u",
         "Coed 14u"
+      ]
+    },
+    {
+      "id": "zorts-29452",
+      "category": "flag",
+      "state": "TX",
+      "name": "THE SHOWDOWN - PRE-NATIONALS FLAG FOOTBALL TOURNAMENT",
+      "start_date": "2027-07-11",
+      "end_date": "2027-07-11",
+      "city": "Leander",
+      "venue": "Glenn High School, Collaborative Way, Leander, TX, USA",
+      "sport": "Football (5v5 Flag)",
+      "age_groups": "6u to 18u",
+      "divisions": "Coed 6u; Coed 10u; Coed 12u; Coed 14u; Girl's 6u; Girl's 8u; Girl's 10u; Girl's 12u; Girl's 14u; Girl's HIGH SCHOOL GIRLS; Boy's HIGH SCHOOL BOYS",
+      "entry_fee": "$450.00 USD per team",
+      "registration_ends": "Jul 11, 2027 @ 12:00 AM",
+      "organizer": "CenTex Sports Center",
+      "contact_email": "nflcentexsportscenter@gmail.com",
+      "contact_phone": "5128848333",
+      "event_url": "https://www.zortssports.com/join/tournament/29452",
+      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/29452",
+      "source": "zorts",
+      "sources": [
+        "zorts"
+      ],
+      "verified": false,
+      "zorts_url": "https://www.zortssports.com/join/tournament/29452",
+      "flag50_url": "",
+      "also_listed_as": [],
+      "conflicts": "",
+      "has_girls_divisions": true,
+      "girls_divisions": [
+        "Girl's 6u",
+        "Girl's 8u",
+        "Girl's 10u",
+        "Girl's 12u",
+        "Girl's 14u",
+        "Girl's HIGH SCHOOL GIRLS"
+      ],
+      "open_divisions": [
+        "Coed 6u",
+        "Coed 10u",
+        "Coed 12u",
+        "Coed 14u",
+        "Boy's HIGH SCHOOL BOYS"
       ]
     }
   ]
