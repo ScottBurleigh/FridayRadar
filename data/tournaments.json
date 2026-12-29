@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-28T19:20:29",
+  "generated": "2026-12-29T07:10:08",
   "window": [
-    "2026-12-28",
-    "2027-07-28"
+    "2026-12-29",
+    "2027-07-29"
   ],
-  "count": 130,
+  "count": 131,
   "tournaments": [
     {
       "id": "zorts-27318",
@@ -312,7 +312,7 @@
       "venue": "AT&T Stadium Tours, AT&T Way, Arlington, TX, USA",
       "sport": "Football (5v5 Flag)",
       "age_groups": "5u to 18u",
-      "divisions": "Boy's 10U",
+      "divisions": "Boy's 5U (Full); Boy's 6U (Full); Boy's 7U (Full); Boy's 8U (Full); Boy's 9U (Full); Boy's 10U; Boy's 11U (Full); Boy's 12U (Full); Boy's 13U (Full); Boy's 14U (Full); Girl's 8UG (Full); Girl's 10UG (Full); Girl's 12UG (Full); Girl's 14UG (Full); Girl's HSG (Full)",
       "entry_fee": "$495.00 USD per team",
       "registration_ends": "Jan 10, 2027 @ 12:00 AM",
       "organizer": "FlagFootballX",
@@ -330,10 +330,25 @@
       "flag50_url": "https://flag50.com/tournaments/slct-flag-new-years-bowl-at-the-world-famous-at-t-stadium-br-arlington-tx-zs26622",
       "also_listed_as": [],
       "conflicts": "",
-      "has_girls_divisions": false,
-      "girls_divisions": [],
+      "has_girls_divisions": true,
+      "girls_divisions": [
+        "Girl's 8UG (Full)",
+        "Girl's 10UG (Full)",
+        "Girl's 12UG (Full)",
+        "Girl's 14UG (Full)",
+        "Girl's HSG (Full)"
+      ],
       "open_divisions": [
-        "Boy's 10U"
+        "Boy's 5U (Full)",
+        "Boy's 6U (Full)",
+        "Boy's 7U (Full)",
+        "Boy's 8U (Full)",
+        "Boy's 9U (Full)",
+        "Boy's 10U",
+        "Boy's 11U (Full)",
+        "Boy's 12U (Full)",
+        "Boy's 13U (Full)",
+        "Boy's 14U (Full)"
       ]
     },
     {
@@ -1053,6 +1068,50 @@
         "14U",
         "15U",
         "18U"
+      ]
+    },
+    {
+      "id": "zorts-29474",
+      "category": "flag",
+      "state": "TX",
+      "name": "Days of Thunder",
+      "start_date": "2027-01-30",
+      "end_date": "2027-01-30",
+      "city": "Lubbock",
+      "venue": "Lubbock, TX, USA",
+      "sport": "Football (5v5 Flag)",
+      "age_groups": "5u to 16u",
+      "divisions": "Coed 5u; Coed 6u; Coed 7u; Coed 8u; Coed 9u; Coed 10u; Coed 11u; Coed 12u; Coed 13u; Girl's girls",
+      "entry_fee": "$250.00 USD per team",
+      "registration_ends": "Jan 24, 2027 @ 7:00 PM",
+      "organizer": "Legends LBK Flag Football",
+      "contact_email": "bgsono1@yahoo.com",
+      "contact_phone": "8064456997",
+      "event_url": "https://www.zortssports.com/join/tournament/29474",
+      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/29474",
+      "source": "zorts",
+      "sources": [
+        "zorts"
+      ],
+      "verified": false,
+      "zorts_url": "https://www.zortssports.com/join/tournament/29474",
+      "flag50_url": "",
+      "also_listed_as": [],
+      "conflicts": "",
+      "has_girls_divisions": true,
+      "girls_divisions": [
+        "Girl's girls"
+      ],
+      "open_divisions": [
+        "Coed 5u",
+        "Coed 6u",
+        "Coed 7u",
+        "Coed 8u",
+        "Coed 9u",
+        "Coed 10u",
+        "Coed 11u",
+        "Coed 12u",
+        "Coed 13u"
       ]
     },
     {
