@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-29T07:10:08",
+  "generated": "2026-12-30T07:10:16",
   "window": [
-    "2026-12-29",
-    "2027-07-29"
+    "2026-12-30",
+    "2027-07-30"
   ],
-  "count": 131,
+  "count": 134,
   "tournaments": [
     {
       "id": "zorts-27318",
@@ -189,8 +189,8 @@
       "name": "DFW INDOOR KICKOFF PT.1",
       "start_date": "2027-01-09",
       "end_date": "2027-01-09",
-      "city": "Dallas-Fort Worth Metropolitan Area",
-      "venue": "Dallas-Fort Worth Metropolitan Area, TX, USA",
+      "city": "Fort Worth",
+      "venue": "Timber Creek High School, Timberland Boulevard, Fort Worth, TX, USA",
       "sport": "Boy's Football (7v7)",
       "age_groups": "6u to 15u",
       "divisions": "8U; 10U; 12U; 14U; 15U",
@@ -312,7 +312,7 @@
       "venue": "AT&T Stadium Tours, AT&T Way, Arlington, TX, USA",
       "sport": "Football (5v5 Flag)",
       "age_groups": "5u to 18u",
-      "divisions": "Boy's 5U (Full); Boy's 6U (Full); Boy's 7U (Full); Boy's 8U (Full); Boy's 9U (Full); Boy's 10U; Boy's 11U (Full); Boy's 12U (Full); Boy's 13U (Full); Boy's 14U (Full); Girl's 8UG (Full); Girl's 10UG (Full); Girl's 12UG (Full); Girl's 14UG (Full); Girl's HSG (Full)",
+      "divisions": "Boy's 5U; Boy's 6U (Full); Boy's 7U (Full); Boy's 8U (Full); Boy's 9U (Full); Boy's 10U; Boy's 11U (Full); Boy's 12U (Full); Boy's 13U (Full); Boy's 14U (Full); Girl's 8UG (Full); Girl's 10UG (Full); Girl's 12UG (Full); Girl's 14UG (Full); Girl's HSG (Full)",
       "entry_fee": "$495.00 USD per team",
       "registration_ends": "Jan 10, 2027 @ 12:00 AM",
       "organizer": "FlagFootballX",
@@ -339,7 +339,7 @@
         "Girl's HSG (Full)"
       ],
       "open_divisions": [
-        "Boy's 5U (Full)",
+        "Boy's 5U",
         "Boy's 6U (Full)",
         "Boy's 7U (Full)",
         "Boy's 8U (Full)",
@@ -397,8 +397,8 @@
       "name": "DFW INDOOR KICKOFF PT. 2",
       "start_date": "2027-01-10",
       "end_date": "2027-01-10",
-      "city": "Dallas-Fort Worth Metropolitan Area",
-      "venue": "Dallas-Fort Worth Metropolitan Area, TX, USA",
+      "city": "Fort Worth",
+      "venue": "Timber Creek High School, Timberland Boulevard, Fort Worth, TX, USA",
       "sport": "Boy's Football (7v7)",
       "age_groups": "8u to 18u",
       "divisions": "9U; 11U; 13U; 16U; 18U",
@@ -484,7 +484,7 @@
       "age_groups": "7u to 18u",
       "divisions": "8U; 9U; 10U; 11U; 12U; 13U; 14U; 15U; 18U",
       "entry_fee": "$395.00 USD per team",
-      "registration_ends": "Dec 28, 2026 @ 11:00 PM",
+      "registration_ends": "Jan 13, 2027 @ 11:00 PM",
       "organizer": "Gridiron Texas Elite Tournaments",
       "contact_email": "ssmith@gridironfb.com",
       "contact_phone": "(817) 690-8458",
@@ -1442,8 +1442,8 @@
       "name": "BATTLE IN THE TONE 5",
       "start_date": "2027-02-06",
       "end_date": "2027-02-09",
-      "city": "Converse",
-      "venue": "D. W. Rutledge Stadium, South Seguin Road, Converse, TX, USA",
+      "city": "San Antonio",
+      "venue": "Wagner High School, North Foster Road, San Antonio, TX, USA",
       "sport": "Football (7v7), Football (5v5 Flag)",
       "age_groups": "8u to 18u",
       "divisions": "Boy's Football (7v7) 8u; Boy's Football (7v7) 10u; Boy's Football (7v7) 12u; Boy's Football (7v7) 14u; Boy's Football (7v7) 15u; Boy's Football (7v7) 18u; Girl's Football (5v5 Flag) 8u; Girl's Football (5v5 Flag) 10u; Girl's Football (5v5 Flag) 12u; Girl's Football (5v5 Flag) 14u; Girl's Football (5v5 Flag) High School; Boy's Football (7v7) 9u; Boy's Football (7v7) 11u; Boy's Football (7v7) 16u",
@@ -1481,6 +1481,46 @@
         "Boy's Football (7v7) 9u",
         "Boy's Football (7v7) 11u",
         "Boy's Football (7v7) 16u"
+      ]
+    },
+    {
+      "id": "zorts-28495",
+      "category": "7v7",
+      "state": "TX",
+      "name": "HERO HOUSTON",
+      "start_date": "2027-02-06",
+      "end_date": "2027-02-07",
+      "city": "Houston",
+      "venue": "Houston, TX, USA",
+      "sport": "Football (7v7)",
+      "age_groups": "10u to 18u",
+      "divisions": "Boy's 10u; Boy's 12u; Boy's 14u; Boy's 15u; Boy's 18u; Girl's 18u Girls",
+      "entry_fee": "$550.00 USD per team",
+      "registration_ends": "Feb 7, 2027 @ 12:00 AM",
+      "organizer": "HERO 7V7",
+      "contact_email": "hero7v7@herosportz.com",
+      "contact_phone": "2149494489",
+      "event_url": "https://www.zortssports.com/join/tournament/28495",
+      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/28495",
+      "source": "zorts",
+      "sources": [
+        "zorts"
+      ],
+      "verified": false,
+      "zorts_url": "https://www.zortssports.com/join/tournament/28495",
+      "flag50_url": "",
+      "also_listed_as": [],
+      "conflicts": "",
+      "has_girls_divisions": true,
+      "girls_divisions": [
+        "Girl's 18u Girls"
+      ],
+      "open_divisions": [
+        "Boy's 10u",
+        "Boy's 12u",
+        "Boy's 14u",
+        "Boy's 15u",
+        "Boy's 18u"
       ]
     },
     {
@@ -1742,6 +1782,52 @@
         "13u",
         "15u",
         "17u"
+      ]
+    },
+    {
+      "id": "zorts-28558",
+      "category": "both",
+      "state": "TX",
+      "name": "Shock Doctor Legends Showcase 7v7 Tournament Houston 2027",
+      "start_date": "2027-02-12",
+      "end_date": "2027-02-13",
+      "city": "The Woodlands",
+      "venue": "Gosling Sports Fields, Marsico Place, The Woodlands, TX, USA",
+      "sport": "Football (7v7), Football (5v5 Flag)",
+      "age_groups": "5u to 18u",
+      "divisions": "Boy's Football (7v7) 10U; Boy's Football (7v7) 12U; Boy's Football (7v7) 14U; Boy's Football (7v7) 15U; Boy's Football (7v7) High School; Boy's Football (5v5 Flag) 6U Flag; Boy's Football (5v5 Flag) 8U Flag; Boy's Football (5v5 Flag) 10U Flag; Girl's Football (7v7) 7v7 Girls High School; Girl's Football (5v5 Flag) 14U Girls 5v5; Girl's Football (5v5 Flag) 12U Grils 5v5; Girl's Football (5v5 Flag) 10U Girls 5v5",
+      "entry_fee": "$750.00 USD per team",
+      "registration_ends": "Feb 13, 2027 @ 12:00 AM",
+      "organizer": "Legends Showcase",
+      "contact_email": "Text us at 714-242-8640",
+      "contact_phone": "714-242-8640",
+      "event_url": "https://www.zortssports.com/join/tournament/28558",
+      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/28558",
+      "source": "zorts",
+      "sources": [
+        "zorts"
+      ],
+      "verified": false,
+      "zorts_url": "https://www.zortssports.com/join/tournament/28558",
+      "flag50_url": "",
+      "also_listed_as": [],
+      "conflicts": "",
+      "has_girls_divisions": true,
+      "girls_divisions": [
+        "Girl's Football (7v7) 7v7 Girls High School",
+        "Girl's Football (5v5 Flag) 14U Girls 5v5",
+        "Girl's Football (5v5 Flag) 12U Grils 5v5",
+        "Girl's Football (5v5 Flag) 10U Girls 5v5"
+      ],
+      "open_divisions": [
+        "Boy's Football (7v7) 10U",
+        "Boy's Football (7v7) 12U",
+        "Boy's Football (7v7) 14U",
+        "Boy's Football (7v7) 15U",
+        "Boy's Football (7v7) High School",
+        "Boy's Football (5v5 Flag) 6U Flag",
+        "Boy's Football (5v5 Flag) 8U Flag",
+        "Boy's Football (5v5 Flag) 10U Flag"
       ]
     },
     {
@@ -2322,11 +2408,11 @@
       "venue": "2601 Rattler Road, San Marcos, TX 78666, USA",
       "sport": "Football (7v7), Football (5v5 Flag)",
       "age_groups": "8u to 18u",
-      "divisions": "Boy's Football (7v7) 8u; Boy's Football (7v7) 10u; Boy's Football (7v7) 12u; Boy's Football (7v7) 14u; Boy's Football (7v7) 15u; Boy's Football (7v7) 18u; Girl's Football (5v5 Flag) 10u; Girl's Football (5v5 Flag) 12u; Girl's Football (5v5 Flag) 14u; Girl's Football (5v5 Flag) 18u",
+      "divisions": "Boy's Football (7v7) 8u; Boy's Football (7v7) 10u; Boy's Football (7v7) 12u; Boy's Football (7v7) 14u; Boy's Football (7v7) 15u; Boy's Football (7v7) 18u; Girl's Football (5v5 Flag) 8u; Girl's Football (5v5 Flag) 10u; Girl's Football (5v5 Flag) 12u; Girl's Football (5v5 Flag) 14u; Girl's Football (5v5 Flag) 18u",
       "entry_fee": "$375.00 USD per team",
       "registration_ends": "Feb 18, 2027 @ 12:00 AM",
       "organizer": "TruElite",
-      "contact_email": "ctxtruelite@gmail.com",
+      "contact_email": "k7ngofse7ens@gmail.com",
       "contact_phone": "8303592433",
       "event_url": "https://www.zortssports.com/join/tournament/26959",
       "clubhouse_url": "https://www.zortssports.com/post/clubHouse/26959",
@@ -2341,6 +2427,7 @@
       "conflicts": "",
       "has_girls_divisions": true,
       "girls_divisions": [
+        "Girl's Football (5v5 Flag) 8u",
         "Girl's Football (5v5 Flag) 10u",
         "Girl's Football (5v5 Flag) 12u",
         "Girl's Football (5v5 Flag) 14u",
@@ -2485,6 +2572,44 @@
         "Boy's Boy's 12U",
         "Boy's Boy's 14U",
         "Boy's Boy's HS"
+      ]
+    },
+    {
+      "id": "zorts-28559",
+      "category": "7v7",
+      "state": "TX",
+      "name": "Shock Doctor Legends Showcase 7v7 Tournament Dallas 2027",
+      "start_date": "2027-02-26",
+      "end_date": "2027-02-27",
+      "city": "The Woodlands",
+      "venue": "Gosling Sports Fields, Marsico Place, The Woodlands, TX, USA",
+      "sport": "Boy's Football (7v7)",
+      "age_groups": "10u to 18u",
+      "divisions": "10U; 12U; 14U; 15U; High School",
+      "entry_fee": "$750.00 USD per team",
+      "registration_ends": "Feb 12, 2027 @ 12:00 AM",
+      "organizer": "Legends Showcase",
+      "contact_email": "Text us at 714-242-8640",
+      "contact_phone": "714-242-8640",
+      "event_url": "https://www.zortssports.com/join/tournament/28559",
+      "clubhouse_url": "https://www.zortssports.com/post/clubHouse/28559",
+      "source": "zorts",
+      "sources": [
+        "zorts"
+      ],
+      "verified": false,
+      "zorts_url": "https://www.zortssports.com/join/tournament/28559",
+      "flag50_url": "",
+      "also_listed_as": [],
+      "conflicts": "",
+      "has_girls_divisions": false,
+      "girls_divisions": [],
+      "open_divisions": [
+        "10U",
+        "12U",
+        "14U",
+        "15U",
+        "High School"
       ]
     },
     {
